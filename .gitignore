@@ -1,0 +1,10 @@
+build/
+build-*/
+
+*.o
+*.a
+*.so
+
+*.log
+
+.vscode/
