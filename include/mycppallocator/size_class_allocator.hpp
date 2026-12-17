@@ -1,5 +1,6 @@
 #pragma once
 
+#include<mycppallocator/detail/pool_chunk.hpp>
 #include<mycppallocator/detail/size_class.hpp>
 #include<mycppallocator/fixed_block_pool.hpp>
 
@@ -8,7 +9,7 @@
 #include<memory_resource>
 #include<utility>
 #include<algorithm>
-#include<new>
+#include<vector>
 #include<cassert>
 
 namespace mycppallocator
@@ -17,12 +18,15 @@ namespace mycppallocator
 class SizeClassAllocator
 {
 private:
+    std::pmr::memory_resource* const upstream_;
     std::array<FixedBlockPool,detail::count> pools_;
+    std::vector<detail::PoolChunk> large_blocks_;
 
     template<std::size_t... I>
     SizeClassAllocator( std::pmr::memory_resource& upstream,
                         std::index_sequence<I...>)
-        :pools_{FixedBlockPool{detail::block_size(I),
+        :upstream_(&upstream),
+         pools_{FixedBlockPool{detail::block_size(I),
                 detail::pool_alignment(I),
                 std::max(std::size_t{16},4096/detail::block_size(I)),
                 upstream,
@@ -46,13 +50,14 @@ public:
     {
         const auto i=detail::index(bytes,alignment);
 
-        // use non-pooled strategy
-        if(i==detail::count)
+        if(i!=detail::count)
         {
-            throw std::bad_alloc{};
+            return pools_[i].allocate();
         }
-        
-        return pools_[i].allocate();
+
+        bytes=std::max(bytes,std::size_t{1});
+        large_blocks_.emplace_back(bytes,alignment,*upstream_);
+        return large_blocks_.back().data();
     }
 
     void deallocate(void* ptr,
@@ -65,8 +70,37 @@ public:
         }
 
         const auto i=detail::index(bytes,alignment);
-        assert(i<detail::count);
-        pools_[i].deallocate(ptr);
+        if(i!=detail::count)
+        {
+            pools_[i].deallocate(ptr);
+            return;
+        }
+
+        for(auto& block:large_blocks_)
+        {
+            if(block.data()!=ptr)
+            {
+                continue;
+            }
+            assert(block.bytes()==std::max(bytes,std::size_t{1}));
+            assert(block.alignment()==alignment);
+            if(&block!=&large_blocks_.back())
+            {
+                block=std::move(large_blocks_.back());
+            }
+            large_blocks_.pop_back();
+            return;
+        }
+        assert(false && "Unpooled pointer does not belong to this allocator");
+    }
+
+    void release() noexcept
+    {
+        for(auto& pool:pools_)
+        {
+            pool.release();
+        }
+        large_blocks_.clear();
     }
 };
 
