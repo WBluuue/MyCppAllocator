@@ -1,0 +1,18 @@
+Run 20261217T154356_286711Z (2026-12-17 23:43:56 to 23:50:00 UTC+08, main run)
+Arch Linux x86-64, kernel 6.18.64-1-lts
+Intel Core i9-14900HX, logical CPU 2, sibling 3, powersave, SMT enabled, Turbo allowed
+GCC 16.2.1, libstdc++ 20260810, CMake 4.5.1, Ninja 1.13.2, Google Benchmark 1.9.4
+Release -O3 -DNDEBUG -std=c++20 -Wall -Wextra -Wpedantic
+Python 3.14.10, NumPy 2.5.5, Matplotlib 3.10.8
+Seed 42, 4096 requests, --benchmark_repetitions=5 --benchmark_min_time=0.1s
+StdPool max_blocks_per_chunk=16384 largest_required_pool_block=4096
+Empty pmr::string capacity=15
+Measured branch allocator/v1 at 0fb4790ce5169568ef59d172418221df681f8a9a
+Dirty with untracked benchmark files. No tracked diff or staged changes.
+38 measurement inputs in source.sha256 match v1.0.0 (3adf7d28d0d3fba9cb6058dee910f8f78d6d35e1).
+Suite commit 1ce129b5b41d08a559e9b51451170fd60e320a0d
+Archive build/benchmarks/v1/MyCppAllocator_V1_Benchmark.zip
+SHA-256 3124a814039907735c13723198ebdd17fec41d8081c59be6af5ea8428b352bc7
+Raw file digests relative to the extracted archive root in raw.sha256.
+CSV from processed/ and experiment_matrix.csv at run root, line endings normalized to LF.
+PNG from figures/ unchanged. The archive includes the measured sources, raw data and logs.

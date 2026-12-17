@@ -1,29 +1,52 @@
-# MyCppAllocator · V1 单线程基线
+# MyCppAllocator Benchmarks
 
-压缩包中先读 REPORT.md、methodology.md、limitations.md 和 experiment_matrix.csv。工作目录为仓库根目录。若从 ZIP 复现，请先进入 source_snapshot/。快照含根项目、测试和独立 benchmarks 工程，不依赖 Git 历史。environment/source.sha256 标记正式测量启动时已有的源码，SHA256SUMS 覆盖归档文件。打包脚本会补入后续完成的处理工具和说明。
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-## 环境
+This standalone CMake project compares allocator policies under matched request traces. Start with a version report for results, or use the commands below to collect a new run.
 
-Linux 非 root 用户，taskset，Bash，GCC/C++20，CMake 3.20+，Ninja，Catch2 3，Google Benchmark 1.9+ Release CMake 包，Python 3.10+。NumPy 和 Matplotlib 只用于作图。系统找不到时可通过 CMAKE_PREFIX_PATH 或 -Dbenchmark_DIR 指定已有构建。当前机器还会查找同级 MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build 中的 Release 配置，只读复用 Google Benchmark。归档不含第三方库。PLOT_PYTHON 可以指定已有绘图解释器，默认查找系统和同级项目既有的 benchmark-plot-venv。不会联网、安装软件或更改系统开关。
+| Single-threaded study | Report | Evidence |
+| --- | --- | --- |
+| SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [Matrix](size_class_allocator/v1/data/experiment_matrix.csv) · [Tables](size_class_allocator/v1/data/) |
 
-## 独立编译
+## Layout
+
+- [common/](common/) holds trace generation, clocks and upstream accounting.
+- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. Later versions can share the workload code. Concurrent allocators will have a separate study.
+- [scripts/](scripts/) runs preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
+
+## Measurement and interpretation
+
+Generate requests, slot indices and caller bookkeeping storage before timing. Match request order, original size and alignment, live count, return order and warm-up across controls. The raw allocation loops let pointers escape through `DoNotOptimize` and leave payload bytes untouched. Container workloads write elements and include their own bookkeeping.
+
+- Google Benchmark runs each group in one process, in registration order. Use only `iteration` rows. Convert `cpu_time` and `real_time` to ns and divide by `units` once. Iteration times are already normalized. Compute throughput per repetition as `1e9 / CPU ns per unit` and then take the median. CV is sample standard deviation divided by the mean.
+- For `event_wall_ns`, the inner `steady_clock` mean isolates the event from preparation. Outer CPU and wall times include the harness. Single-operation distributions come from a separate sampler with a preallocated buffer. Keep clock overhead and outliers.
+- Measure memory separately. Tracked upstream bytes exclude untracked metadata, allocator headers and resident-page information. A return to the upstream need not reduce RSS. Keep unknown quantities as `N/A`.
+- Pinning a thread leaves its SMT sibling, frequency changes, system load, ASLR and process history uncontrolled. Recheck small gaps across fresh processes and alternate order before attributing them to implementation choices.
+
+## Build and run
+
+Use the repository root or `source_snapshot/` in an extracted ZIP. Requirements are Linux, an unprivileged user, Bash, taskset, GCC with C++20, CMake 3.20+, Ninja, Catch2 3, a Release Google Benchmark 1.9+ CMake package and Python 3.10+. Supply an existing package via `CMAKE_PREFIX_PATH` or `-Dbenchmark_DIR` at configure time. CMake also checks `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`. Dependencies are external.
+
+Run commands serially. Check `taskset -pc $$` first and explicitly select an allowed CPU if CPU 2 is unavailable. Each runner invocation rebuilds Release, runs the root regression suite, checks workloads, alignment, growth and variants with `bin/validate`, lists cases and performs a dry run. Smoke stops there. Full runs all groups, then summarizes, plots and packages.
 
 ```bash
 mkdir -p build/benchmarks/v1/tmp
 export TMPDIR="$PWD/build/benchmarks/v1/tmp"
 cmake -S benchmarks -B build/benchmarks/v1 -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++
 cmake --build build/benchmarks/v1 --parallel 2
-```
-
-可执行文件在 build/benchmarks/v1/bin，包含 validate 和实验矩阵列出的 8 个程序。正式运行入口自动完成 Release 构建、根工程回归、验证、矩阵生成、Smoke、串行正式测量、汇总、绘图和打包。每次生成独立 UTC Run ID。不要同时启动两个入口。
-
-```bash
 bash benchmarks/scripts/run_v1.sh --smoke --cpu 2
 bash benchmarks/scripts/run_v1.sh --full --cpu 2 --repetitions 5 --min-time 0.1
+```
+
+A single group still runs preflight. Add `--measure-only` to defer analysis. On group failure the runner keeps valid output, continues independent groups and returns a nonzero status. Check `manifest.json` and `logs/benchmark_run.log`.
+
+```bash
 bash benchmarks/scripts/run_v1.sh --group B2 --cpu 2
 ```
 
-单组运行仍会执行通用预检。正式测量单组失败会保留有效结果并继续，最后返回非零状态。查看运行目录 manifest.json、logs/benchmark_run.log 与分组日志。若只需采集，增加 --measure-only。查看结果路径后，在仓库根目录复制以下命令，交互输入已有的 Run ID。
+## Analysis and packaging
+
+Enter the ID of a **new measured run** printed by the runner. Keep the published archive unchanged. The combined command tries `PLOT_PYTHON` or system Python, then `../MyCppContainer/build/benchmark-plot-venv/bin/python`. Only plots require NumPy and Matplotlib. Without them the tables and ZIP remain available.
 
 ```bash
 read -r -p "Run ID: " RUN_ID
@@ -31,28 +54,27 @@ RUN="build/benchmarks/v1/results/$RUN_ID"
 bash benchmarks/scripts/finish.sh "$RUN"
 ```
 
-finish.sh 包含以下可分步执行的操作。若系统 Python 无绘图库，可使用已存在的虚拟环境并指定 Python 路径。
+For individual steps, set `PLOT_PYTHON` to a Python interpreter with both libraries if needed.
 
 ```bash
 read -r -p "Run ID: " RUN_ID
 RUN="build/benchmarks/v1/results/$RUN_ID"
-export MPLCONFIGDIR="$PWD/build/benchmarks/v1/tmp/mpl"
-export XDG_CACHE_HOME="$PWD/build/benchmarks/v1/tmp/cache"
 export TMPDIR="$PWD/build/benchmarks/v1/tmp"
+export MPLCONFIGDIR="$TMPDIR/mpl" XDG_CACHE_HOME="$TMPDIR/cache"
+mkdir -p "$TMPDIR"
 python3 benchmarks/scripts/summarize_v1.py "$RUN"
-python3 benchmarks/scripts/plot_v1.py "$RUN"
+if [[ -z "${PLOT_PYTHON:-}" && -x ../MyCppContainer/build/benchmark-plot-venv/bin/python ]]; then
+    export PLOT_PYTHON="$PWD/../MyCppContainer/build/benchmark-plot-venv/bin/python"
+fi
+"${PLOT_PYTHON:-python3}" benchmarks/scripts/plot_v1.py "$RUN"
 bash benchmarks/scripts/package_v1.sh "$RUN"
 ```
 
-首次全量包使用 build/benchmarks/v1/MyCppAllocator_V1_Benchmark.zip。已有同名文件时会保留并生成独立后缀。用 unzip -t 检查，再解压并在顶层目录运行 sha256sum -c SHA256SUMS。仅有图表依赖缺失时仍可生成统计表和 ZIP。
+The first full ZIP is `build/benchmarks/v1/MyCppAllocator_V1_Benchmark.zip`. Later packages use distinct suffixes. Check the printed path with `unzip -t` and run `sha256sum -c SHA256SUMS` in the extracted top directory. `REPORT.md` describes that run. The version report under `source_snapshot/` describes the historical baseline.
 
-## 版本
+### Optional retests
 
-common/ 管理请求、计时和统计，size_class_allocator/common/ 连接当前单线程 API，size_class_allocator/v1/ 组织 B1–B8 以及 variants/。未来并发实验另建 concurrent_allocator/。目录名并不固定生产源码。后续版本请使用独立签出、独立构建目录和环境记录，保存各自的请求 CSV 与归档校验值。先核对请求顺序、原始对齐和计时范围，再进行相同场景比较。
-
-## 可选的独立复测
-
-进入原始工作区并确保 build/benchmarks/v1/bin 仍对应本次构建。全量运行并汇总后，下面的操作会为新一轮运行选择 CV 超过 5% 的速度用例，随后分别在三个进程中测量 B4 的 64 类激活。复测脚本拒绝覆盖已存在的原始复测记录。单组报告无需执行此步骤。
+Use a fresh full run after summarization, with the original binary directory unchanged. The first script selects CV above 5% when present. The second launches one process per B4 Activate64 variant. Both preserve existing raw retests.
 
 ```bash
 read -r -p "Run ID: " RUN_ID
@@ -63,7 +85,9 @@ bash benchmarks/scripts/recheck_activation.sh "$RUN"
 bash benchmarks/scripts/finish.sh "$RUN"
 ```
 
-单独检查实验程序内存安全（与正式构建隔离）：
+### Optional sanitizer checks
+
+Keep validation binaries separate from the Release measurements.
 
 ```bash
 mkdir -p build/benchmarks/verification/check
@@ -78,3 +102,7 @@ done
 taskset -c 2 build/benchmarks/verification/bin/memory_efficiency > build/benchmarks/verification/check/memory.csv
 taskset -c 2 build/benchmarks/verification/bin/latency_bench smoke > build/benchmarks/verification/check/samples.csv
 ```
+
+## Comparing versions
+
+The suite uses the checkout's `include/`. Freeze each version in a separate checkout and build tree. Keep the commit, dirty state, source hashes, compiler flags, environment and archive digest. Compare `raw/requests.csv` including slot order because standard library distributions and shuffle can change even with a fixed seed. Compare matched cases, units and timing boundaries with the previous version.

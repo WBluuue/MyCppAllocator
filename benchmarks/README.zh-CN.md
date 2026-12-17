@@ -1,0 +1,108 @@
+# MyCppAllocator 性能实验
+
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+这个独立的 CMake 工程用相同请求轨迹比较分配器策略。阅读版本报告可查看已有结果，按下方命令可采集新数据。
+
+| 单线程研究 | 报告 | 数据 |
+| --- | --- | --- |
+| SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [矩阵](size_class_allocator/v1/data/experiment_matrix.csv) · [数据表](size_class_allocator/v1/data/) |
+
+## 目录
+
+- [common/](common/) 提供轨迹生成、计时和上游统计。
+- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。后续版本可复用工作负载，并发分配器将单独研究。
+- [scripts/](scripts/) 负责预检、串行测量、分析和打包。每次运行在 `build/benchmarks/v1/results/` 下使用独立 UTC 编号。
+
+## 测量与解读
+
+计时前生成请求、槽位索引并准备调用方记录空间。各组对齐请求顺序、原始大小与对齐、存活数量、归还顺序和预热过程。分配循环用 `DoNotOptimize` 保留指针结果，不读写用户载荷。容器实验包含元素写入和容器管理开销。
+
+- Google Benchmark 每组在一个进程内按注册顺序运行。只统计 `iteration` 行。将 `cpu_time` 和 `real_time` 换算为 ns 后除以 `units` 一次，框架已按迭代次数归一化。逐次按 `1e9 / 每单位 CPU ns` 求吞吐，再取中位数。CV 为样本标准差除以均值。
+- `event_wall_ns` 采用内部 `steady_clock` 事件均值，排除准备过程。外层 CPU 和墙钟时间包含驱动程序。单次操作分布由独立程序用预分配缓冲采样，保留时钟开销与异常值。
+- 内存单独测量。上游统计不含未经过探针的元数据、分配器头部和驻留页信息。归还上游后 RSS 未必下降。未知量保留为 `N/A`。
+- 绑核后，SMT 兄弟线程、频率、负载、ASLR 和进程历史仍可能影响结果。解释小差距前，应在新进程中交替运行顺序复核。
+
+## 构建与运行
+
+从仓库根目录或 ZIP 解压后的 `source_snapshot/` 执行。需要 Linux、非 root 用户、Bash、taskset、支持 C++20 的 GCC、CMake 3.20+、Ninja、Catch2 3、Release 版 Google Benchmark 1.9+ CMake 包和 Python 3.10+。可通过 `CMAKE_PREFIX_PATH` 或配置时的 `-Dbenchmark_DIR` 指定已有包。CMake 也会查找 `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`。归档不含第三方依赖。
+
+串行执行命令。先检查 `taskset -pc $$`，若 CPU 2 不可用须显式指定允许的核心。每次运行都会重新构建 Release，执行根项目回归，通过 `bin/validate` 检查工作负载、对齐、增长和变体，列出用例并试跑。Smoke 到此结束。Full 继续运行全部组并汇总、绘图、打包。
+
+```bash
+mkdir -p build/benchmarks/v1/tmp
+export TMPDIR="$PWD/build/benchmarks/v1/tmp"
+cmake -S benchmarks -B build/benchmarks/v1 -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++
+cmake --build build/benchmarks/v1 --parallel 2
+bash benchmarks/scripts/run_v1.sh --smoke --cpu 2
+bash benchmarks/scripts/run_v1.sh --full --cpu 2 --repetitions 5 --min-time 0.1
+```
+
+单组也执行预检。加 `--measure-only` 可推迟分析。若某组失败，脚本保留有效数据，继续其他独立组，最终返回非零状态。检查 `manifest.json` 与 `logs/benchmark_run.log`。
+
+```bash
+bash benchmarks/scripts/run_v1.sh --group B2 --cpu 2
+```
+
+## 分析与打包
+
+输入运行器打印的**新测量编号**，保留已发布归档原样。统一入口优先使用 `PLOT_PYTHON` 或系统 Python，之后尝试 `../MyCppContainer/build/benchmark-plot-venv/bin/python`。只有绘图需要 NumPy 和 Matplotlib，缺失时仍可生成表格和 ZIP。
+
+```bash
+read -r -p "Run ID: " RUN_ID
+RUN="build/benchmarks/v1/results/$RUN_ID"
+bash benchmarks/scripts/finish.sh "$RUN"
+```
+
+分步执行时，如有需要，将 `PLOT_PYTHON` 设为已安装这两个库的解释器路径。
+
+```bash
+read -r -p "Run ID: " RUN_ID
+RUN="build/benchmarks/v1/results/$RUN_ID"
+export TMPDIR="$PWD/build/benchmarks/v1/tmp"
+export MPLCONFIGDIR="$TMPDIR/mpl" XDG_CACHE_HOME="$TMPDIR/cache"
+mkdir -p "$TMPDIR"
+python3 benchmarks/scripts/summarize_v1.py "$RUN"
+if [[ -z "${PLOT_PYTHON:-}" && -x ../MyCppContainer/build/benchmark-plot-venv/bin/python ]]; then
+    export PLOT_PYTHON="$PWD/../MyCppContainer/build/benchmark-plot-venv/bin/python"
+fi
+"${PLOT_PYTHON:-python3}" benchmarks/scripts/plot_v1.py "$RUN"
+bash benchmarks/scripts/package_v1.sh "$RUN"
+```
+
+首个全量包为 `build/benchmarks/v1/MyCppAllocator_V1_Benchmark.zip`，后续包使用独立后缀。对输出路径执行 `unzip -t`，在解压顶层执行 `sha256sum -c SHA256SUMS`。`REPORT.md` 描述本次结果，`source_snapshot/` 中的版本报告记录历史基线。
+
+### 可选复测
+
+使用新完成汇总的全量运行，保持原二进制目录不变。第一个脚本选取 CV 超过 5% 的用例，第二个为 B4 Activate64 的每个变体启动独立进程。两者均保留已有原始复测文件。
+
+```bash
+read -r -p "Run ID: " RUN_ID
+RUN="build/benchmarks/v1/results/$RUN_ID"
+export TMPDIR="$PWD/build/benchmarks/v1/tmp"
+python3 benchmarks/scripts/recheck_v1.py "$RUN"
+bash benchmarks/scripts/recheck_activation.sh "$RUN"
+bash benchmarks/scripts/finish.sh "$RUN"
+```
+
+### 可选的 Sanitizer 检查
+
+验证程序使用单独目录，正式测量使用 Release。
+
+```bash
+mkdir -p build/benchmarks/verification/check
+export TMPDIR="$PWD/build/benchmarks/verification"
+cmake -S benchmarks -B build/benchmarks/verification -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_COMPILER=g++ -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer"
+cmake --build build/benchmarks/verification --parallel 2
+export ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1
+taskset -c 2 build/benchmarks/verification/bin/validate build/benchmarks/verification/check
+for app in allocation_bench unpooled_bench growth_bench pool_metadata_bench chunk_policy_bench pmr_container_bench; do
+  taskset -c 2 "build/benchmarks/verification/bin/$app" --benchmark_dry_run || break
+done
+taskset -c 2 build/benchmarks/verification/bin/memory_efficiency > build/benchmarks/verification/check/memory.csv
+taskset -c 2 build/benchmarks/verification/bin/latency_bench smoke > build/benchmarks/verification/check/samples.csv
+```
+
+## 跨版本比较
+
+实验使用当前签出的 `include/`。每个版本使用独立签出和构建目录，保留提交、工作区状态、源码哈希、编译选项、环境和归档校验值。即使固定种子，标准库分布和洗牌实现也可能改变，因此应比对 `raw/requests.csv` 及槽位顺序。优先与上一版对照相同用例、单位和计时边界。

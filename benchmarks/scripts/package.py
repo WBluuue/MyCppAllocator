@@ -18,9 +18,20 @@ for path in Path('benchmarks').rglob('*'):
             update=r/'reproduction'/path
             update.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(path,update)
-for name in ['README.md','methodology.md','limitations.md']:
-    shutil.copyfile('benchmarks/'+name,r/name)
-shutil.copyfile('benchmarks/README.md',r/'reproduction/commands.md')
+# Keep published baseline figures and tables beside their report, separate from this run.
+v1=Path('benchmarks/size_class_allocator/v1')
+for folder in ('figures','data'):
+    for path in (v1/folder).glob('*'):
+        if path.suffix in ('.png','.csv','.txt','.sha256') and not (s/path).exists():
+            (s/path).parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(path,s/path)
+(r/'README.md').write_text(
+    '# MyCppAllocator V1\n\n[Run results](REPORT.md) · [Matrix](experiment_matrix.csv) · '
+    '[Reproduction](reproduction/commands.md)\n\n'
+    'Run commands from source_snapshot/. The reports under source_snapshot/benchmarks/ '
+    'describe the published baseline. See raw/, processed/ and figures/ for this run.\n')
+overview=(s/'benchmarks/README.md').read_text()
+(r/'reproduction/commands.md').write_text(overview.replace('](','](../source_snapshot/benchmarks/'))
 inv=json.loads((r/'processed/inventory.json').read_text())
 required=['experiment_matrix.csv','logs/correctness.log','logs/validation.log','logs/smoke_test.log','environment/compile_commands.json','raw/requests.csv','REPORT.md']
 for g,state in m['groups'].items():

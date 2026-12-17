@@ -1,0 +1,655 @@
+group,benchmark_name,allocator,mode,workload,n,timing_scope,unit
+B1,B1/Direct/Interleaved/Fixed8A8/4096,Direct,Interleaved,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Fixed24A8/4096,Direct,Interleaved,Fixed24A8,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Fixed64A8/4096,Direct,Interleaved,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Fixed64A64/4096,Direct,Interleaved,Fixed64A64,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Fixed256A16/4096,Direct,Interleaved,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Fixed512A64/4096,Direct,Interleaved,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Uniform/4096,Direct,Interleaved,Uniform,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/ShuffledUniform/4096,Direct,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Random/4096,Direct,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Unpooled/4096,Direct,Interleaved,Unpooled,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Interleaved/Mixed/4096,Direct,Interleaved,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Fixed64A8/256,Direct,Batch,Fixed64A8,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/ShuffledUniform/256,Direct,Batch,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Random/256,Direct,Batch,Random,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Mixed/256,Direct,Batch,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Churn/ShuffledUniform/256,Direct,Churn,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Churn/Mixed/256,Direct,Churn,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Fixed64A8/4096,Direct,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/ShuffledUniform/4096,Direct,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Random/4096,Direct,Batch,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Batch/Mixed/4096,Direct,Batch,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Churn/ShuffledUniform/4096,Direct,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Churn/Mixed/4096,Direct,Churn,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Cold/Fixed64A8/4096,Direct,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/Direct/Cold/Random/4096,Direct,Cold,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed8A8/4096,PMR,Interleaved,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed24A8/4096,PMR,Interleaved,Fixed24A8,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed64A8/4096,PMR,Interleaved,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed64A64/4096,PMR,Interleaved,Fixed64A64,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed256A16/4096,PMR,Interleaved,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Fixed512A64/4096,PMR,Interleaved,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Uniform/4096,PMR,Interleaved,Uniform,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/ShuffledUniform/4096,PMR,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Random/4096,PMR,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Unpooled/4096,PMR,Interleaved,Unpooled,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Interleaved/Mixed/4096,PMR,Interleaved,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Fixed64A8/256,PMR,Batch,Fixed64A8,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/ShuffledUniform/256,PMR,Batch,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Random/256,PMR,Batch,Random,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Mixed/256,PMR,Batch,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Churn/ShuffledUniform/256,PMR,Churn,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Churn/Mixed/256,PMR,Churn,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Fixed64A8/4096,PMR,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/ShuffledUniform/4096,PMR,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Random/4096,PMR,Batch,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Batch/Mixed/4096,PMR,Batch,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Churn/ShuffledUniform/4096,PMR,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Churn/Mixed/4096,PMR,Churn,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Cold/Fixed64A8/4096,PMR,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/PMR/Cold/Random/4096,PMR,Cold,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed8A8/4096,StdPool,Interleaved,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed24A8/4096,StdPool,Interleaved,Fixed24A8,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed64A8/4096,StdPool,Interleaved,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed64A64/4096,StdPool,Interleaved,Fixed64A64,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed256A16/4096,StdPool,Interleaved,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Fixed512A64/4096,StdPool,Interleaved,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Uniform/4096,StdPool,Interleaved,Uniform,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/ShuffledUniform/4096,StdPool,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Random/4096,StdPool,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Unpooled/4096,StdPool,Interleaved,Unpooled,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Interleaved/Mixed/4096,StdPool,Interleaved,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Fixed64A8/256,StdPool,Batch,Fixed64A8,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/ShuffledUniform/256,StdPool,Batch,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Random/256,StdPool,Batch,Random,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Mixed/256,StdPool,Batch,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Churn/ShuffledUniform/256,StdPool,Churn,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Churn/Mixed/256,StdPool,Churn,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Fixed64A8/4096,StdPool,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/ShuffledUniform/4096,StdPool,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Random/4096,StdPool,Batch,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Batch/Mixed/4096,StdPool,Batch,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Churn/ShuffledUniform/4096,StdPool,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Churn/Mixed/4096,StdPool,Churn,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Cold/Fixed64A8/4096,StdPool,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/StdPool/Cold/Random/4096,StdPool,Cold,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed8A8/4096,NewDelete,Interleaved,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed24A8/4096,NewDelete,Interleaved,Fixed24A8,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed64A8/4096,NewDelete,Interleaved,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed64A64/4096,NewDelete,Interleaved,Fixed64A64,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed256A16/4096,NewDelete,Interleaved,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Fixed512A64/4096,NewDelete,Interleaved,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Uniform/4096,NewDelete,Interleaved,Uniform,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/ShuffledUniform/4096,NewDelete,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Random/4096,NewDelete,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Unpooled/4096,NewDelete,Interleaved,Unpooled,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Interleaved/Mixed/4096,NewDelete,Interleaved,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Fixed64A8/256,NewDelete,Batch,Fixed64A8,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/ShuffledUniform/256,NewDelete,Batch,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Random/256,NewDelete,Batch,Random,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Mixed/256,NewDelete,Batch,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Churn/ShuffledUniform/256,NewDelete,Churn,ShuffledUniform,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Churn/Mixed/256,NewDelete,Churn,Mixed,256,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Fixed64A8/4096,NewDelete,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/ShuffledUniform/4096,NewDelete,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Random/4096,NewDelete,Batch,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Batch/Mixed/4096,NewDelete,Batch,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Churn/ShuffledUniform/4096,NewDelete,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Churn/Mixed/4096,NewDelete,Churn,Mixed,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Cold/Fixed64A8/4096,NewDelete,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/NewDelete/Cold/Random/4096,NewDelete,Cold,Random,4096,"CPU and wall, timed loop",pair
+B1,B1/FixedPool/Interleaved/Fixed24A8/4096,FixedPool,Interleaved,Fixed24A8,4096,"CPU and wall, timed loop",pair
+B1,B1/FixedPool/Interleaved/Fixed64A8/4096,FixedPool,Interleaved,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B1,B1/FixedPool/Interleaved/Fixed512A64/4096,FixedPool,Interleaved,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B1,B1/FixedPool/Batch/Fixed64A8/256,FixedPool,Batch,Fixed64A8,256,"CPU and wall, timed loop",pair
+B1,B1/FixedPool/Batch/Fixed64A8/4096,FixedPool,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B2,B2/Direct/Allocate/513A8/1,Direct,Allocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/Direct/Deallocate/513A8/1,Direct,Deallocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Pair/513A8/1,Direct,Pair,513A8,1,"CPU and wall, timed loop",pair
+B2,B2/Direct/Allocate/4096A16/1,Direct,Allocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/Direct/Deallocate/4096A16/1,Direct,Deallocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Pair/4096A16/1,Direct,Pair,4096A16,1,"CPU and wall, timed loop",pair
+B2,B2/Direct/Allocate/65536A64/1,Direct,Allocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/Direct/Deallocate/65536A64/1,Direct,Deallocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Pair/65536A64/1,Direct,Pair,65536A64,1,"CPU and wall, timed loop",pair
+B2,B2/Direct/Allocate/32A128/1,Direct,Allocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/Direct/Deallocate/32A128/1,Direct,Deallocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Pair/32A128/1,Direct,Pair,32A128,1,"CPU and wall, timed loop",pair
+B2,B2/PMR/Allocate/513A8/1,PMR,Allocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/PMR/Deallocate/513A8/1,PMR,Deallocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/PMR/Pair/513A8/1,PMR,Pair,513A8,1,"CPU and wall, timed loop",pair
+B2,B2/PMR/Allocate/4096A16/1,PMR,Allocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/PMR/Deallocate/4096A16/1,PMR,Deallocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/PMR/Pair/4096A16/1,PMR,Pair,4096A16,1,"CPU and wall, timed loop",pair
+B2,B2/PMR/Allocate/65536A64/1,PMR,Allocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/PMR/Deallocate/65536A64/1,PMR,Deallocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/PMR/Pair/65536A64/1,PMR,Pair,65536A64,1,"CPU and wall, timed loop",pair
+B2,B2/PMR/Allocate/32A128/1,PMR,Allocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/PMR/Deallocate/32A128/1,PMR,Deallocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/PMR/Pair/32A128/1,PMR,Pair,32A128,1,"CPU and wall, timed loop",pair
+B2,B2/StdPool/Allocate/513A8/1,StdPool,Allocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/StdPool/Deallocate/513A8/1,StdPool,Deallocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/StdPool/Pair/513A8/1,StdPool,Pair,513A8,1,"CPU and wall, timed loop",pair
+B2,B2/StdPool/Allocate/4096A16/1,StdPool,Allocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/StdPool/Deallocate/4096A16/1,StdPool,Deallocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/StdPool/Pair/4096A16/1,StdPool,Pair,4096A16,1,"CPU and wall, timed loop",pair
+B2,B2/StdPool/Allocate/65536A64/1,StdPool,Allocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/StdPool/Deallocate/65536A64/1,StdPool,Deallocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/StdPool/Pair/65536A64/1,StdPool,Pair,65536A64,1,"CPU and wall, timed loop",pair
+B2,B2/StdPool/Allocate/32A128/1,StdPool,Allocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/StdPool/Deallocate/32A128/1,StdPool,Deallocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/StdPool/Pair/32A128/1,StdPool,Pair,32A128,1,"CPU and wall, timed loop",pair
+B2,B2/NewDelete/Allocate/513A8/1,NewDelete,Allocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/NewDelete/Deallocate/513A8/1,NewDelete,Deallocate,513A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/NewDelete/Pair/513A8/1,NewDelete,Pair,513A8,1,"CPU and wall, timed loop",pair
+B2,B2/NewDelete/Allocate/4096A16/1,NewDelete,Allocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/NewDelete/Deallocate/4096A16/1,NewDelete,Deallocate,4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/NewDelete/Pair/4096A16/1,NewDelete,Pair,4096A16,1,"CPU and wall, timed loop",pair
+B2,B2/NewDelete/Allocate/65536A64/1,NewDelete,Allocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/NewDelete/Deallocate/65536A64/1,NewDelete,Deallocate,65536A64,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/NewDelete/Pair/65536A64/1,NewDelete,Pair,65536A64,1,"CPU and wall, timed loop",pair
+B2,B2/NewDelete/Allocate/32A128/1,NewDelete,Allocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B2,B2/NewDelete/Deallocate/32A128/1,NewDelete,Deallocate,32A128,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/NewDelete/Pair/32A128/1,NewDelete,Pair,32A128,1,"CPU and wall, timed loop",pair
+B2,B2/Direct/First/Lookup4096A16/1,Direct,First,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/1,Direct,Middle,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/1,Direct,Last,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/1,Direct,Random,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/1,Slots,First,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/1,Slots,Middle,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/1,Slots,Last,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/1,Slots,Random,Lookup4096A16,1,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/First/Lookup4096A16/4,Direct,First,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/4,Direct,Middle,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/4,Direct,Last,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/4,Direct,Random,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/4,Slots,First,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/4,Slots,Middle,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/4,Slots,Last,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/4,Slots,Random,Lookup4096A16,4,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/First/Lookup4096A16/16,Direct,First,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/16,Direct,Middle,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/16,Direct,Last,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/16,Direct,Random,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/16,Slots,First,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/16,Slots,Middle,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/16,Slots,Last,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/16,Slots,Random,Lookup4096A16,16,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/First/Lookup4096A16/64,Direct,First,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/64,Direct,Middle,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/64,Direct,Last,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/64,Direct,Random,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/64,Slots,First,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/64,Slots,Middle,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/64,Slots,Last,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/64,Slots,Random,Lookup4096A16,64,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/First/Lookup4096A16/256,Direct,First,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/256,Direct,Middle,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/256,Direct,Last,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/256,Direct,Random,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/256,Slots,First,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/256,Slots,Middle,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/256,Slots,Last,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/256,Slots,Random,Lookup4096A16,256,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/First/Lookup4096A16/1024,Direct,First,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Middle/Lookup4096A16/1024,Direct,Middle,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Last/Lookup4096A16/1024,Direct,Last,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Direct/Random/Lookup4096A16/1024,Direct,Random,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/First/Lookup4096A16/1024,Slots,First,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Middle/Lookup4096A16/1024,Slots,Middle,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Last/Lookup4096A16/1024,Slots,Last,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B2,B2/Slots/Random/Lookup4096A16/1024,Slots,Random,Lookup4096A16,1024,steady_clock event_ns excluding preparation; CPU/real cover harness,deallocate
+B3,B3/Direct/Reuse/Fixed64A8/0,Direct,Reuse,Fixed64A8,0,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/First/Fixed64A8/1,Direct,First,Fixed64A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Bump/Fixed64A8/2,Direct,Bump,Fixed64A8,2,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Growth/Fixed64A8/65,Direct,Growth,Fixed64A8,65,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Growth/Fixed64A8/129,Direct,Growth,Fixed64A8,129,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Growth/Fixed64A8/193,Direct,Growth,Fixed64A8,193,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Metadata/Fixed64A8/257,Direct,Metadata,Fixed64A8,257,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/Direct/Metadata/Fixed64A8/513,Direct,Metadata,Fixed64A8,513,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Reuse/Fixed64A8/0,FixedPool,Reuse,Fixed64A8,0,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/First/Fixed64A8/1,FixedPool,First,Fixed64A8,1,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Bump/Fixed64A8/2,FixedPool,Bump,Fixed64A8,2,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Growth/Fixed64A8/65,FixedPool,Growth,Fixed64A8,65,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Growth/Fixed64A8/129,FixedPool,Growth,Fixed64A8,129,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Growth/Fixed64A8/193,FixedPool,Growth,Fixed64A8,193,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Metadata/Fixed64A8/257,FixedPool,Metadata,Fixed64A8,257,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B3,B3/FixedPool/Metadata/Fixed64A8/513,FixedPool,Metadata,Fixed64A8,513,steady_clock event_ns excluding preparation; CPU/real cover harness,allocate
+B4,B4/Array/Construct/Classes/0,Array,Construct,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,construct
+B4,B4/Array/Destroy/Classes/0,Array,Destroy,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,destroy
+B4,B4/Array/Lifecycle/Classes/0,Array,Lifecycle,Classes,0,"CPU and wall, timed loop",construct + destroy
+B4,B4/Array/Activate/Classes/1,Array,Activate,Classes,1,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/Array/Activate/Classes/8,Array,Activate,Classes,8,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/Array/Activate/Classes/16,Array,Activate,Classes,16,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/Array/Activate/Classes/32,Array,Activate,Classes,32,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/Array/Activate/Classes/64,Array,Activate,Classes,64,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/Array/Interleaved/ShuffledUniform/4096,Array,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/Array/Interleaved/Random/4096,Array,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/Array/Batch/ShuffledUniform/4096,Array,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/Array/Batch/Random/4096,Array,Batch,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/Array/Churn/ShuffledUniform/4096,Array,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/Array/Churn/Random/4096,Array,Churn,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Construct/Classes/0,UniquePtrLazy,Construct,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,construct
+B4,B4/UniquePtrLazy/Destroy/Classes/0,UniquePtrLazy,Destroy,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,destroy
+B4,B4/UniquePtrLazy/Lifecycle/Classes/0,UniquePtrLazy,Lifecycle,Classes,0,"CPU and wall, timed loop",construct + destroy
+B4,B4/UniquePtrLazy/Activate/Classes/1,UniquePtrLazy,Activate,Classes,1,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/UniquePtrLazy/Activate/Classes/8,UniquePtrLazy,Activate,Classes,8,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/UniquePtrLazy/Activate/Classes/16,UniquePtrLazy,Activate,Classes,16,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/UniquePtrLazy/Activate/Classes/32,UniquePtrLazy,Activate,Classes,32,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/UniquePtrLazy/Activate/Classes/64,UniquePtrLazy,Activate,Classes,64,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/UniquePtrLazy/Interleaved/ShuffledUniform/4096,UniquePtrLazy,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Interleaved/Random/4096,UniquePtrLazy,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Batch/ShuffledUniform/4096,UniquePtrLazy,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Batch/Random/4096,UniquePtrLazy,Batch,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Churn/ShuffledUniform/4096,UniquePtrLazy,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/UniquePtrLazy/Churn/Random/4096,UniquePtrLazy,Churn,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Construct/Classes/0,OptionalLazy,Construct,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,construct
+B4,B4/OptionalLazy/Destroy/Classes/0,OptionalLazy,Destroy,Classes,0,steady_clock event_ns excluding preparation; CPU/real cover harness,destroy
+B4,B4/OptionalLazy/Lifecycle/Classes/0,OptionalLazy,Lifecycle,Classes,0,"CPU and wall, timed loop",construct + destroy
+B4,B4/OptionalLazy/Activate/Classes/1,OptionalLazy,Activate,Classes,1,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/OptionalLazy/Activate/Classes/8,OptionalLazy,Activate,Classes,8,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/OptionalLazy/Activate/Classes/16,OptionalLazy,Activate,Classes,16,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/OptionalLazy/Activate/Classes/32,OptionalLazy,Activate,Classes,32,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/OptionalLazy/Activate/Classes/64,OptionalLazy,Activate,Classes,64,steady_clock event_ns excluding preparation; CPU/real cover harness,activate
+B4,B4/OptionalLazy/Interleaved/ShuffledUniform/4096,OptionalLazy,Interleaved,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Interleaved/Random/4096,OptionalLazy,Interleaved,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Batch/ShuffledUniform/4096,OptionalLazy,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Batch/Random/4096,OptionalLazy,Batch,Random,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Churn/ShuffledUniform/4096,OptionalLazy,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B4,B4/OptionalLazy/Churn/Random/4096,OptionalLazy,Churn,Random,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed8A8/16,Hybrid,Cold,Fixed8A8,16,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed8A8/64,Hybrid,Cold,Fixed8A8,64,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed8A8/256,Hybrid,Cold,Fixed8A8,256,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed8A8/4096,Hybrid,Cold,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Batch/Fixed8A8/4096,Hybrid,Batch,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed64A8/16,Hybrid,Cold,Fixed64A8,16,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed64A8/64,Hybrid,Cold,Fixed64A8,64,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed64A8/256,Hybrid,Cold,Fixed64A8,256,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed64A8/4096,Hybrid,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Batch/Fixed64A8/4096,Hybrid,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed256A16/16,Hybrid,Cold,Fixed256A16,16,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed256A16/64,Hybrid,Cold,Fixed256A16,64,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed256A16/256,Hybrid,Cold,Fixed256A16,256,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed256A16/4096,Hybrid,Cold,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Batch/Fixed256A16/4096,Hybrid,Batch,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed512A64/16,Hybrid,Cold,Fixed512A64,16,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed512A64/64,Hybrid,Cold,Fixed512A64,64,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed512A64/256,Hybrid,Cold,Fixed512A64,256,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/Fixed512A64/4096,Hybrid,Cold,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Batch/Fixed512A64/4096,Hybrid,Batch,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Cold/ShuffledUniform/4096,Hybrid,Cold,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Batch/ShuffledUniform/4096,Hybrid,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Churn/ShuffledUniform/4096,Hybrid,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/Hybrid/Churn/Random/256,Hybrid,Churn,Random,256,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed8A8/16,FixedBytes,Cold,Fixed8A8,16,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed8A8/64,FixedBytes,Cold,Fixed8A8,64,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed8A8/256,FixedBytes,Cold,Fixed8A8,256,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed8A8/4096,FixedBytes,Cold,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Batch/Fixed8A8/4096,FixedBytes,Batch,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed64A8/16,FixedBytes,Cold,Fixed64A8,16,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed64A8/64,FixedBytes,Cold,Fixed64A8,64,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed64A8/256,FixedBytes,Cold,Fixed64A8,256,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed64A8/4096,FixedBytes,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Batch/Fixed64A8/4096,FixedBytes,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed256A16/16,FixedBytes,Cold,Fixed256A16,16,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed256A16/64,FixedBytes,Cold,Fixed256A16,64,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed256A16/256,FixedBytes,Cold,Fixed256A16,256,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed256A16/4096,FixedBytes,Cold,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Batch/Fixed256A16/4096,FixedBytes,Batch,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed512A64/16,FixedBytes,Cold,Fixed512A64,16,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed512A64/64,FixedBytes,Cold,Fixed512A64,64,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed512A64/256,FixedBytes,Cold,Fixed512A64,256,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/Fixed512A64/4096,FixedBytes,Cold,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Batch/Fixed512A64/4096,FixedBytes,Batch,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Cold/ShuffledUniform/4096,FixedBytes,Cold,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Batch/ShuffledUniform/4096,FixedBytes,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Churn/ShuffledUniform/4096,FixedBytes,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedBytes/Churn/Random/256,FixedBytes,Churn,Random,256,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed8A8/16,FixedCount,Cold,Fixed8A8,16,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed8A8/64,FixedCount,Cold,Fixed8A8,64,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed8A8/256,FixedCount,Cold,Fixed8A8,256,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed8A8/4096,FixedCount,Cold,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Batch/Fixed8A8/4096,FixedCount,Batch,Fixed8A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed64A8/16,FixedCount,Cold,Fixed64A8,16,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed64A8/64,FixedCount,Cold,Fixed64A8,64,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed64A8/256,FixedCount,Cold,Fixed64A8,256,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed64A8/4096,FixedCount,Cold,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Batch/Fixed64A8/4096,FixedCount,Batch,Fixed64A8,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed256A16/16,FixedCount,Cold,Fixed256A16,16,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed256A16/64,FixedCount,Cold,Fixed256A16,64,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed256A16/256,FixedCount,Cold,Fixed256A16,256,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed256A16/4096,FixedCount,Cold,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Batch/Fixed256A16/4096,FixedCount,Batch,Fixed256A16,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed512A64/16,FixedCount,Cold,Fixed512A64,16,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed512A64/64,FixedCount,Cold,Fixed512A64,64,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed512A64/256,FixedCount,Cold,Fixed512A64,256,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/Fixed512A64/4096,FixedCount,Cold,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Batch/Fixed512A64/4096,FixedCount,Batch,Fixed512A64,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Cold/ShuffledUniform/4096,FixedCount,Cold,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Batch/ShuffledUniform/4096,FixedCount,Batch,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Churn/ShuffledUniform/4096,FixedCount,Churn,ShuffledUniform,4096,"CPU and wall, timed loop",pair
+B5,B5/FixedCount/Churn/Random/256,FixedCount,Churn,Random,256,"CPU and wall, timed loop",pair
+B6,B6/PMR/Push/Vector/16,PMR,Push,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Vector/16,PMR,Reserve,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Sized/Vector/16,PMR,Sized,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reuse/Vector/16,PMR,Reuse,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Push/Vector/128,PMR,Push,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Vector/128,PMR,Reserve,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Sized/Vector/128,PMR,Sized,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reuse/Vector/128,PMR,Reuse,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Push/Vector/1024,PMR,Push,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Vector/1024,PMR,Reserve,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Sized/Vector/1024,PMR,Sized,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reuse/Vector/1024,PMR,Reuse,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Push/Vector/8192,PMR,Push,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Vector/8192,PMR,Reserve,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Sized/Vector/8192,PMR,Sized,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reuse/Vector/8192,PMR,Reuse,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Clear/List/128,PMR,Clear,List,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Build/List/128,PMR,Build,List,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Churn/List/128,PMR,Churn,List,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Build/Map/128,PMR,Build,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Map/128,PMR,Reserve,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Churn/Map/128,PMR,Churn,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Clear/List/1024,PMR,Clear,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Build/List/1024,PMR,Build,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Churn/List/1024,PMR,Churn,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Build/Map/1024,PMR,Build,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Reserve/Map/1024,PMR,Reserve,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Churn/Map/1024,PMR,Churn,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Assign/String/8,PMR,Assign,String,8,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Assign/String/32,PMR,Assign,String,32,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Assign/String/1024,PMR,Assign,String,1024,"CPU and wall, timed loop",container workload
+B6,B6/PMR/Append/String/1024,PMR,Append,String,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Push/Vector/16,StdPool,Push,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Vector/16,StdPool,Reserve,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Sized/Vector/16,StdPool,Sized,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reuse/Vector/16,StdPool,Reuse,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Push/Vector/128,StdPool,Push,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Vector/128,StdPool,Reserve,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Sized/Vector/128,StdPool,Sized,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reuse/Vector/128,StdPool,Reuse,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Push/Vector/1024,StdPool,Push,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Vector/1024,StdPool,Reserve,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Sized/Vector/1024,StdPool,Sized,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reuse/Vector/1024,StdPool,Reuse,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Push/Vector/8192,StdPool,Push,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Vector/8192,StdPool,Reserve,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Sized/Vector/8192,StdPool,Sized,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reuse/Vector/8192,StdPool,Reuse,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Clear/List/128,StdPool,Clear,List,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Build/List/128,StdPool,Build,List,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Churn/List/128,StdPool,Churn,List,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Build/Map/128,StdPool,Build,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Map/128,StdPool,Reserve,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Churn/Map/128,StdPool,Churn,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Clear/List/1024,StdPool,Clear,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Build/List/1024,StdPool,Build,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Churn/List/1024,StdPool,Churn,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Build/Map/1024,StdPool,Build,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Reserve/Map/1024,StdPool,Reserve,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Churn/Map/1024,StdPool,Churn,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Assign/String/8,StdPool,Assign,String,8,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Assign/String/32,StdPool,Assign,String,32,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Assign/String/1024,StdPool,Assign,String,1024,"CPU and wall, timed loop",container workload
+B6,B6/StdPool/Append/String/1024,StdPool,Append,String,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Push/Vector/16,NewDelete,Push,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Vector/16,NewDelete,Reserve,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Sized/Vector/16,NewDelete,Sized,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reuse/Vector/16,NewDelete,Reuse,Vector,16,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Push/Vector/128,NewDelete,Push,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Vector/128,NewDelete,Reserve,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Sized/Vector/128,NewDelete,Sized,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reuse/Vector/128,NewDelete,Reuse,Vector,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Push/Vector/1024,NewDelete,Push,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Vector/1024,NewDelete,Reserve,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Sized/Vector/1024,NewDelete,Sized,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reuse/Vector/1024,NewDelete,Reuse,Vector,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Push/Vector/8192,NewDelete,Push,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Vector/8192,NewDelete,Reserve,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Sized/Vector/8192,NewDelete,Sized,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reuse/Vector/8192,NewDelete,Reuse,Vector,8192,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Clear/List/128,NewDelete,Clear,List,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Build/List/128,NewDelete,Build,List,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Churn/List/128,NewDelete,Churn,List,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Build/Map/128,NewDelete,Build,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Map/128,NewDelete,Reserve,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Churn/Map/128,NewDelete,Churn,Map,128,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Clear/List/1024,NewDelete,Clear,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Build/List/1024,NewDelete,Build,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Churn/List/1024,NewDelete,Churn,List,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Build/Map/1024,NewDelete,Build,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Reserve/Map/1024,NewDelete,Reserve,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Churn/Map/1024,NewDelete,Churn,Map,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Assign/String/8,NewDelete,Assign,String,8,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Assign/String/32,NewDelete,Assign,String,32,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Assign/String/1024,NewDelete,Assign,String,1024,"CPU and wall, timed loop",container workload
+B6,B6/NewDelete/Append/String/1024,NewDelete,Append,String,1024,"CPU and wall, timed loop",container workload
+B7,B7/Direct/Batch/Fixed8A8/256,Direct,Batch,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed8A8/4096,Direct,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed24A8/256,Direct,Batch,Fixed24A8,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed24A8/4096,Direct,Batch,Fixed24A8,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed64A8/256,Direct,Batch,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed64A8/4096,Direct,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed64A64/256,Direct,Batch,Fixed64A64,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed64A64/4096,Direct,Batch,Fixed64A64,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed256A16/256,Direct,Batch,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed256A16/4096,Direct,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed512A64/256,Direct,Batch,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Fixed512A64/4096,Direct,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Uniform/256,Direct,Batch,Uniform,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Uniform/4096,Direct,Batch,Uniform,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/ShuffledUniform/256,Direct,Batch,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/ShuffledUniform/4096,Direct,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Random/256,Direct,Batch,Random,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Random/4096,Direct,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Unpooled/256,Direct,Batch,Unpooled,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Unpooled/4096,Direct,Batch,Unpooled,4096,upstream snapshots,bytes
+B7,B7/Direct/Batch/Mixed/256,Direct,Batch,Mixed,256,upstream snapshots,bytes
+B7,B7/Direct/Batch/Mixed/4096,Direct,Batch,Mixed,4096,upstream snapshots,bytes
+B7,B7/Direct/Churn/ShuffledUniform/256,Direct,Churn,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/Direct/Churn/ShuffledUniform/4096,Direct,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Direct/Churn/Random/256,Direct,Churn,Random,256,upstream snapshots,bytes
+B7,B7/Direct/Churn/Random/4096,Direct,Churn,Random,4096,upstream snapshots,bytes
+B7,B7/Direct/Churn/Mixed/256,Direct,Churn,Mixed,256,upstream snapshots,bytes
+B7,B7/Direct/Churn/Mixed/4096,Direct,Churn,Mixed,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed8A8/256,PMR,Batch,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed8A8/4096,PMR,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed24A8/256,PMR,Batch,Fixed24A8,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed24A8/4096,PMR,Batch,Fixed24A8,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed64A8/256,PMR,Batch,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed64A8/4096,PMR,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed64A64/256,PMR,Batch,Fixed64A64,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed64A64/4096,PMR,Batch,Fixed64A64,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed256A16/256,PMR,Batch,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed256A16/4096,PMR,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed512A64/256,PMR,Batch,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Fixed512A64/4096,PMR,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Uniform/256,PMR,Batch,Uniform,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Uniform/4096,PMR,Batch,Uniform,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/ShuffledUniform/256,PMR,Batch,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/ShuffledUniform/4096,PMR,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Random/256,PMR,Batch,Random,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Random/4096,PMR,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Unpooled/256,PMR,Batch,Unpooled,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Unpooled/4096,PMR,Batch,Unpooled,4096,upstream snapshots,bytes
+B7,B7/PMR/Batch/Mixed/256,PMR,Batch,Mixed,256,upstream snapshots,bytes
+B7,B7/PMR/Batch/Mixed/4096,PMR,Batch,Mixed,4096,upstream snapshots,bytes
+B7,B7/PMR/Churn/ShuffledUniform/256,PMR,Churn,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/PMR/Churn/ShuffledUniform/4096,PMR,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/PMR/Churn/Random/256,PMR,Churn,Random,256,upstream snapshots,bytes
+B7,B7/PMR/Churn/Random/4096,PMR,Churn,Random,4096,upstream snapshots,bytes
+B7,B7/PMR/Churn/Mixed/256,PMR,Churn,Mixed,256,upstream snapshots,bytes
+B7,B7/PMR/Churn/Mixed/4096,PMR,Churn,Mixed,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed8A8/256,StdPool,Batch,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed8A8/4096,StdPool,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed24A8/256,StdPool,Batch,Fixed24A8,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed24A8/4096,StdPool,Batch,Fixed24A8,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed64A8/256,StdPool,Batch,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed64A8/4096,StdPool,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed64A64/256,StdPool,Batch,Fixed64A64,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed64A64/4096,StdPool,Batch,Fixed64A64,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed256A16/256,StdPool,Batch,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed256A16/4096,StdPool,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed512A64/256,StdPool,Batch,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Fixed512A64/4096,StdPool,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Uniform/256,StdPool,Batch,Uniform,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Uniform/4096,StdPool,Batch,Uniform,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/ShuffledUniform/256,StdPool,Batch,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/ShuffledUniform/4096,StdPool,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Random/256,StdPool,Batch,Random,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Random/4096,StdPool,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Unpooled/256,StdPool,Batch,Unpooled,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Unpooled/4096,StdPool,Batch,Unpooled,4096,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Mixed/256,StdPool,Batch,Mixed,256,upstream snapshots,bytes
+B7,B7/StdPool/Batch/Mixed/4096,StdPool,Batch,Mixed,4096,upstream snapshots,bytes
+B7,B7/StdPool/Churn/ShuffledUniform/256,StdPool,Churn,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/StdPool/Churn/ShuffledUniform/4096,StdPool,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/StdPool/Churn/Random/256,StdPool,Churn,Random,256,upstream snapshots,bytes
+B7,B7/StdPool/Churn/Random/4096,StdPool,Churn,Random,4096,upstream snapshots,bytes
+B7,B7/StdPool/Churn/Mixed/256,StdPool,Churn,Mixed,256,upstream snapshots,bytes
+B7,B7/StdPool/Churn/Mixed/4096,StdPool,Churn,Mixed,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed8A8/256,NewDelete,Batch,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed8A8/4096,NewDelete,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed24A8/256,NewDelete,Batch,Fixed24A8,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed24A8/4096,NewDelete,Batch,Fixed24A8,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed64A8/256,NewDelete,Batch,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed64A8/4096,NewDelete,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed64A64/256,NewDelete,Batch,Fixed64A64,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed64A64/4096,NewDelete,Batch,Fixed64A64,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed256A16/256,NewDelete,Batch,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed256A16/4096,NewDelete,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed512A64/256,NewDelete,Batch,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Fixed512A64/4096,NewDelete,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Uniform/256,NewDelete,Batch,Uniform,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Uniform/4096,NewDelete,Batch,Uniform,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/ShuffledUniform/256,NewDelete,Batch,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/ShuffledUniform/4096,NewDelete,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Random/256,NewDelete,Batch,Random,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Random/4096,NewDelete,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Unpooled/256,NewDelete,Batch,Unpooled,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Unpooled/4096,NewDelete,Batch,Unpooled,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Mixed/256,NewDelete,Batch,Mixed,256,upstream snapshots,bytes
+B7,B7/NewDelete/Batch/Mixed/4096,NewDelete,Batch,Mixed,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/ShuffledUniform/256,NewDelete,Churn,ShuffledUniform,256,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/ShuffledUniform/4096,NewDelete,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/Random/256,NewDelete,Churn,Random,256,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/Random/4096,NewDelete,Churn,Random,4096,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/Mixed/256,NewDelete,Churn,Mixed,256,upstream snapshots,bytes
+B7,B7/NewDelete/Churn/Mixed/4096,NewDelete,Churn,Mixed,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed8A8/16,Hybrid,Cold,Fixed8A8,16,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed8A8/64,Hybrid,Cold,Fixed8A8,64,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed8A8/256,Hybrid,Cold,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed8A8/4096,Hybrid,Cold,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Batch/Fixed8A8/4096,Hybrid,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed64A8/16,Hybrid,Cold,Fixed64A8,16,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed64A8/64,Hybrid,Cold,Fixed64A8,64,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed64A8/256,Hybrid,Cold,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed64A8/4096,Hybrid,Cold,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Batch/Fixed64A8/4096,Hybrid,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed256A16/16,Hybrid,Cold,Fixed256A16,16,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed256A16/64,Hybrid,Cold,Fixed256A16,64,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed256A16/256,Hybrid,Cold,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed256A16/4096,Hybrid,Cold,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Batch/Fixed256A16/4096,Hybrid,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed512A64/16,Hybrid,Cold,Fixed512A64,16,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed512A64/64,Hybrid,Cold,Fixed512A64,64,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed512A64/256,Hybrid,Cold,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/Fixed512A64/4096,Hybrid,Cold,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Batch/Fixed512A64/4096,Hybrid,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Cold/ShuffledUniform/4096,Hybrid,Cold,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Batch/ShuffledUniform/4096,Hybrid,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Churn/ShuffledUniform/4096,Hybrid,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Hybrid/Churn/Random/256,Hybrid,Churn,Random,256,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed8A8/16,FixedBytes,Cold,Fixed8A8,16,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed8A8/64,FixedBytes,Cold,Fixed8A8,64,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed8A8/256,FixedBytes,Cold,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed8A8/4096,FixedBytes,Cold,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Batch/Fixed8A8/4096,FixedBytes,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed64A8/16,FixedBytes,Cold,Fixed64A8,16,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed64A8/64,FixedBytes,Cold,Fixed64A8,64,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed64A8/256,FixedBytes,Cold,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed64A8/4096,FixedBytes,Cold,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Batch/Fixed64A8/4096,FixedBytes,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed256A16/16,FixedBytes,Cold,Fixed256A16,16,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed256A16/64,FixedBytes,Cold,Fixed256A16,64,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed256A16/256,FixedBytes,Cold,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed256A16/4096,FixedBytes,Cold,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Batch/Fixed256A16/4096,FixedBytes,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed512A64/16,FixedBytes,Cold,Fixed512A64,16,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed512A64/64,FixedBytes,Cold,Fixed512A64,64,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed512A64/256,FixedBytes,Cold,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/Fixed512A64/4096,FixedBytes,Cold,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Batch/Fixed512A64/4096,FixedBytes,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Cold/ShuffledUniform/4096,FixedBytes,Cold,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Batch/ShuffledUniform/4096,FixedBytes,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Churn/ShuffledUniform/4096,FixedBytes,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedBytes/Churn/Random/256,FixedBytes,Churn,Random,256,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed8A8/16,FixedCount,Cold,Fixed8A8,16,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed8A8/64,FixedCount,Cold,Fixed8A8,64,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed8A8/256,FixedCount,Cold,Fixed8A8,256,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed8A8/4096,FixedCount,Cold,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Batch/Fixed8A8/4096,FixedCount,Batch,Fixed8A8,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed64A8/16,FixedCount,Cold,Fixed64A8,16,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed64A8/64,FixedCount,Cold,Fixed64A8,64,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed64A8/256,FixedCount,Cold,Fixed64A8,256,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed64A8/4096,FixedCount,Cold,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Batch/Fixed64A8/4096,FixedCount,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed256A16/16,FixedCount,Cold,Fixed256A16,16,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed256A16/64,FixedCount,Cold,Fixed256A16,64,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed256A16/256,FixedCount,Cold,Fixed256A16,256,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed256A16/4096,FixedCount,Cold,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Batch/Fixed256A16/4096,FixedCount,Batch,Fixed256A16,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed512A64/16,FixedCount,Cold,Fixed512A64,16,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed512A64/64,FixedCount,Cold,Fixed512A64,64,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed512A64/256,FixedCount,Cold,Fixed512A64,256,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/Fixed512A64/4096,FixedCount,Cold,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Batch/Fixed512A64/4096,FixedCount,Batch,Fixed512A64,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Cold/ShuffledUniform/4096,FixedCount,Cold,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Batch/ShuffledUniform/4096,FixedCount,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Churn/ShuffledUniform/4096,FixedCount,Churn,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/FixedCount/Churn/Random/256,FixedCount,Churn,Random,256,upstream snapshots,bytes
+B7,B7/Array/Batch/Fixed64A8/4096,Array,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/Array/Batch/ShuffledUniform/4096,Array,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/Array/Batch/Random/4096,Array,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/UniquePtrLazy/Batch/Fixed64A8/4096,UniquePtrLazy,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/UniquePtrLazy/Batch/ShuffledUniform/4096,UniquePtrLazy,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/UniquePtrLazy/Batch/Random/4096,UniquePtrLazy,Batch,Random,4096,upstream snapshots,bytes
+B7,B7/OptionalLazy/Batch/Fixed64A8/4096,OptionalLazy,Batch,Fixed64A8,4096,upstream snapshots,bytes
+B7,B7/OptionalLazy/Batch/ShuffledUniform/4096,OptionalLazy,Batch,ShuffledUniform,4096,upstream snapshots,bytes
+B7,B7/OptionalLazy/Batch/Random/4096,OptionalLazy,Batch,Random,4096,upstream snapshots,bytes
+B8,B8/Clock/timer/Empty,Clock,timer,Empty,100000,single steady_clock interval,ns
+B8,B8/Direct/pair/Fixed64A8,Direct,pair,Fixed64A8,100000,single steady_clock interval,ns
+B8,B8/Direct/pair/ShuffledUniform,Direct,pair,ShuffledUniform,100000,single steady_clock interval,ns
+B8,B8/Direct/pair/Random,Direct,pair,Random,100000,single steady_clock interval,ns
+B8,B8/Direct/pair/MixedChurn,Direct,pair,MixedChurn,100000,single steady_clock interval,ns
+B8,B8/Direct/allocate/Unpooled,Direct,allocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/Direct/deallocate/Unpooled,Direct,deallocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/Direct/allocate/Growth1,Direct,allocate,Growth1,10000,single steady_clock interval,ns
+B8,B8/Direct/allocate/Growth65,Direct,allocate,Growth65,10000,single steady_clock interval,ns
+B8,B8/Direct/allocate/Growth257,Direct,allocate,Growth257,10000,single steady_clock interval,ns
+B8,B8/Direct/allocate/Growth513,Direct,allocate,Growth513,10000,single steady_clock interval,ns
+B8,B8/PMR/pair/Fixed64A8,PMR,pair,Fixed64A8,100000,single steady_clock interval,ns
+B8,B8/PMR/pair/ShuffledUniform,PMR,pair,ShuffledUniform,100000,single steady_clock interval,ns
+B8,B8/PMR/pair/Random,PMR,pair,Random,100000,single steady_clock interval,ns
+B8,B8/PMR/pair/MixedChurn,PMR,pair,MixedChurn,100000,single steady_clock interval,ns
+B8,B8/PMR/allocate/Unpooled,PMR,allocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/PMR/deallocate/Unpooled,PMR,deallocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/StdPool/pair/Fixed64A8,StdPool,pair,Fixed64A8,100000,single steady_clock interval,ns
+B8,B8/StdPool/pair/ShuffledUniform,StdPool,pair,ShuffledUniform,100000,single steady_clock interval,ns
+B8,B8/StdPool/pair/Random,StdPool,pair,Random,100000,single steady_clock interval,ns
+B8,B8/StdPool/pair/MixedChurn,StdPool,pair,MixedChurn,100000,single steady_clock interval,ns
+B8,B8/StdPool/allocate/Unpooled,StdPool,allocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/StdPool/deallocate/Unpooled,StdPool,deallocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/NewDelete/pair/Fixed64A8,NewDelete,pair,Fixed64A8,100000,single steady_clock interval,ns
+B8,B8/NewDelete/pair/ShuffledUniform,NewDelete,pair,ShuffledUniform,100000,single steady_clock interval,ns
+B8,B8/NewDelete/pair/Random,NewDelete,pair,Random,100000,single steady_clock interval,ns
+B8,B8/NewDelete/pair/MixedChurn,NewDelete,pair,MixedChurn,100000,single steady_clock interval,ns
+B8,B8/NewDelete/allocate/Unpooled,NewDelete,allocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/NewDelete/deallocate/Unpooled,NewDelete,deallocate,Unpooled,100000,single steady_clock interval,ns
+B8,B8/FixedPool/pair/Fixed64A8,FixedPool,pair,Fixed64A8,100000,single steady_clock interval,ns
+B8,B8/FixedPool/allocate/Growth1,FixedPool,allocate,Growth1,10000,single steady_clock interval,ns
+B8,B8/FixedPool/allocate/Growth65,FixedPool,allocate,Growth65,10000,single steady_clock interval,ns
+B8,B8/FixedPool/allocate/Growth257,FixedPool,allocate,Growth257,10000,single steady_clock interval,ns
+B8,B8/FixedPool/allocate/Growth513,FixedPool,allocate,Growth513,10000,single steady_clock interval,ns

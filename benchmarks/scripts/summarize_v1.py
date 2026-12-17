@@ -140,7 +140,7 @@ if lat:
              '|Arm|Path|Event|Count|P50|P95|P99|P99.9|Max|','|---|---|---|---:|---:|---:|---:|---:|---:|']
     for d in lat:report.append('|{allocator}|{path}|{operation}|{count}|{p50}|{p95}|{p99}|{p999}|{maximum}|'.format(**d))
 report+=['','## Interpretation','',
-'Use matched rows in processed/comparison_summary.csv. Values above 1 favor the candidate. Recheck rows in processed/retest.csv before relying on small differences. See methodology.md and limitations.md for denominators, controls and confounders.']
+'Use matched rows in processed/comparison_summary.csv. Values above 1 favor the candidate. Recheck rows in processed/retest.csv before relying on small differences. See [methods and limitations](source_snapshot/benchmarks/README.md) and the [V1 study](source_snapshot/benchmarks/size_class_allocator/v1/README.md) for denominators and controls.']
 (r/'REPORT.md').write_text('\n'.join(report)+'\n')
 
 recheck=dst/'recheck.csv'
