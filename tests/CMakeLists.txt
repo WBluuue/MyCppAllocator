@@ -7,6 +7,7 @@ add_executable(allocator_tests
     test_pool_chunk.cpp
     test_size_class.cpp
     test_size_class_allocator.cpp
+    test_size_class_allocator_allocation.cpp
 )
 
 target_link_libraries(allocator_tests
