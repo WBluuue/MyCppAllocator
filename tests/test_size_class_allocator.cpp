@@ -2,6 +2,7 @@
 
 #include <mycppallocator/detail/size_class.hpp>
 #include <mycppallocator/size_class_allocator.hpp>
+#include <mycppallocator/size_class_resource.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include <algorithm>
@@ -10,8 +11,13 @@
 #include <cstddef>
 #include <cstdint>
 #include <limits>
+#include <memory_resource>
 #include <new>
+#include <string>
 #include <type_traits>
+#include <unordered_map>
+#include <utility>
+#include <vector>
 
 namespace
 {
@@ -440,6 +446,207 @@ TEST_CASE("SizeClassAllocator destruction reclaims outstanding mixed allocations
         REQUIRE(upstream.deallocate_calls==0);
     }
     check_released(upstream,3);
+}
+
+}
+
+namespace
+{
+
+using mycppallocator::SizeClassResource;
+
+static_assert(std::is_base_of_v<std::pmr::memory_resource,SizeClassResource>);
+static_assert(!std::is_copy_constructible_v<SizeClassResource>);
+static_assert(!std::is_copy_assignable_v<SizeClassResource>);
+static_assert(!std::is_move_constructible_v<SizeClassResource>);
+static_assert(!std::is_move_assignable_v<SizeClassResource>);
+
+TEST_CASE("SizeClassResource forwards PMR requests and supports release and reuse",
+          "[size_class_allocator][pmr]")
+{
+    TrackingResource upstream;
+    {
+        SizeClassResource resource(upstream);
+        std::pmr::memory_resource* base=&resource;
+        REQUIRE(upstream.allocate_calls==0);
+        void* small=base->allocate(24,8);
+        void* large=base->allocate(513,16);
+        void* aligned=base->allocate(32,128);
+        REQUIRE(upstream.owns(small,4080,8));
+        REQUIRE(upstream.owns(large,513,16));
+        REQUIRE(upstream.owns(aligned,32,128));
+        REQUIRE(reinterpret_cast<std::uintptr_t>(aligned)%128==0);
+        base->deallocate(large,513,16);
+        base->deallocate(aligned,32,128);
+        base->deallocate(small,24,8);
+        REQUIRE(upstream.outstanding_allocations==1);
+        REQUIRE(base->allocate(24,8)==small);
+        REQUIRE(base->allocate(600)!=nullptr);
+        resource.release();
+        check_released(upstream,4);
+
+        REQUIRE(base->allocate(24,8)!=nullptr);
+        REQUIRE(base->allocate(600)!=nullptr);
+        REQUIRE(upstream.outstanding_allocations==2);
+    }
+    check_released(upstream,6);
+}
+
+TEST_CASE("SizeClassResource equality depends on instance identity","[size_class_allocator][pmr]")
+{
+    TrackingResource upstream;
+    SizeClassResource first(upstream),second(upstream),other;
+    REQUIRE(first.is_equal(first));
+    REQUIRE_FALSE(first.is_equal(second));
+    REQUIRE_FALSE(second.is_equal(first));
+    REQUIRE_FALSE(first.is_equal(other));
+    REQUIRE_FALSE(first.is_equal(upstream));
+    REQUIRE_FALSE(upstream.is_equal(first));
+    std::pmr::memory_resource* base=&other;
+    void* p=base->allocate(64);
+    REQUIRE(p!=nullptr);
+    base->deallocate(p,64);
+}
+
+TEST_CASE("PMR vector grows across the pooled limit and preserves its elements",
+          "[size_class_allocator][pmr]")
+{
+    TrackingResource upstream;
+    {
+        SizeClassResource resource(upstream);
+        std::pmr::vector<int> values(&resource);
+        values.reserve(4);
+        const auto initial=values.capacity();
+        for(int i=0;i<1024;++i)
+        {
+            values.push_back(i);
+        }
+        REQUIRE(values.capacity()>initial);
+        REQUIRE(values.get_allocator().resource()==&resource);
+        REQUIRE(upstream.owns(values.data(),values.capacity()*sizeof(int),alignof(int)));
+        for(int i=0;i<1024;++i)
+        {
+            REQUIRE(values[i]==i);
+        }
+    }
+    check_released(upstream,upstream.successful_allocations);
+}
+
+TEST_CASE("PMR string grows beyond inline storage and returns its buffer",
+          "[size_class_allocator][pmr]")
+{
+    TrackingResource upstream;
+    SizeClassResource resource(upstream);
+    {
+        std::pmr::string text(&resource);
+        text.assign(text.capacity()+1024,'a');
+        const auto length=text.size();
+        text.append(text.capacity()+1,'b');
+        REQUIRE(text.get_allocator().resource()==&resource);
+        REQUIRE(text.size()>length);
+        REQUIRE(text[length-1]=='a');
+        REQUIRE(text[length]=='b');
+        REQUIRE(upstream.outstanding_bytes>=text.size()+1);
+    }
+    CHECK(upstream.outstanding_allocations==0);
+    check_released(upstream,upstream.successful_allocations);
+}
+
+TEST_CASE("PMR unordered_map preserves nodes across rehash and cleans up mixed storage",
+          "[size_class_allocator][pmr]")
+{
+    TrackingResource upstream;
+    SizeClassResource resource(upstream);
+    {
+        std::pmr::unordered_map<int,int> map(&resource);
+        for(int i=0;i<256;++i)
+        {
+            map.emplace(i,i*i);
+        }
+        const auto buckets=map.bucket_count();
+        map.rehash(2*buckets);
+        REQUIRE(map.bucket_count()>buckets);
+        REQUIRE(map.get_allocator().resource()==&resource);
+        REQUIRE(upstream.outstanding_allocations>0);
+        for(int i=0;i<256;++i)
+        {
+            REQUIRE(map.at(i)==i*i);
+        }
+    }
+    resource.release();
+    check_released(upstream,upstream.successful_allocations);
+}
+
+TEST_CASE("PMR vector copy construction selects the default or explicit resource and assignment keeps its target",
+          "[size_class_allocator][pmr]")
+{
+    struct DefaultResourceGuard
+    {
+        std::pmr::memory_resource* previous;
+        ~DefaultResourceGuard()
+        {
+            std::pmr::set_default_resource(previous);
+        }
+    };
+
+    auto* original=std::pmr::get_default_resource();
+    SizeClassResource source_resource,default_resource,target_resource;
+    {
+        DefaultResourceGuard guard{std::pmr::set_default_resource(&default_resource)};
+        const std::pmr::vector<int> source({1,2,3,4},&source_resource);
+        std::pmr::vector<int> copy(source);
+        REQUIRE(copy.get_allocator().resource()==&default_resource);
+        REQUIRE(copy.data()!=source.data());
+        REQUIRE(copy==source);
+
+        std::pmr::vector<int> explicit_copy(source,&target_resource);
+        REQUIRE(explicit_copy.get_allocator().resource()==&target_resource);
+        REQUIRE(explicit_copy==source);
+        std::pmr::vector<int> assigned(&target_resource);
+        assigned=source;
+        REQUIRE(assigned.get_allocator().resource()==&target_resource);
+        REQUIRE(assigned==source);
+    }
+    CHECK(std::pmr::get_default_resource()==original);
+}
+
+TEST_CASE("PMR vector move construction and equal-resource assignment transfer storage",
+          "[size_class_allocator][pmr]")
+{
+    SizeClassResource resource;
+    std::pmr::vector<int> source({1,2,3},&resource);
+    const auto* storage=source.data();
+    std::pmr::vector<int> moved(std::move(source));
+    REQUIRE(moved.get_allocator().resource()==&resource);
+    REQUIRE(moved.data()==storage);
+    std::pmr::vector<int> target({4,5},&resource);
+    target=std::move(moved);
+    REQUIRE(target.get_allocator().resource()==&resource);
+    REQUIRE(target.data()==storage);
+    REQUIRE(target.size()==3);
+    CHECK(target[2]==3);
+}
+
+TEST_CASE("PMR vector move assignment across unequal resources uses target storage",
+          "[size_class_allocator][pmr]")
+{
+    TrackingResource from,to;
+    {
+        SizeClassResource source_resource(from),target_resource(to);
+        // Unpooled buffers expose exact ownership through the two upstreams.
+        std::pmr::vector<int> source(256,42,&source_resource);
+        std::pmr::vector<int> target(&target_resource);
+        REQUIRE(from.owns(source.data(),source.capacity()*sizeof(int),alignof(int)));
+        const auto original=reinterpret_cast<std::uintptr_t>(source.data());
+        target=std::move(source);
+        REQUIRE(target.get_allocator().resource()==&target_resource);
+        REQUIRE(reinterpret_cast<std::uintptr_t>(target.data())!=original);
+        REQUIRE(to.owns(target.data(),target.capacity()*sizeof(int),alignof(int)));
+        REQUIRE(target.size()==256);
+        CHECK(std::all_of(target.begin(),target.end(),[](int value){return value==42;}));
+    }
+    check_released(from,from.successful_allocations);
+    check_released(to,to.successful_allocations);
 }
 
 }
