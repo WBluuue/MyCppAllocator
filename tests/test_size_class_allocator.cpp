@@ -13,6 +13,7 @@
 #include <limits>
 #include <memory_resource>
 #include <new>
+#include <random>
 #include <string>
 #include <type_traits>
 #include <unordered_map>
@@ -649,4 +650,85 @@ TEST_CASE("PMR vector move assignment across unequal resources uses target stora
     check_released(to,to.successful_allocations);
 }
 
+}
+
+TEST_CASE("SizeClassAllocator preserves live ranges during a seeded mixed trace",
+          "[size_class_allocator][mixed]")
+{
+    struct Request
+    {
+        std::size_t bytes,alignment;
+    };
+    struct Allocation
+    {
+        Request request;
+        std::byte* data;
+        std::byte pattern;
+    };
+
+    // At most six retained pool chunks plus ten live unpooled blocks fit TrackingResource.
+    constexpr std::array requests{
+        Request{0,1},Request{513,8},Request{17,8},Request{0,128},
+        Request{8,2},Request{9,4},Request{24,1},Request{17,16},
+        Request{32,32},Request{63,64},Request{512,64},Request{511,8},
+        Request{1,256},Request{512,128},Request{1025,16},Request{777,64}
+    };
+    constexpr unsigned seed=0x51A7C0DEu;
+    std::mt19937 random(seed);
+    test_support::TrackingResource upstream;
+    mycppallocator::SizeClassAllocator allocator(upstream);
+    std::vector<Allocation> live;
+    constexpr std::size_t limit=10;
+    live.reserve(limit);
+
+    for(std::size_t cycle=0;cycle<2;++cycle)
+    {
+        for(std::size_t step=0;step<1024;++step)
+        {
+            CAPTURE(seed,cycle,step);
+            // Start each cycle with both routes and both forms of zero-size request.
+            if(step<4 || live.empty() || (live.size()<limit && random()%2==0))
+            {
+                const auto request=requests[step<4?step:random()%requests.size()];
+                CAPTURE(request.bytes,request.alignment);
+                auto* data=static_cast<std::byte*>(allocator.allocate(request.bytes,request.alignment));
+                REQUIRE(data!=nullptr);
+                const auto address=reinterpret_cast<std::uintptr_t>(data);
+                REQUIRE(address%request.alignment==0);
+                // Compare address differences without adding sizes to integer addresses.
+                for(const auto& other:live)
+                {
+                    const auto start=reinterpret_cast<std::uintptr_t>(other.data);
+                    REQUIRE(address!=start);
+                    if(address<start)
+                    {
+                        REQUIRE(start-address>=request.bytes);
+                    }
+                    else
+                    {
+                        REQUIRE(address-start>=other.request.bytes);
+                    }
+                }
+                const auto pattern=static_cast<std::byte>(1+step%255);
+                std::fill_n(data,request.bytes,pattern);
+                live.push_back({request,data,pattern});
+            }
+            else
+            {
+                const auto i=random()%live.size();
+                const auto block=live[i];
+                live.erase(live.begin()+i);
+                allocator.deallocate(block.data,block.request.bytes,block.request.alignment);
+            }
+
+            for(const auto& block:live)
+            {
+                REQUIRE(std::all_of(block.data,block.data+block.request.bytes,
+                                    [&](std::byte b){return b==block.pattern;}));
+            }
+        }
+        live.clear();
+        allocator.release();
+        test_support::check_released(upstream,upstream.successful_allocations);
+    }
 }
