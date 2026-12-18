@@ -1,0 +1,206 @@
+Google Benchmark 1.9.4; libstdc++ 20260810; selected E-core L1D 32 KiB, L1I 64 KiB, L2 4096 KiB shared by 20-23, L3 36864 KiB.
+
+[cpu]
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  32
+On-line CPU(s) list:                     0-31
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i9-14900HX
+CPU family:                              6
+Model:                                   183
+Thread(s) per core:                      2
+Core(s) per socket:                      24
+Socket(s):                               1
+Stepping:                                1
+Microcode version:                       0x137
+CPU(s) scaling MHz:                      34%
+CPU max MHz:                             5800.0000
+CPU min MHz:                             800.0000
+BogoMIPS:                                4840.00
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               896 KiB (24 instances)
+L1i cache:                               1.3 MiB (24 instances)
+L2 cache:                                32 MiB (12 instances)
+L3 cache:                                36 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-31
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Mitigation; Clear Register File
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+[topology]
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
+  0    0      0    0 0:0:0:0          yes 5600.0000 800.0000  997.5710
+  1    0      0    0 0:0:0:0          yes 5600.0000 800.0000  800.0000
+  2    0      0    1 4:4:1:0          yes 5600.0000 800.0000  800.2410
+  3    0      0    1 4:4:1:0          yes 5600.0000 800.0000  800.0000
+  4    0      0    2 8:8:2:0          yes 5600.0000 800.0000 1640.0291
+  5    0      0    2 8:8:2:0          yes 5600.0000 800.0000  800.0000
+  6    0      0    3 12:12:3:0        yes 5600.0000 800.0000 2521.1851
+  7    0      0    3 12:12:3:0        yes 5600.0000 800.0000 1929.2610
+  8    0      0    4 16:16:4:0        yes 5800.0000 800.0000 1634.6780
+  9    0      0    4 16:16:4:0        yes 5800.0000 800.0000  800.2170
+ 10    0      0    5 20:20:5:0        yes 5800.0000 800.0000 2747.3669
+ 11    0      0    5 20:20:5:0        yes 5800.0000 800.0000  647.0390
+ 12    0      0    6 24:24:6:0        yes 5600.0000 800.0000 2022.5770
+ 13    0      0    6 24:24:6:0        yes 5600.0000 800.0000  800.0000
+ 14    0      0    7 28:28:7:0        yes 5600.0000 800.0000 5584.9751
+ 15    0      0    7 28:28:7:0        yes 5600.0000 800.0000  800.0000
+ 16    0      0    8 32:32:8:0        yes 4100.0000 800.0000 1199.0630
+ 17    0      0    9 33:33:8:0        yes 4100.0000 800.0000 3471.7100
+ 18    0      0   10 34:34:8:0        yes 4100.0000 800.0000 1180.7629
+ 19    0      0   11 35:35:8:0        yes 4100.0000 800.0000  800.0000
+ 20    0      0   12 36:36:9:0        yes 4100.0000 800.0000 1141.8590
+ 21    0      0   13 37:37:9:0        yes 4100.0000 800.0000 3100.7080
+ 22    0      0   14 38:38:9:0        yes 4100.0000 800.0000 4097.4131
+ 23    0      0   15 39:39:9:0        yes 4100.0000 800.0000 1324.7820
+ 24    0      0   16 40:40:10:0       yes 4100.0000 800.0000 2192.8669
+ 25    0      0   17 41:41:10:0       yes 4100.0000 800.0000 1860.1639
+ 26    0      0   18 42:42:10:0       yes 4100.0000 800.0000 4093.8560
+ 27    0      0   19 43:43:10:0       yes 4100.0000 800.0000  800.1910
+ 28    0      0   20 44:44:11:0       yes 4100.0000 800.0000  800.2990
+ 29    0      0   21 45:45:11:0       yes 4100.0000 800.0000  801.6750
+ 30    0      0   22 46:46:11:0       yes 4100.0000 800.0000  800.0900
+ 31    0      0   23 47:47:11:0       yes 4100.0000 800.0000 1629.7450
+
+[cache]
+NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
+L1d       48K     896K   12 Data            1    64        1             64
+L1i       32K     1.3M    8 Instruction     1    64        1             64
+L2         2M      32M   16 Unified         2  2048        1             64
+L3        36M      36M   12 Unified         3 49152        1             64
+
+[kernel]
+Linux bluuue 6.18.64-1-lts #1 SMP PREEMPT_DYNAMIC Wed, 18 Nov 2026 16:09:06 +0000 x86_64 GNU/Linux
+
+[memory]
+               total        used        free      shared  buff/cache   available
+Mem:     16356089856 11281911808   661286912  1554186240  6030417920  5074178048
+Swap:    17179865088  5932912640 11246952448
+
+[compiler]
+g++ (GCC) 16.2.1 20260810
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+[cmake]
+cmake version 4.5.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+[ninja]
+1.13.2
+
+[python]
+Python 3.14.10
+
+[affinity]
+pid 125585's current affinity list: 20
+
+[sysfs]
+/sys/devices/system/cpu/cpu20/topology/thread_siblings_list: 20
+/sys/devices/system/cpu/cpu20/cpufreq/scaling_governor: powersave
+/sys/devices/system/cpu/cpu20/cpufreq/scaling_cur_freq: 1308217
+/sys/devices/system/cpu/cpu20/cache/index2/shared_cpu_list: 20-23
+/sys/devices/system/cpu/smt/active: 1
+/sys/devices/system/cpu/intel_pstate/no_turbo: 0
+/proc/sys/kernel/perf_event_paranoid: 2
+/proc/sys/kernel/randomize_va_space: 2
+
+[cmake_flags]
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_FLAGS:STRING=
+CMAKE_CXX_FLAGS_DEBUG:STRING=-g
+CMAKE_CXX_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+V2_BENCH_SANITIZERS:BOOL=OFF
+benchmark_DIR:UNINITIALIZED=/home/Bluuue/Desktop/MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build
+CMAKE_CXX_FLAGS-ADVANCED:INTERNAL=1
+CMAKE_CXX_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+CMAKE_CXX_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+CMAKE_CXX_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+[load]
+B1 formal 1 2026-12-18T20:31:53.840602+08:00 2.03 1.19 1.00 1/3060 128170
+B1 formal 2 2026-12-18T20:32:04.442548+08:00 1.94 1.20 1.01 1/3063 128356
+B1 formal 3 2026-12-18T20:32:15.031496+08:00 1.80 1.20 1.01 1/3055 128518
+B1 formal 4 2026-12-18T20:32:25.598338+08:00 1.75 1.21 1.01 1/3061 128691
+B1 formal 5 2026-12-18T20:32:36.182549+08:00 1.71 1.22 1.02 1/3059 128861
+B1 perf 1 2026-12-18T20:32:46.826114+08:00 1.60 1.21 1.02 3/3065 129055
+B1 perf 2 2026-12-18T20:32:52.523218+08:00 1.58 1.22 1.02 3/3068 129210
+B1 perf 3 2026-12-18T20:32:58.172417+08:00 1.54 1.21 1.02 2/3069 129379
+B1 perf 4 2026-12-18T20:33:03.836576+08:00 1.49 1.21 1.02 3/3067 129546
+B1 perf 5 2026-12-18T20:33:09.449072+08:00 1.53 1.22 1.02 3/3064 129711
+B1 retest 1 2026-12-18T20:33:15.059027+08:00 1.49 1.22 1.02 1/3060 129883
+B1 retest 2 2026-12-18T20:33:17.656572+08:00 1.53 1.23 1.03 1/3059 129920
+B1 retest 3 2026-12-18T20:33:20.253717+08:00 1.53 1.23 1.03 1/3058 129960
+B1 retest 4 2026-12-18T20:33:22.848176+08:00 1.49 1.23 1.03 1/3061 130004
+B1 retest 5 2026-12-18T20:33:25.444087+08:00 1.49 1.23 1.03 1/3061 130058
+B3 formal 1 2026-12-18T20:33:28.284828+08:00 1.53 1.24 1.03 1/3060 130109
+B3 formal 2 2026-12-18T20:33:50.203829+08:00 1.66 1.29 1.06 1/3063 130476
+B3 formal 3 2026-12-18T20:34:12.190520+08:00 1.61 1.30 1.06 1/3061 130843
+B3 formal 4 2026-12-18T20:34:34.027152+08:00 1.62 1.33 1.08 1/3073 131224
+B3 formal 5 2026-12-18T20:34:55.817710+08:00 1.44 1.31 1.08 2/3072 131568
+B3 latency 1 2026-12-18T20:35:17.509657+08:00 1.48 1.33 1.09 2/3063 131927
+B3 latency 2 2026-12-18T20:35:18.243859+08:00 1.48 1.33 1.09 2/3063 131955
+B3 latency 3 2026-12-18T20:35:18.983677+08:00 1.48 1.33 1.09 2/3063 131998
+B3 latency 4 2026-12-18T20:35:19.727083+08:00 1.48 1.33 1.09 1/3062 132026
+B3 latency 5 2026-12-18T20:35:20.465821+08:00 1.48 1.33 1.09 3/3063 132055
+B3 retest 1 2026-12-18T20:35:21.221772+08:00 1.48 1.33 1.09 1/3068 132102
+B3 retest 2 2026-12-18T20:35:33.509767+08:00 1.75 1.39 1.12 2/3073 132329
+B3 retest 3 2026-12-18T20:35:45.671404+08:00 1.64 1.38 1.11 2/3072 132535
+B3 retest 4 2026-12-18T20:35:57.976756+08:00 1.57 1.38 1.12 1/3065 132739
+B3 retest 5 2026-12-18T20:36:10.347723+08:00 1.56 1.38 1.12 2/3085 132970
+B4 formal 1 2026-12-18T20:36:22.616695+08:00 1.67 1.41 1.14 3/3083 133191
+B4 formal 2 2026-12-18T20:36:25.209894+08:00 1.67 1.41 1.14 1/3083 133245
+B4 formal 3 2026-12-18T20:36:27.809485+08:00 1.61 1.41 1.13 2/3084 133283
+B4 formal 4 2026-12-18T20:36:30.407500+08:00 1.61 1.41 1.13 1/3084 133322
+B4 formal 5 2026-12-18T20:36:32.894126+08:00 1.64 1.42 1.14 1/3078 133360
+B4 retest 1 2026-12-18T20:36:35.483424+08:00 1.64 1.42 1.14 2/3069 133410
+B4 retest 2 2026-12-18T20:36:35.734607+08:00 1.64 1.42 1.14 2/3072 133414
+B4 retest 3 2026-12-18T20:36:35.986707+08:00 1.64 1.42 1.14 2/3067 133415
+B4 retest 4 2026-12-18T20:36:36.239159+08:00 1.64 1.42 1.14 1/3058 133418
+B4 retest 5 2026-12-18T20:36:36.491555+08:00 1.64 1.42 1.14 1/3059 133420
+B5 formal 1 2026-12-18T20:36:36.743605+08:00 1.64 1.42 1.14 2/3059 133423
+B5 formal 2 2026-12-18T20:36:48.224400+08:00 1.73 1.45 1.15 1/3051 133616
+B5 formal 3 2026-12-18T20:36:59.646778+08:00 1.92 1.50 1.17 3/3047 133807
+B5 formal 4 2026-12-18T20:37:11.158514+08:00 2.02 1.53 1.19 4/3049 133992
+B5 formal 5 2026-12-18T20:37:22.664180+08:00 1.86 1.52 1.19 1/3055 134193
+B5 retest 1 2026-12-18T20:37:34.411855+08:00 1.81 1.52 1.19 2/3055 134381
+B5 retest 2 2026-12-18T20:37:42.241575+08:00 2.07 1.58 1.21 1/3054 134511
+B5 retest 3 2026-12-18T20:37:49.994497+08:00 1.90 1.56 1.21 1/3050 134626
+B5 retest 4 2026-12-18T20:37:58.035578+08:00 1.92 1.57 1.22 2/3044 134753
+B5 retest 5 2026-12-18T20:38:06.099168+08:00 1.85 1.56 1.22 1/3055 134895
+targeted 1 2026-12-18T20:52:04.687898+08:00 0.98 0.92 0.97 3/3063 142365
+targeted 2 2026-12-18T20:52:12.854591+08:00 0.98 0.92 0.97 4/3074 142525
+targeted 3 2026-12-18T20:52:20.856657+08:00 1.14 0.96 0.98 3/3072 142647
+targeted 4 2026-12-18T20:52:28.954506+08:00 1.19 0.98 0.99 4/3078 142782
+targeted 5 2026-12-18T20:52:36.993094+08:00 1.17 0.98 0.99 3/3068 142913
+
+[trace_validation]
+Common trace exports V1 and V2 match byte-for-byte.
+Rows: 197760
+Uncompressed SHA-256: d044d4ea32a4b990932b61296fb624a640c102d25e827c8908eeb6d9eeb1d1c2

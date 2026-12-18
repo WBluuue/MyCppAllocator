@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "cpu": 20,
+    "repetitions": 5,
+    "min_time": 0.1,
+    "samples": 100000,
+    "perf_passes": 16384,
+    "snapshot": null,
+    "smoke": false,
+    "output_root": "build/benchmarks/v2"
+  },
+  "groups": {
+    "B1": "complete",
+    "B2": "complete",
+    "B3": "complete",
+    "B4": "complete",
+    "B5": "complete"
+  },
+  "failures": [],
+  "started": "2026-12-18T20:30:47.273141+08:00",
+  "baseline": {
+    "v1": {
+      "commit": "3adf7d28d0d3fba9cb6058dee910f8f78d6d35e1",
+      "ref": "v1.0.0"
+    },
+    "v2": {
+      "commit": "687a08edd2158a771c1cd6f36e7853d4ac87469d",
+      "ref": "HEAD"
+    },
+    "branch": "allocator/v2",
+    "status": "?? benchmarks/size_class_allocator/v2/CMakeLists.txt\n?? benchmarks/size_class_allocator/v2/allocator_bench.cpp\n?? benchmarks/size_class_allocator/v2/latency.cpp\n?? benchmarks/size_class_allocator/v2/mapping.cpp\n?? benchmarks/size_class_allocator/v2/mapping.hpp\n?? benchmarks/size_class_allocator/v2/memory.cpp\n?? benchmarks/size_class_allocator/v2/scripts/run.py\n?? benchmarks/size_class_allocator/v2/workloads.hpp\n",
+    "diff": "",
+    "cached": ""
+  },
+  "speed_cases": 240,
+  "latency_cases": 26,
+  "preflight": "passed",
+  "perf_events": [
+    "cpu_atom/cycles/u",
+    "cpu_atom/instructions/u",
+    "cpu_atom/branches/u",
+    "cpu_atom/branch-misses/u",
+    "cpu_atom/cache-references/u",
+    "cpu_atom/cache-misses/u"
+  ],
+  "perf_status": "attempted all B1 cases",
+  "retest_cases": {
+    "B1": 15,
+    "B3": 68,
+    "B4": 1,
+    "B5": 41
+  },
+  "finished": "2026-12-18T20:38:14.172481+08:00"
+}

@@ -2,30 +2,65 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-This standalone CMake project compares allocator policies under matched request traces. Start with a version report for results, or use the commands below to collect a new run.
+The standalone CMake projects compare allocator policies under matched request traces. Start with a version report for results, or use the commands below to collect a new run.
 
 | Single-threaded study | Report | Evidence |
 | --- | --- | --- |
 | SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [Matrix](size_class_allocator/v1/data/experiment_matrix.csv) · [Tables](size_class_allocator/v1/data/) |
+| V1 vs V2 · B1–B5 | [English](size_class_allocator/v2/README.md) · [简体中文](size_class_allocator/v2/README.zh-CN.md) | [Matrix](size_class_allocator/v2/data/experiment_matrix.csv) · [Trace replay](size_class_allocator/v2/scripts/analyze.py) |
 
 ## Layout
 
 - [common/](common/) holds trace generation, clocks and upstream accounting.
-- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. Later versions can share the workload code. Concurrent allocators will have a separate study.
-- [scripts/](scripts/) runs preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
+- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. Concurrent allocators will have a separate study.
+- [scripts/](scripts/) runs V1 preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
 
 ## Measurement and interpretation
 
 Generate requests, slot indices and caller bookkeeping storage before timing. Match request order, original size and alignment, live count, return order and warm-up across controls. The raw allocation loops let pointers escape through `DoNotOptimize` and leave payload bytes untouched. Container workloads write elements and include their own bookkeeping.
 
-- Google Benchmark runs each group in one process, in registration order. Use only `iteration` rows. Convert `cpu_time` and `real_time` to ns and divide by `units` once. Iteration times are already normalized. Compute throughput per repetition as `1e9 / CPU ns per unit` and then take the median. CV is sample standard deviation divided by the mean.
+- V1 runs each Google Benchmark group in registration order within one process. V2 randomizes case order and gives each repetition its own process. Use only `iteration` rows. Convert `cpu_time` and `real_time` to ns and divide by `units` once. Iteration times are already normalized. Compute throughput per repetition as `1e9 / CPU ns per unit` and then take the median. CV is sample standard deviation divided by the mean.
 - For `event_wall_ns`, the inner `steady_clock` mean isolates the event from preparation. Outer CPU and wall times include the harness. Single-operation distributions come from a separate sampler with a preallocated buffer. Keep clock overhead and outliers.
 - Measure memory separately. Tracked upstream bytes exclude untracked metadata, allocator headers and resident-page information. A return to the upstream need not reduce RSS. Keep unknown quantities as `N/A`.
 - Pinning a thread leaves its SMT sibling, frequency changes, system load, ASLR and process history uncontrolled. Recheck small gaps across fresh processes and alternate order before attributing them to implementation choices.
 
-## Build and run
+## V2 · Current study
 
-Use the repository root or `source_snapshot/` in an extracted ZIP. Requirements are Linux, an unprivileged user, Bash, taskset, GCC with C++20, CMake 3.20+, Ninja, Catch2 3, a Release Google Benchmark 1.9+ CMake package and Python 3.10+. Supply an existing package via `CMAKE_PREFIX_PATH` or `-Dbenchmark_DIR` at configure time. CMake also checks `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`. Dependencies are external.
+The [V2 runner](size_class_allocator/v2/scripts/run.py) exports V1 from `v1.0.0`, copies the current V2 working tree's headers and tests, then builds each with the same harness. Use a V2 checkout with that tag, Linux, GCC/C++20, CMake 3.20+, Ninja, Catch2 3, Google Benchmark 1.9+, Python 3.12+, taskset and an allowed CPU. Set `CMAKE_PREFIX_PATH` for external packages. Hardware counters use optional perf. Each run gets a directory in `build/benchmarks/v2/results/`.
+
+The first block only redraws published data with NumPy and Matplotlib. The second rebuilds and measures. See [V2 reproduction](size_class_allocator/v2/README.md#reproduction) for trace replay, fresh-process retests, summaries and packaging.
+
+```bash
+mkdir -p build/benchmarks/v2/redraw
+export MPLCONFIGDIR="$PWD/build/benchmarks/v2/redraw/mpl"
+if [[ -z "${PLOT_PYTHON:-}" && -x ../MyCppContainer/build/benchmark-plot-venv/bin/python ]]; then
+    export PLOT_PYTHON="$(realpath -s ../MyCppContainer/build/benchmark-plot-venv/bin/python)"
+fi
+"${PLOT_PYTHON:-python3}" benchmarks/size_class_allocator/v2/scripts/plot.py build/benchmarks/v2/redraw --published
+```
+
+```bash
+taskset -pc $$
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 --smoke
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 \
+    --repetitions 5 --min-time 0.1 --samples 100000 --perf-passes 16384
+```
+
+## V1 · Historical build and run
+
+The remaining build and analysis commands assume V1 headers and 64 classes. Use a separate V1 tree. From the repository root, export the V1 documentation commit (same headers and tests as the tag) to a fresh directory and run the V1 commands there.
+
+```bash
+mkdir -p build
+if [[ -f ../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build/benchmarkConfig.cmake ]]; then
+    export CMAKE_PREFIX_PATH="$PWD/../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
+fi
+V1_DIR="$(mktemp -d "$PWD/build/v1-source.XXXXXX")"
+git archive a12bb891cace1aae43704ca19137c033c7fb7d10 | tar -x -C "$V1_DIR"
+cd "$V1_DIR"
+```
+
+Alternatively, use `source_snapshot/` in the V1 ZIP. Requirements are Linux, an unprivileged user, Bash, taskset, GCC with C++20, CMake 3.20+, Ninja, Catch2 3, a Release Google Benchmark 1.9+ CMake package and Python 3.10+. Supply an existing package via `CMAKE_PREFIX_PATH` or `-Dbenchmark_DIR` at configure time. CMake also checks `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`. Dependencies are external.
 
 Run commands serially. Check `taskset -pc $$` first and explicitly select an allowed CPU if CPU 2 is unavailable. Each runner invocation rebuilds Release, runs the root regression suite, checks workloads, alignment, growth and variants with `bin/validate`, lists cases and performs a dry run. Smoke stops there. Full runs all groups, then summarizes, plots and packages.
 
@@ -44,7 +79,7 @@ A single group still runs preflight. Add `--measure-only` to defer analysis. On 
 bash benchmarks/scripts/run_v1.sh --group B2 --cpu 2
 ```
 
-## Analysis and packaging
+## V1 · Analysis and packaging
 
 Enter the ID of a **new measured run** printed by the runner. Keep the published archive unchanged. The combined command tries `PLOT_PYTHON` or system Python, then `../MyCppContainer/build/benchmark-plot-venv/bin/python`. Only plots require NumPy and Matplotlib. Without them the tables and ZIP remain available.
 
@@ -105,4 +140,4 @@ taskset -c 2 build/benchmarks/verification/bin/latency_bench smoke > build/bench
 
 ## Comparing versions
 
-The suite uses the checkout's `include/`. Freeze each version in a separate checkout and build tree. Keep the commit, dirty state, source hashes, compiler flags, environment and archive digest. Compare `raw/requests.csv` including slot order because standard library distributions and shuffle can change even with a fixed seed. Compare matched cases, units and timing boundaries with the previous version.
+V1 reads the checkout's `include/`. V2 compares isolated snapshots and exports `raw/request_traces.csv.gz`. Freeze each version in a separate checkout and build tree. Keep the commit, dirty state, source hashes, compiler flags, environment and archive digest. Compare `raw/requests.csv` including slot order because standard library distributions and shuffle can change even with a fixed seed. Compare matched cases, units and timing boundaries with the previous version.

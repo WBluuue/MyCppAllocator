@@ -6,10 +6,16 @@ MyCppAllocator is a C++20 header-only memory allocator library for studying how
 size classes, alignment and reuse affect fragmentation, locality, allocation
 latency and memory utilization. The current allocators are single-threaded.
 
-V1 maps small requests to 64 fixed-block pools. Its central trade-off shows up
-in the Random trace. With 256 live requests, only **20.07%** of upstream
-storage held requested bytes. With 4,096 live requests, that share rose to
-**83.84%**, even though internal fragmentation stayed below 4% in both cases.
+V2 groups small allocations into **20 size classes**. On the measured x86-64
+build this reduces each allocator from 16,928 B to 5,312 B. Fewer pools leave
+less unused capacity in sparse workloads. Larger blocks can cost more when
+most pools are full.
+
+| Milestone | Evidence |
+| --- | --- |
+| Correctness | 107 Catch2 cases across Debug, Release and ASan + UBSan |
+| V1 baseline | 427 formal speed cases, 193 memory traces |
+| V1 vs V2 | 240 formal speed cases, 400 memory traces, 12 million formal operation samples |
 
 ## Benchmark Reports
 
@@ -17,6 +23,7 @@ storage held requested bytes. With 4,096 live requests, that share rose to
 | --- | --- | --- |
 | Benchmark overview | [Methods and reproduction](benchmarks/README.md) | [实验方法与复现](benchmarks/README.zh-CN.md) |
 | SizeClassAllocator V1 | [Full report · B1–B8](benchmarks/size_class_allocator/v1/README.md) | [完整报告 · B1–B8](benchmarks/size_class_allocator/v1/README.zh-CN.md) |
+| V1 vs V2 · Grouped size classes | [Full report · B1–B5](benchmarks/size_class_allocator/v2/README.md) | [完整报告 · B1–B5](benchmarks/size_class_allocator/v2/README.zh-CN.md) |
 
 ## Project Status
 
@@ -24,8 +31,8 @@ storage held requested bytes. With 4,096 live requests, that share rose to
 | --- | --- | --- |
 | V0 | Allocator migration and regression tests | Complete |
 | V1 | Basic size class allocator, PMR integration and performance baseline | Complete |
-| V2 | Grouped size classes | Next |
-| V3 | Page-local allocation and page lookup | Planned |
+| V2 | Grouped size classes and constexpr lookup table | Complete |
+| V3 | Page-local allocation and page lookup | Next |
 | V4 | Memory reclamation and page retention | Planned |
 | V5 | Optimizations guided by measurements | Optional |
 | Multithreaded allocation | Concurrency and cross-thread ownership | Later research |
@@ -37,22 +44,27 @@ storage held requested bytes. With 4,096 live requests, that share rose to
 | [FixedBlockPool](include/mycppallocator/fixed_block_pool.hpp) | Aligned blocks with fixed or growable capacity |
 | [`ObjectPool<T>`](include/mycppallocator/object_pool.hpp) | Typed construction and explicit destruction on a fixed-block pool |
 | [ArenaAllocator](include/mycppallocator/arena_allocator.hpp) | Variable-size slab allocation, reset and bulk release |
-| [SizeClassAllocator](include/mycppallocator/size_class_allocator.hpp) | Small-block pooling, upstream bypass and sized deallocation |
+| [SizeClassAllocator](include/mycppallocator/size_class_allocator.hpp) | Grouped small-block pools, upstream bypass and sized deallocation |
 | [SizeClassResource](include/mycppallocator/size_class_resource.hpp) | Owning PMR adapter with resource identity equality |
 
 Two supporting types manage metadata. [detail::PoolChunk](include/mycppallocator/detail/pool_chunk.hpp)
 owns one upstream allocation through RAII. [SmallVector](include/mycppallocator/small_vector.hpp)
 stores the first four chunk descriptors inline in each pool.
 
-## V1 Architecture
+## SizeClassAllocator architecture
 
-1. [Arithmetic mapping](include/mycppallocator/detail/size_class.hpp) checks the
-   512 B size and 64 B alignment limits before rounding. It rounds at least
-   one byte up to a multiple of `max(8, alignment)`. The index is
-   `(block_size >> 3) - 1`.
-2. Each of the 64 classes, from 8 to 512 B in 8 B steps, has a growable
-   pool. Alignment is the largest power of two dividing the class size,
-   capped at 64 B. The measured x86-64 build uses the class size as its stride.
+| Version | Pooled block sizes | Selection after alignment |
+| --- | --- | --- |
+| V1 | 64 classes in 8 B steps | Arithmetic index |
+| V2 | 20 classes in steps of 8, 16, 32 and 64 B through 64, 128, 256 and 512 B respectively | 64-entry compile-time table of byte-sized indices |
+
+1. [Mapping](include/mycppallocator/detail/size_class.hpp) checks the 512 B
+   size and 64 B alignment limits before rounding. Zero bytes become one.
+   Rounding to a multiple of `max(8, alignment)` selects one of 64 table slots.
+   V2 looks up `index_table[(rounded >> 3) - 1]`. For example, 65 B maps
+   to 80 B at alignment 8 and to 128 B at alignment 64.
+2. Each pool's alignment is the largest power of two dividing the class size,
+   capped at 64 B. Its block stride equals the class size on this platform.
 3. All pool objects are constructed up front. Each serves its intrusive LIFO
    free list first, then advances a bump pointer. On demand it acquires
    `max(16, floor(4096 / block_size))` blocks per chunk.
@@ -107,60 +119,47 @@ upstreams must outlive their allocators. Destroy objects and dependent
 containers before bulk release. `release()` invalidates outstanding storage
 and skips user destructors. Arena `reset()` keeps the first ordinary slab.
 
-## Performance Evaluation
+## Performance evaluation
 
-The V1 study ran on an Intel Core i9-14900HX, pinned to logical CPU 2,
-with GCC 16.2.1 and libstdc++ on Arch Linux. B1–B6 contain **427 formal cases**
-and **2,135 repetitions**. The **75 additional retest repetitions** are
-reported separately. B7 covers **193 memory traces**. B8 records **2,580,000
-operation samples** and **100,000 empty timer samples**.
+Both versions ran on the same Intel Core i9-14900HX E-core (CPU 20) with
+GCC 16.2.1, libstdc++ and identical precomputed traces. Throughput timings use
+medians over five independent Release processes. Tail percentiles combine
+individual samples across those processes. The [original V1 study](benchmarks/size_class_allocator/v1/README.md)
+used CPU 2 and is kept separate.
 
-### Small allocations and lookup
+![Allocator size, batch utilization, full mapping throughput and warm PMR pairs](benchmarks/size_class_allocator/v2/figures/overview.png)
 
-Median CPU ns per allocate/return pair over five repetitions. Direct uses
-SizeClassAllocator, PMR uses its adapter, StdPool uses the unsynchronized
-standard pool and NewDelete uses the standard new/delete resource.
+### Where grouping saves memory
 
-| Warm immediate return | Direct | PMR | StdPool | NewDelete |
-| --- | ---: | ---: | ---: | ---: |
-| 64 B, alignment 8 B | 2.16 | 2.58 | 12.91 | 7.25 |
-| Random, 1–512 B | 2.20 | 2.55 | 22.36 | 8.88 |
+MixedAlignment draws sizes from 1–512 B and power-of-two alignments from
+1–64 B. Utilization divides requested live bytes by outstanding upstream
+bytes. The static instance, some dynamic metadata and heap overhead are
+outside that measure.
 
-![Pair costs by request pattern and capacity state](benchmarks/size_class_allocator/v1/figures/B1_pairs.png)
+| Live requests | V1 upstream | V2 upstream | V1 utilization | V2 utilization |
+| ---: | ---: | ---: | ---: | ---: |
+| 256 | 320,016 B | 136,728 B | 20.07% | 46.96% |
+| 4,096 | 1,247,968 B | 1,190,856 B | 83.84% | 87.86% |
+| 16,384 | 4,506,392 B | 4,580,672 B | 92.62% | 91.12% |
 
-The ordering changes outside the pools. For 4,096 B at 16 B alignment,
-Direct took 23.65 CPU ns/pair and StdPool took 12.57. Returning the last
-unpooled record took 29.31 wall ns with 64 live records and 241.29 wall ns
-with 1,024. These individual event timings include the clock.
+At 256 requests V2 saves 186,960 B of unused chunk capacity at a cost of
+3,672 B of extra rounding. At 16,384 requests rounding costs an extra
+214,720 B, exceeding the 140,440 B capacity saving.
+[Full breakdown](benchmarks/size_class_allocator/v2/data/memory_breakdown.csv)
 
-![Unpooled deallocation by record position](benchmarks/size_class_allocator/v1/figures/B2_lookup.png)
+### Throughput and tail latency
 
-### PMR containers
+The lookup table led the three grouped mappings on Random8 at 1.297 CPU
+ns/mapping. Warm MixedAlignment pairs stayed close. Direct went from 3.919
+to 3.923 CPU ns/pair and PMR from 5.150 to 5.137. In this immediate-return
+loop the standard unsynchronized pool took 32.456 and the new/delete
+resource 12.889 CPU ns/pair.
 
-For 1,024 integers, reserving a PMR vector cut the complete workload from
-578 to 428 CPU ns. Reusing capacity took 414 CPU ns with no new allocation
-requests. Building and destroying a 1,024-node list took 4.63 µs with PMR,
-16.31 µs with StdPool and 19.30 µs with NewDelete.
-
-![End-to-end container times with identical PMR types](benchmarks/size_class_allocator/v1/figures/B6_containers.png)
-
-### Capacity and tail latency
-
-| Direct Random batch | Classes touched | Requested B | Upstream B at full batch | Internal fragmentation | Utilization |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 256 live | 62 | 64,214 | 320,016 | 3.64% | 20.07% |
-| 4,096 live | 64 | 1,046,298 | 1,247,968 | 3.68% | 83.84% |
-
-The 256-object batch already needed a chunk in 62 pools. Unused slots
-explain the gap between block rounding and overall utilization. Upstream
-accounting excludes some metadata and cannot measure RSS.
-
-With 4,096 live objects in Mixed Churn, Direct had a lower P50 than
-StdPool (20 vs 56 wall ns per replacement) and a higher P99 (131 vs 85).
-The empty timer P50 was 10 ns. The left panel also shows why a low
-within-process variation alone cannot establish a first-use advantage.
-
-![Activation retest and Mixed Churn percentiles](benchmarks/size_class_allocator/v1/figures/sensitivity.png)
+Under MixedBypass churn at 4,096 live objects, Direct P99 rose from 221 to
+255 wall ns/replacement while PMR P99 fell from 209 to 196. Returning
+unpooled blocks still requires a linear scan. See the [conditional latency
+analysis](benchmarks/size_class_allocator/v2/README.md#mixedbypass-by-operation-and-search-position)
+for the effect of record position, timing limits and retests.
 
 ## Correctness
 
@@ -168,9 +167,14 @@ V0 contributed 82 cases (38 FixedBlockPool, 9 ObjectPool, 22 ArenaAllocator
 and 13 PoolChunk). V1 added 24 covering mapping, ownership, failure paths,
 release, PMR containers and deterministic mixed allocation.
 
-| Recorded V1 regression | Debug | Release | ASan + UBSan |
+V2 uses a linear reference over 20 expected sizes to check all 3,591 pooled
+size/alignment combinations. The suite also checks all 64 lookup slots,
+actual stride, growth and reuse.
+
+| Recorded regression | Debug | Release | ASan + UBSan |
 | --- | ---: | ---: | ---: |
-| Catch2 cases passed | 106/106 | 106/106 | 106/106 |
+| V1 | 106/106 | 106/106 | 106/106 |
+| V2 | 107/107 | 107/107 | 107/107 |
 
 ## Build and Reproduction
 
@@ -207,18 +211,17 @@ ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 \
 
 **Benchmarks**
 
-The independent Release build uses Google Benchmark 1.9+. The Linux runner
-also needs Python 3.10+, Bash, taskset and an available logical CPU.
-See the [benchmark overview](benchmarks/README.md) for dependencies, selective
-reruns, plotting and packaging. Run each command serially.
+The [V2 runner](benchmarks/size_class_allocator/v2/scripts/run.py) builds
+both versions independently. Use a full checkout with the `v1.0.0` tag,
+Linux, Python 3.12+, taskset, Google Benchmark 1.9+ and an allowed CPU.
+See the [benchmark index](benchmarks/README.md) for analysis, dependencies
+and the separate historical V1 build.
 
 ```bash
-mkdir -p build/benchmarks/v1/tmp
-export TMPDIR="$PWD/build/benchmarks/v1/tmp"
-cmake -S benchmarks -B build/benchmarks/v1 -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++
-cmake --build build/benchmarks/v1 --parallel 2
-bash benchmarks/scripts/run_v1.sh --smoke --cpu 2
-bash benchmarks/scripts/run_v1.sh --full --cpu 2 --repetitions 5 --min-time 0.1
+taskset -pc $$
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 --smoke
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 \
+    --repetitions 5 --min-time 0.1 --samples 100000 --perf-passes 16384
 ```
 
 ## References and Provenance
@@ -231,5 +234,6 @@ remain there. V0 had no formal performance study.
 
 V1 design references include the SGI STL allocator, Loki and libstdc++ PMR
 pools. The experiments use the local libstdc++ implementation as a control.
-Future research will examine grouped classes in jemalloc and TCMalloc, and
-page-local techniques in mimalloc, rpmalloc and TCMalloc.
+V2 takes inspiration from jemalloc's grouped size ranges and uses this
+project's own mapping and capacity rules. Future work will study page-local
+allocation in mimalloc, rpmalloc and TCMalloc.
