@@ -1,0 +1,20 @@
+{
+  "formal_speed_cases": 240,
+  "formal_speed_repetitions": 1200,
+  "retest_speed_cases": 125,
+  "retest_speed_repetitions": 625,
+  "targeted_speed_cases": 34,
+  "targeted_speed_repetitions": 170,
+  "memory_traces": 400,
+  "memory_snapshots": 3280,
+  "memory_distinct_conditions": 80,
+  "latency_cases": 26,
+  "latency_repetitions": 170,
+  "formal_operation_samples": 12000000,
+  "formal_timer_samples": 1000000,
+  "operation_samples": 15000000,
+  "timer_samples": 2000000,
+  "perf_processes": 260,
+  "perf_records": 1560,
+  "perf_valid_records": 1560
+}

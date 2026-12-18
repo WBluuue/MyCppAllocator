@@ -1,0 +1,267 @@
+case,group,arm,mode,workload,n,unit,metric,app,version
+B1/V1Arithmetic/Pure/Fixed64A8/4096,B1,V1Arithmetic,Pure,Fixed64A8,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Pure/Sequential/4096,B1,V1Arithmetic,Pure,Sequential,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Pure/Shuffled/4096,B1,V1Arithmetic,Pure,Shuffled,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Pure/Random8/4096,B1,V1Arithmetic,Pure,Random8,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Pure/Skewed/4096,B1,V1Arithmetic,Pure,Skewed,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Pure/MixedAlignment/4096,B1,V1Arithmetic,Pure,MixedAlignment,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/Fixed64A8/4096,B1,V1Arithmetic,Full,Fixed64A8,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/Sequential/4096,B1,V1Arithmetic,Full,Sequential,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/Shuffled/4096,B1,V1Arithmetic,Full,Shuffled,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/Random8/4096,B1,V1Arithmetic,Full,Random8,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/Skewed/4096,B1,V1Arithmetic,Full,Skewed,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/MixedAlignment/4096,B1,V1Arithmetic,Full,MixedAlignment,4096,mapping,cpu_ns,mapping,1
+B1/V1Arithmetic/Full/MixedBypass/4096,B1,V1Arithmetic,Full,MixedBypass,4096,mapping,cpu_ns,mapping,1
+B3/V1Direct/Interleaved/Fixed64A8/4096,B3,V1Direct,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Interleaved/Uniform/4096,B3,V1Direct,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Interleaved/Random8/4096,B3,V1Direct,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Interleaved/Skewed/4096,B3,V1Direct,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Interleaved/MixedAlignment/4096,B3,V1Direct,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Interleaved/MixedBypass/4096,B3,V1Direct,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Cold/Fixed64A8/4096,B3,V1Direct,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Cold/MixedAlignment/256,B3,V1Direct,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Cold/MixedAlignment/4096,B3,V1Direct,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Cold/Skewed/1024,B3,V1Direct,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Batch/Fixed64A8/4096,B3,V1Direct,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Batch/MixedAlignment/256,B3,V1Direct,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Batch/MixedAlignment/4096,B3,V1Direct,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Batch/Skewed/1024,B3,V1Direct,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Churn/MixedAlignment/256,B3,V1Direct,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Churn/MixedAlignment/4096,B3,V1Direct,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Churn/Skewed/1024,B3,V1Direct,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Churn/MixedBypass/256,B3,V1Direct,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,1
+B3/V1Direct/Churn/MixedBypass/4096,B3,V1Direct,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/Fixed64A8/4096,B3,V1PMR,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/Uniform/4096,B3,V1PMR,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/Random8/4096,B3,V1PMR,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/Skewed/4096,B3,V1PMR,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/MixedAlignment/4096,B3,V1PMR,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Interleaved/MixedBypass/4096,B3,V1PMR,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Cold/Fixed64A8/4096,B3,V1PMR,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Cold/MixedAlignment/256,B3,V1PMR,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Cold/MixedAlignment/4096,B3,V1PMR,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Cold/Skewed/1024,B3,V1PMR,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Batch/Fixed64A8/4096,B3,V1PMR,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Batch/MixedAlignment/256,B3,V1PMR,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Batch/MixedAlignment/4096,B3,V1PMR,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Batch/Skewed/1024,B3,V1PMR,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Churn/MixedAlignment/256,B3,V1PMR,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Churn/MixedAlignment/4096,B3,V1PMR,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Churn/Skewed/1024,B3,V1PMR,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Churn/MixedBypass/256,B3,V1PMR,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,1
+B3/V1PMR/Churn/MixedBypass/4096,B3,V1PMR,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,1
+B4/V1Direct/Construct/Empty/0,B4,V1Direct,Construct,Empty,0,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Destroy/Empty/0,B4,V1Direct,Destroy,Empty,0,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Release/Empty/0,B4,V1Direct,Release,Empty,0,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Release/Uniform/256,B4,V1Direct,Release,Uniform,256,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Release/MixedAlignment/4096,B4,V1Direct,Release,MixedAlignment,4096,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Release/AllClasses/64,B4,V1Direct,Release,AllClasses,64,lifecycle event,event_wall_ns,allocator_bench,1
+B4/V1Direct/Destroy/AllClasses/64,B4,V1Direct,Destroy,AllClasses,64,lifecycle event,event_wall_ns,allocator_bench,1
+B5/V1PMR/Push/Vector/128,B5,V1PMR,Push,Vector,128,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Reserve/Vector/128,B5,V1PMR,Reserve,Vector,128,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Push/Vector/1024,B5,V1PMR,Push,Vector,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Reserve/Vector/1024,B5,V1PMR,Reserve,Vector,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Reuse/Vector/1024,B5,V1PMR,Reuse,Vector,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Build/List/1024,B5,V1PMR,Build,List,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Churn/List/1024,B5,V1PMR,Churn,List,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Build/Map/1024,B5,V1PMR,Build,Map,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Reserve/Map/1024,B5,V1PMR,Reserve,Map,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Churn/Map/1024,B5,V1PMR,Churn,Map,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Assign/String/8,B5,V1PMR,Assign,String,8,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Assign/String/32,B5,V1PMR,Assign,String,32,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Assign/String/80,B5,V1PMR,Assign,String,80,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Assign/String/1024,B5,V1PMR,Assign,String,1024,container workload,cpu_ns,allocator_bench,1
+B5/V1PMR/Append/String/1024,B5,V1PMR,Append,String,1024,container workload,cpu_ns,allocator_bench,1
+B1/V2Piecewise/Pure/Fixed64A8/4096,B1,V2Piecewise,Pure,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Pure/Sequential/4096,B1,V2Piecewise,Pure,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Pure/Shuffled/4096,B1,V2Piecewise,Pure,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Pure/Random8/4096,B1,V2Piecewise,Pure,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Pure/Skewed/4096,B1,V2Piecewise,Pure,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Pure/MixedAlignment/4096,B1,V2Piecewise,Pure,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/Fixed64A8/4096,B1,V2Piecewise,Full,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/Sequential/4096,B1,V2Piecewise,Full,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/Shuffled/4096,B1,V2Piecewise,Full,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/Random8/4096,B1,V2Piecewise,Full,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/Skewed/4096,B1,V2Piecewise,Full,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/MixedAlignment/4096,B1,V2Piecewise,Full,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2Piecewise/Full/MixedBypass/4096,B1,V2Piecewise,Full,MixedBypass,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/Fixed64A8/4096,B1,V2Bitwise,Pure,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/Sequential/4096,B1,V2Bitwise,Pure,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/Shuffled/4096,B1,V2Bitwise,Pure,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/Random8/4096,B1,V2Bitwise,Pure,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/Skewed/4096,B1,V2Bitwise,Pure,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Pure/MixedAlignment/4096,B1,V2Bitwise,Pure,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/Fixed64A8/4096,B1,V2Bitwise,Full,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/Sequential/4096,B1,V2Bitwise,Full,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/Shuffled/4096,B1,V2Bitwise,Full,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/Random8/4096,B1,V2Bitwise,Full,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/Skewed/4096,B1,V2Bitwise,Full,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/MixedAlignment/4096,B1,V2Bitwise,Full,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2Bitwise/Full/MixedBypass/4096,B1,V2Bitwise,Full,MixedBypass,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/Fixed64A8/4096,B1,V2LUT,Pure,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/Sequential/4096,B1,V2LUT,Pure,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/Shuffled/4096,B1,V2LUT,Pure,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/Random8/4096,B1,V2LUT,Pure,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/Skewed/4096,B1,V2LUT,Pure,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Pure/MixedAlignment/4096,B1,V2LUT,Pure,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/Fixed64A8/4096,B1,V2LUT,Full,Fixed64A8,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/Sequential/4096,B1,V2LUT,Full,Sequential,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/Shuffled/4096,B1,V2LUT,Full,Shuffled,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/Random8/4096,B1,V2LUT,Full,Random8,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/Skewed/4096,B1,V2LUT,Full,Skewed,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/MixedAlignment/4096,B1,V2LUT,Full,MixedAlignment,4096,mapping,cpu_ns,mapping,2
+B1/V2LUT/Full/MixedBypass/4096,B1,V2LUT,Full,MixedBypass,4096,mapping,cpu_ns,mapping,2
+B3/V2Direct/Interleaved/Fixed64A8/4096,B3,V2Direct,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Interleaved/Uniform/4096,B3,V2Direct,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Interleaved/Random8/4096,B3,V2Direct,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Interleaved/Skewed/4096,B3,V2Direct,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Interleaved/MixedAlignment/4096,B3,V2Direct,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Interleaved/MixedBypass/4096,B3,V2Direct,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Cold/Fixed64A8/4096,B3,V2Direct,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Cold/MixedAlignment/256,B3,V2Direct,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Cold/MixedAlignment/4096,B3,V2Direct,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Cold/Skewed/1024,B3,V2Direct,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Batch/Fixed64A8/4096,B3,V2Direct,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Batch/MixedAlignment/256,B3,V2Direct,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Batch/MixedAlignment/4096,B3,V2Direct,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Batch/Skewed/1024,B3,V2Direct,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Churn/MixedAlignment/256,B3,V2Direct,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Churn/MixedAlignment/4096,B3,V2Direct,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Churn/Skewed/1024,B3,V2Direct,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Churn/MixedBypass/256,B3,V2Direct,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,2
+B3/V2Direct/Churn/MixedBypass/4096,B3,V2Direct,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/Fixed64A8/4096,B3,V2PMR,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/Uniform/4096,B3,V2PMR,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/Random8/4096,B3,V2PMR,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/Skewed/4096,B3,V2PMR,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/MixedAlignment/4096,B3,V2PMR,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Interleaved/MixedBypass/4096,B3,V2PMR,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Cold/Fixed64A8/4096,B3,V2PMR,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Cold/MixedAlignment/256,B3,V2PMR,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Cold/MixedAlignment/4096,B3,V2PMR,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Cold/Skewed/1024,B3,V2PMR,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Batch/Fixed64A8/4096,B3,V2PMR,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Batch/MixedAlignment/256,B3,V2PMR,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Batch/MixedAlignment/4096,B3,V2PMR,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Batch/Skewed/1024,B3,V2PMR,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Churn/MixedAlignment/256,B3,V2PMR,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Churn/MixedAlignment/4096,B3,V2PMR,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Churn/Skewed/1024,B3,V2PMR,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Churn/MixedBypass/256,B3,V2PMR,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,2
+B3/V2PMR/Churn/MixedBypass/4096,B3,V2PMR,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/Fixed64A8/4096,B3,StdPool,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/Uniform/4096,B3,StdPool,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/Random8/4096,B3,StdPool,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/Skewed/4096,B3,StdPool,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/MixedAlignment/4096,B3,StdPool,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Interleaved/MixedBypass/4096,B3,StdPool,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Cold/Fixed64A8/4096,B3,StdPool,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Cold/MixedAlignment/256,B3,StdPool,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Cold/MixedAlignment/4096,B3,StdPool,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Cold/Skewed/1024,B3,StdPool,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Batch/Fixed64A8/4096,B3,StdPool,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Batch/MixedAlignment/256,B3,StdPool,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Batch/MixedAlignment/4096,B3,StdPool,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Batch/Skewed/1024,B3,StdPool,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Churn/MixedAlignment/256,B3,StdPool,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Churn/MixedAlignment/4096,B3,StdPool,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Churn/Skewed/1024,B3,StdPool,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Churn/MixedBypass/256,B3,StdPool,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,2
+B3/StdPool/Churn/MixedBypass/4096,B3,StdPool,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/Fixed64A8/4096,B3,NewDelete,Interleaved,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/Uniform/4096,B3,NewDelete,Interleaved,Uniform,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/Random8/4096,B3,NewDelete,Interleaved,Random8,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/Skewed/4096,B3,NewDelete,Interleaved,Skewed,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/MixedAlignment/4096,B3,NewDelete,Interleaved,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Interleaved/MixedBypass/4096,B3,NewDelete,Interleaved,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Cold/Fixed64A8/4096,B3,NewDelete,Cold,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Cold/MixedAlignment/256,B3,NewDelete,Cold,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Cold/MixedAlignment/4096,B3,NewDelete,Cold,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Cold/Skewed/1024,B3,NewDelete,Cold,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Batch/Fixed64A8/4096,B3,NewDelete,Batch,Fixed64A8,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Batch/MixedAlignment/256,B3,NewDelete,Batch,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Batch/MixedAlignment/4096,B3,NewDelete,Batch,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Batch/Skewed/1024,B3,NewDelete,Batch,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Churn/MixedAlignment/256,B3,NewDelete,Churn,MixedAlignment,256,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Churn/MixedAlignment/4096,B3,NewDelete,Churn,MixedAlignment,4096,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Churn/Skewed/1024,B3,NewDelete,Churn,Skewed,1024,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Churn/MixedBypass/256,B3,NewDelete,Churn,MixedBypass,256,pair,cpu_ns,allocator_bench,2
+B3/NewDelete/Churn/MixedBypass/4096,B3,NewDelete,Churn,MixedBypass,4096,pair,cpu_ns,allocator_bench,2
+B4/V2Direct/Construct/Empty/0,B4,V2Direct,Construct,Empty,0,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Destroy/Empty/0,B4,V2Direct,Destroy,Empty,0,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Release/Empty/0,B4,V2Direct,Release,Empty,0,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Release/Uniform/256,B4,V2Direct,Release,Uniform,256,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Release/MixedAlignment/4096,B4,V2Direct,Release,MixedAlignment,4096,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Release/AllClasses/20,B4,V2Direct,Release,AllClasses,20,lifecycle event,event_wall_ns,allocator_bench,2
+B4/V2Direct/Destroy/AllClasses/20,B4,V2Direct,Destroy,AllClasses,20,lifecycle event,event_wall_ns,allocator_bench,2
+B5/V2PMR/Push/Vector/128,B5,V2PMR,Push,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Reserve/Vector/128,B5,V2PMR,Reserve,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Push/Vector/1024,B5,V2PMR,Push,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Reserve/Vector/1024,B5,V2PMR,Reserve,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Reuse/Vector/1024,B5,V2PMR,Reuse,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Build/List/1024,B5,V2PMR,Build,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Churn/List/1024,B5,V2PMR,Churn,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Build/Map/1024,B5,V2PMR,Build,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Reserve/Map/1024,B5,V2PMR,Reserve,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Churn/Map/1024,B5,V2PMR,Churn,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Assign/String/8,B5,V2PMR,Assign,String,8,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Assign/String/32,B5,V2PMR,Assign,String,32,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Assign/String/80,B5,V2PMR,Assign,String,80,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Assign/String/1024,B5,V2PMR,Assign,String,1024,container workload,cpu_ns,allocator_bench,2
+B5/V2PMR/Append/String/1024,B5,V2PMR,Append,String,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Push/Vector/128,B5,StdPool,Push,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Reserve/Vector/128,B5,StdPool,Reserve,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Push/Vector/1024,B5,StdPool,Push,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Reserve/Vector/1024,B5,StdPool,Reserve,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Reuse/Vector/1024,B5,StdPool,Reuse,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Build/List/1024,B5,StdPool,Build,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Churn/List/1024,B5,StdPool,Churn,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Build/Map/1024,B5,StdPool,Build,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Reserve/Map/1024,B5,StdPool,Reserve,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Churn/Map/1024,B5,StdPool,Churn,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Assign/String/8,B5,StdPool,Assign,String,8,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Assign/String/32,B5,StdPool,Assign,String,32,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Assign/String/80,B5,StdPool,Assign,String,80,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Assign/String/1024,B5,StdPool,Assign,String,1024,container workload,cpu_ns,allocator_bench,2
+B5/StdPool/Append/String/1024,B5,StdPool,Append,String,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Push/Vector/128,B5,NewDelete,Push,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Reserve/Vector/128,B5,NewDelete,Reserve,Vector,128,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Push/Vector/1024,B5,NewDelete,Push,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Reserve/Vector/1024,B5,NewDelete,Reserve,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Reuse/Vector/1024,B5,NewDelete,Reuse,Vector,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Build/List/1024,B5,NewDelete,Build,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Churn/List/1024,B5,NewDelete,Churn,List,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Build/Map/1024,B5,NewDelete,Build,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Reserve/Map/1024,B5,NewDelete,Reserve,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Churn/Map/1024,B5,NewDelete,Churn,Map,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Assign/String/8,B5,NewDelete,Assign,String,8,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Assign/String/32,B5,NewDelete,Assign,String,32,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Assign/String/80,B5,NewDelete,Assign,String,80,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Assign/String/1024,B5,NewDelete,Assign,String,1024,container workload,cpu_ns,allocator_bench,2
+B5/NewDelete/Append/String/1024,B5,NewDelete,Append,String,1024,container workload,cpu_ns,allocator_bench,2
+B3Latency/V1Clock/Empty/Timer/0,B3Latency,V1Clock,Empty,Timer,0,timer,wall_ns,latency,1
+B3Latency/V1Direct/Interleaved/Fixed64A8/4096,B3Latency,V1Direct,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,1
+B3Latency/V1Direct/Interleaved/MixedAlignment/4096,B3Latency,V1Direct,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,1
+B3Latency/V1Direct/Churn/MixedAlignment/256,B3Latency,V1Direct,Churn,MixedAlignment,256,pair,wall_ns,latency,1
+B3Latency/V1Direct/Churn/MixedBypass/4096,B3Latency,V1Direct,Churn,MixedBypass,4096,pair,wall_ns,latency,1
+B3Latency/V1PMR/Interleaved/Fixed64A8/4096,B3Latency,V1PMR,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,1
+B3Latency/V1PMR/Interleaved/MixedAlignment/4096,B3Latency,V1PMR,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,1
+B3Latency/V1PMR/Churn/MixedAlignment/256,B3Latency,V1PMR,Churn,MixedAlignment,256,pair,wall_ns,latency,1
+B3Latency/V1PMR/Churn/MixedBypass/4096,B3Latency,V1PMR,Churn,MixedBypass,4096,pair,wall_ns,latency,1
+B3Latency/V2Clock/Empty/Timer/0,B3Latency,V2Clock,Empty,Timer,0,timer,wall_ns,latency,2
+B3Latency/V2Direct/Interleaved/Fixed64A8/4096,B3Latency,V2Direct,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,2
+B3Latency/V2Direct/Interleaved/MixedAlignment/4096,B3Latency,V2Direct,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,2
+B3Latency/V2Direct/Churn/MixedAlignment/256,B3Latency,V2Direct,Churn,MixedAlignment,256,pair,wall_ns,latency,2
+B3Latency/V2Direct/Churn/MixedBypass/4096,B3Latency,V2Direct,Churn,MixedBypass,4096,pair,wall_ns,latency,2
+B3Latency/V2PMR/Interleaved/Fixed64A8/4096,B3Latency,V2PMR,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,2
+B3Latency/V2PMR/Interleaved/MixedAlignment/4096,B3Latency,V2PMR,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,2
+B3Latency/V2PMR/Churn/MixedAlignment/256,B3Latency,V2PMR,Churn,MixedAlignment,256,pair,wall_ns,latency,2
+B3Latency/V2PMR/Churn/MixedBypass/4096,B3Latency,V2PMR,Churn,MixedBypass,4096,pair,wall_ns,latency,2
+B3Latency/StdPool/Interleaved/Fixed64A8/4096,B3Latency,StdPool,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,2
+B3Latency/StdPool/Interleaved/MixedAlignment/4096,B3Latency,StdPool,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,2
+B3Latency/StdPool/Churn/MixedAlignment/256,B3Latency,StdPool,Churn,MixedAlignment,256,pair,wall_ns,latency,2
+B3Latency/StdPool/Churn/MixedBypass/4096,B3Latency,StdPool,Churn,MixedBypass,4096,pair,wall_ns,latency,2
+B3Latency/NewDelete/Interleaved/Fixed64A8/4096,B3Latency,NewDelete,Interleaved,Fixed64A8,4096,pair,wall_ns,latency,2
+B3Latency/NewDelete/Interleaved/MixedAlignment/4096,B3Latency,NewDelete,Interleaved,MixedAlignment,4096,pair,wall_ns,latency,2
+B3Latency/NewDelete/Churn/MixedAlignment/256,B3Latency,NewDelete,Churn,MixedAlignment,256,pair,wall_ns,latency,2
+B3Latency/NewDelete/Churn/MixedBypass/4096,B3Latency,NewDelete,Churn,MixedBypass,4096,pair,wall_ns,latency,2

@@ -2,30 +2,65 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-这个独立的 CMake 工程用相同请求轨迹比较分配器策略。阅读版本报告可查看已有结果，按下方命令可采集新数据。
+各版本使用独立的 CMake 工程，用相同请求轨迹比较分配器策略。阅读版本报告可查看已有结果，按下方命令可采集新数据。
 
 | 单线程研究 | 报告 | 数据 |
 | --- | --- | --- |
 | SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [矩阵](size_class_allocator/v1/data/experiment_matrix.csv) · [数据表](size_class_allocator/v1/data/) |
+| V1 vs V2 · B1–B5 | [English](size_class_allocator/v2/README.md) · [简体中文](size_class_allocator/v2/README.zh-CN.md) | [矩阵](size_class_allocator/v2/data/experiment_matrix.csv) · [二次分析](size_class_allocator/v2/scripts/analyze.py) |
 
 ## 目录
 
 - [common/](common/) 提供轨迹生成、计时和上游统计。
-- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。后续版本可复用工作负载，并发分配器将单独研究。
-- [scripts/](scripts/) 负责预检、串行测量、分析和打包。每次运行在 `build/benchmarks/v1/results/` 下使用独立 UTC 编号。
+- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。[v2/](size_class_allocator/v2/) 独立构建并复用公共循环。并发分配器将单独研究。
+- [scripts/](scripts/) 负责 V1 预检、串行测量、分析和打包。每次运行在 `build/benchmarks/v1/results/` 下使用独立 UTC 编号。
 
 ## 测量与解读
 
 计时前生成请求、槽位索引并准备调用方记录空间。各组对齐请求顺序、原始大小与对齐、存活数量、归还顺序和预热过程。分配循环用 `DoNotOptimize` 保留指针结果，不读写用户载荷。容器实验包含元素写入和容器管理开销。
 
-- Google Benchmark 每组在一个进程内按注册顺序运行。只统计 `iteration` 行。将 `cpu_time` 和 `real_time` 换算为 ns 后除以 `units` 一次，框架已按迭代次数归一化。逐次按 `1e9 / 每单位 CPU ns` 求吞吐，再取中位数。CV 为样本标准差除以均值。
+- V1 每组在一个进程内按注册顺序运行。V2 随机调整用例顺序，每次重复使用独立进程。只统计 `iteration` 行。将 `cpu_time` 和 `real_time` 换算为 ns 后除以 `units` 一次，框架已按迭代次数归一化。逐次按 `1e9 / 每单位 CPU ns` 求吞吐，再取中位数。CV 为样本标准差除以均值。
 - `event_wall_ns` 采用内部 `steady_clock` 事件均值，排除准备过程。外层 CPU 和墙钟时间包含驱动程序。单次操作分布由独立程序用预分配缓冲采样，保留时钟开销与异常值。
 - 内存单独测量。上游统计不含未经过探针的元数据、分配器头部和驻留页信息。归还上游后 RSS 未必下降。未知量保留为 `N/A`。
 - 绑核后，SMT 兄弟线程、频率、负载、ASLR 和进程历史仍可能影响结果。解释小差距前，应在新进程中交替运行顺序复核。
 
-## 构建与运行
+## V2 · 当前版本
 
-从仓库根目录或 ZIP 解压后的 `source_snapshot/` 执行。需要 Linux、非 root 用户、Bash、taskset、支持 C++20 的 GCC、CMake 3.20+、Ninja、Catch2 3、Release 版 Google Benchmark 1.9+ CMake 包和 Python 3.10+。可通过 `CMAKE_PREFIX_PATH` 或配置时的 `-Dbenchmark_DIR` 指定已有包。CMake 也会查找 `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`。归档不含第三方依赖。
+[V2 运行器](size_class_allocator/v2/scripts/run.py) 从 `v1.0.0` 导出 V1，复制当前工作树中的 V2 头文件和测试，使用相同实验代码分别编译。请在含该标签的 V2 签出目录运行。需要 Linux、GCC/C++20、CMake 3.20+、Ninja、Catch2 3、Google Benchmark 1.9+、Python 3.12+、taskset 和可用 CPU。可通过 `CMAKE_PREFIX_PATH` 指定依赖。perf 提供可选硬件计数。输出保存在 `build/benchmarks/v2/results/` 下。
+
+只复查已公开数据时，用带 NumPy 和 Matplotlib 的 Python 执行第一段命令即可。第二段会重新构建并测量。原始轨迹回放、独立进程复测、汇总及打包见 [V2 复现](size_class_allocator/v2/README.zh-CN.md#复现)。
+
+```bash
+mkdir -p build/benchmarks/v2/redraw
+export MPLCONFIGDIR="$PWD/build/benchmarks/v2/redraw/mpl"
+if [[ -z "${PLOT_PYTHON:-}" && -x ../MyCppContainer/build/benchmark-plot-venv/bin/python ]]; then
+    export PLOT_PYTHON="$(realpath -s ../MyCppContainer/build/benchmark-plot-venv/bin/python)"
+fi
+"${PLOT_PYTHON:-python3}" benchmarks/size_class_allocator/v2/scripts/plot.py build/benchmarks/v2/redraw --published
+```
+
+```bash
+taskset -pc $$
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 --smoke
+python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 \
+    --repetitions 5 --min-time 0.1 --samples 100000 --perf-passes 16384
+```
+
+## V1 · 历史构建与运行
+
+下文直至跨版本比较均使用 V1 接口及 64 类假设。请使用独立的 V1 源码目录。下列命令在仓库根目录导出 V1 文档提交（头文件与测试同 V1 标签）到一个新的空目录，随后在该目录执行 V1 命令。
+
+```bash
+mkdir -p build
+if [[ -f ../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build/benchmarkConfig.cmake ]]; then
+    export CMAKE_PREFIX_PATH="$PWD/../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
+fi
+V1_DIR="$(mktemp -d "$PWD/build/v1-source.XXXXXX")"
+git archive a12bb891cace1aae43704ca19137c033c7fb7d10 | tar -x -C "$V1_DIR"
+cd "$V1_DIR"
+```
+
+也可从 V1 ZIP 解压后的 `source_snapshot/` 执行。需要 Linux、非 root 用户、Bash、taskset、支持 C++20 的 GCC、CMake 3.20+、Ninja、Catch2 3、Release 版 Google Benchmark 1.9+ CMake 包和 Python 3.10+。可通过 `CMAKE_PREFIX_PATH` 或配置时的 `-Dbenchmark_DIR` 指定已有包。CMake 也会查找 `../MyCppContainer/build/allocator-study/release/_deps/googlebenchmark-build`。归档不含第三方依赖。
 
 串行执行命令。先检查 `taskset -pc $$`，若 CPU 2 不可用须显式指定允许的核心。每次运行都会重新构建 Release，执行根项目回归，通过 `bin/validate` 检查工作负载、对齐、增长和变体，列出用例并试跑。Smoke 到此结束。Full 继续运行全部组并汇总、绘图、打包。
 
@@ -44,7 +79,7 @@ bash benchmarks/scripts/run_v1.sh --full --cpu 2 --repetitions 5 --min-time 0.1
 bash benchmarks/scripts/run_v1.sh --group B2 --cpu 2
 ```
 
-## 分析与打包
+## V1 · 分析与打包
 
 输入运行器打印的**新测量编号**，保留已发布归档原样。统一入口优先使用 `PLOT_PYTHON` 或系统 Python，之后尝试 `../MyCppContainer/build/benchmark-plot-venv/bin/python`。只有绘图需要 NumPy 和 Matplotlib，缺失时仍可生成表格和 ZIP。
 
@@ -105,4 +140,4 @@ taskset -c 2 build/benchmarks/verification/bin/latency_bench smoke > build/bench
 
 ## 跨版本比较
 
-实验使用当前签出的 `include/`。每个版本使用独立签出和构建目录，保留提交、工作区状态、源码哈希、编译选项、环境和归档校验值。即使固定种子，标准库分布和洗牌实现也可能改变，因此应比对 `raw/requests.csv` 及槽位顺序。优先与上一版对照相同用例、单位和计时边界。
+V1 使用当前签出的 `include/`。V2 使用隔离快照并导出 `raw/request_traces.csv.gz`。每个版本使用独立签出和构建目录，保留提交、工作区状态、源码哈希、编译选项、环境和归档校验值。即使固定种子，标准库分布和洗牌实现也可能改变，因此应比对 `raw/requests.csv` 及槽位顺序。优先与上一版对照相同用例、单位和计时边界。
