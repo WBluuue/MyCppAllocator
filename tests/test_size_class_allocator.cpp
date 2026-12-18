@@ -1,6 +1,7 @@
 #include "tracking_resource.hpp"
 
 #include <mycppallocator/detail/size_class.hpp>
+#include <mycppallocator/fixed_block_pool.hpp>
 #include <mycppallocator/size_class_allocator.hpp>
 #include <mycppallocator/size_class_resource.hpp>
 #include <catch2/catch_test_macros.hpp>
@@ -27,15 +28,31 @@ using mycppallocator::SizeClassAllocator;
 using test_support::TrackingResource;
 using test_support::check_released;
 
-// Derive the expected layout independently of the allocator's mapping helpers.
-std::size_t class_size(std::size_t bytes,std::size_t alignment)
+// Independent reference for the V2 grouped size class layout.
+constexpr std::array<std::size_t,20> expected_classes
 {
-    std::size_t size=8;
-    while(size<bytes || size%alignment!=0)
+    8,16,24,32,
+    40,48,56,64,
+    80,96,112,128,
+    160,192,224,256,
+    320,384,448,512
+};
+
+constexpr std::size_t reference_index(std::size_t bytes,std::size_t alignment)
+{
+    if(bytes>512 || alignment>64)
     {
-        size+=8;
+        return expected_classes.size();
     }
-    return size;
+    for(std::size_t i=0;i<expected_classes.size();++i)
+    {
+        const auto size=expected_classes[i];
+        if(size>=bytes && size%alignment==0)
+        {
+            return i;
+        }
+    }
+    return expected_classes.size();
 }
 
 std::size_t class_alignment(std::size_t size)
@@ -59,16 +76,20 @@ TEST_CASE("SizeClassAllocator routes every pooled size and alignment","[size_cla
     {
         for(std::size_t bytes=0;bytes<=512;++bytes)
         {
-            const auto size=class_size(bytes,alignment);
-            CAPTURE(bytes,alignment,size);
+            const auto expected=reference_index(bytes,alignment);
+            CAPTURE(bytes,alignment,expected);
+            REQUIRE(expected<expected_classes.size());
+            const auto size=expected_classes[expected];
+            CAPTURE(size);
             TrackingResource upstream;
             {
                 SizeClassAllocator allocator(upstream);
                 auto* p=static_cast<std::byte*>(allocator.allocate(bytes,alignment));
                 REQUIRE(p!=nullptr);
                 REQUIRE(reinterpret_cast<std::uintptr_t>(p)%alignment==0);
+                REQUIRE(reinterpret_cast<std::uintptr_t>(p)%class_alignment(size)==0);
                 REQUIRE(upstream.owns(p,capacity(size)*size,class_alignment(size)));
-                std::fill_n(p,bytes,std::byte{0x5a});
+                std::fill_n(p,std::max(bytes,std::size_t{1}),std::byte{0x5a});
                 allocator.deallocate(p,bytes,alignment);
 
                 // A canonical request must consume the block just returned.
@@ -84,10 +105,11 @@ TEST_CASE("SizeClassAllocator routes every pooled size and alignment","[size_cla
 
 TEST_CASE("SizeClassAllocator grows at each class capacity and preserves live blocks","[size_class_allocator][pooled]")
 {
-    for(std::size_t size=8;size<=512;size+=8)
+    for(auto size:expected_classes)
     {
+        const auto alignment=class_alignment(size);
         const auto n=capacity(size);
-        CAPTURE(size,n);
+        CAPTURE(size,alignment,n);
         TrackingResource upstream;
         {
             SizeClassAllocator allocator(upstream);
@@ -96,10 +118,11 @@ TEST_CASE("SizeClassAllocator grows at each class capacity and preserves live bl
             {
                 auto* p=static_cast<std::byte*>(allocator.allocate(size,1));
                 REQUIRE(p!=nullptr);
+                REQUIRE(reinterpret_cast<std::uintptr_t>(p)%alignment==0);
                 blocks[i]=p;
                 if(i==0 || i==n)
                 {
-                    REQUIRE(upstream.owns(p,n*size,class_alignment(size)));
+                    REQUIRE(upstream.owns(p,n*size,alignment));
                 }
                 else
                 {
@@ -116,6 +139,11 @@ TEST_CASE("SizeClassAllocator grows at each class capacity and preserves live bl
                                     [value](std::byte b){return b==value;}));
                 allocator.deallocate(blocks[i],size,1);
             }
+
+            void* reused=allocator.allocate(size,alignment);
+            REQUIRE(reused==blocks[n]);
+            allocator.deallocate(reused,size,alignment);
+            REQUIRE(upstream.allocate_calls==2);
             CHECK(upstream.deallocate_calls==0);
         }
         check_released(upstream,2);
@@ -162,7 +190,9 @@ TEST_CASE("SizeClassAllocator uses max_align_t by default and ignores null retur
         allocator.deallocate(nullptr,SIZE_MAX,128);
         REQUIRE(upstream.allocate_calls==0);
         constexpr auto alignment=alignof(std::max_align_t);
-        const auto size=class_size(1,alignment);
+        constexpr auto expected=reference_index(1,alignment);
+        REQUIRE(expected<expected_classes.size());
+        const auto size=expected_classes[expected];
         void* p=allocator.allocate(1);
         REQUIRE(upstream.owns(p,capacity(size)*size,class_alignment(size)));
         REQUIRE(reinterpret_cast<std::uintptr_t>(p)%alignment==0);
@@ -216,19 +246,30 @@ TEST_CASE("SizeClassAllocator recovers from first and fifth chunk failures","[si
 
 namespace sc=mycppallocator::detail;
 
-static_assert(sc::step==8 && sc::count==64 && sc::max_size==512 && sc::max_alignment==64);
-static_assert(sc::index(0,1)==0 && sc::index(512,64)==63);
+static_assert(sc::step==8 && sc::count==expected_classes.size() && sc::max_size==512 && sc::max_alignment==64);
+static_assert(sc::index(0,1)==0 && sc::index(512,64)==19);
 static_assert(sc::index(SIZE_MAX,8)==sc::count);
-static_assert(sc::pool_alignment(63)==64 && sc::block_size(63)==512);
+static_assert(sc::pool_alignment(19)==64 && sc::block_size(19)==512);
+
+TEST_CASE("Size class lookup table maps every aligned size","[size_class][size_class_allocator][mapping]")
+{
+    REQUIRE(sc::index_table.size()==64);
+    for(std::size_t i=0;i<64;++i)
+    {
+        const auto bytes=(i+1)*8;
+        CAPTURE(i,bytes);
+        REQUIRE(sc::index_table[i]==reference_index(bytes,1));
+    }
+}
 
 TEST_CASE("Size class layouts preserve the fixed pool stride","[size_class][size_class_allocator][mapping]")
 {
-    for(std::size_t i=0;i<64;++i)
+    for(std::size_t i=0;i<expected_classes.size();++i)
     {
         const auto size=sc::block_size(i);
         const auto alignment=sc::pool_alignment(i);
         CAPTURE(i,size,alignment);
-        REQUIRE(size==(i+1)*8);
+        REQUIRE(size==expected_classes[i]);
         REQUIRE(sc::index(size,1)==i);
         REQUIRE(sc::index(size,alignment)==i);
         REQUIRE(std::has_single_bit(alignment));
@@ -236,7 +277,11 @@ TEST_CASE("Size class layouts preserve the fixed pool stride","[size_class][size
         REQUIRE(alignment<=64);
         REQUIRE(size%alignment==0);
         REQUIRE((alignment==64 || size%(2*alignment)!=0));
+        REQUIRE(alignment==class_alignment(expected_classes[i]));
 
+        mycppallocator::FixedBlockPool pool(size,alignment,capacity(size));
+        REQUIRE(pool.stride()==size);
+        REQUIRE(pool.alignment()==alignment);
     }
 }
 
@@ -244,19 +289,17 @@ TEST_CASE("Every pooled request selects the first compatible size class","[size_
 {
     for(std::size_t bytes=0;bytes<=512;++bytes)
     {
-        REQUIRE(sc::index(bytes)==sc::index(bytes,alignof(std::max_align_t)));
+        CAPTURE(bytes);
+        REQUIRE(sc::index(bytes)==reference_index(bytes,alignof(std::max_align_t)));
         for(std::size_t alignment=1;alignment<=64;alignment*=2)
         {
-            // Independent reference: scan positive multiples of 8 for divisibility.
-            std::size_t expected=8;
-            while(expected<bytes || expected%alignment!=0)
-            {
-                expected+=8;
-            }
+            const auto expected=reference_index(bytes,alignment);
             const auto i=sc::index(bytes,alignment);
-            CAPTURE(bytes,alignment,i,expected);
+            CAPTURE(alignment,i,expected);
+            REQUIRE(expected<expected_classes.size());
             REQUIRE(i<sc::count);
-            REQUIRE(sc::block_size(i)==expected);
+            REQUIRE(i==expected);
+            REQUIRE(sc::block_size(i)==expected_classes[expected]);
             REQUIRE(sc::pool_alignment(i)%alignment==0);
         }
     }
@@ -264,21 +307,23 @@ TEST_CASE("Every pooled request selects the first compatible size class","[size_
 
 TEST_CASE("Oversized and over-aligned requests bypass size classes","[size_class][size_class_allocator][mapping]")
 {
-    constexpr auto high_bit=std::size_t{1}<<(std::numeric_limits<std::size_t>::digits-1);
-    for(auto bytes:{std::size_t{513},SIZE_MAX-1,SIZE_MAX})
+    for(int bit=0;bit<std::numeric_limits<std::size_t>::digits;++bit)
     {
-        for(std::size_t alignment=1;alignment<=64;alignment*=2)
+        const auto alignment=std::size_t{1}<<bit;
+        CAPTURE(alignment);
+        for(auto bytes:{std::size_t{513},std::size_t{514},std::size_t{1024},SIZE_MAX-1,SIZE_MAX})
         {
+            CAPTURE(bytes);
             REQUIRE(sc::index(bytes,alignment)==sc::count);
         }
-    }
-    for(auto alignment:{std::size_t{128},high_bit})
-    {
-        for(std::size_t bytes=0;bytes<=512;++bytes)
+        if(alignment>64)
         {
-            REQUIRE(sc::index(bytes,alignment)==sc::count);
+            for(std::size_t bytes=0;bytes<=512;++bytes)
+            {
+                CAPTURE(bytes);
+                REQUIRE(sc::index(bytes,alignment)==sc::count);
+            }
         }
-        REQUIRE(sc::index(SIZE_MAX,alignment)==sc::count);
     }
 }
 
@@ -470,23 +515,24 @@ TEST_CASE("SizeClassResource forwards PMR requests and supports release and reus
         SizeClassResource resource(upstream);
         std::pmr::memory_resource* base=&resource;
         REQUIRE(upstream.allocate_calls==0);
-        void* small=base->allocate(24,8);
+        void* small=base->allocate(65,16);
         void* large=base->allocate(513,16);
         void* aligned=base->allocate(32,128);
-        REQUIRE(upstream.owns(small,4080,8));
+        REQUIRE(upstream.owns(small,4080,16));
+        REQUIRE(reinterpret_cast<std::uintptr_t>(small)%16==0);
         REQUIRE(upstream.owns(large,513,16));
         REQUIRE(upstream.owns(aligned,32,128));
         REQUIRE(reinterpret_cast<std::uintptr_t>(aligned)%128==0);
         base->deallocate(large,513,16);
         base->deallocate(aligned,32,128);
-        base->deallocate(small,24,8);
+        base->deallocate(small,65,16);
         REQUIRE(upstream.outstanding_allocations==1);
-        REQUIRE(base->allocate(24,8)==small);
+        REQUIRE(base->allocate(80,1)==small);
         REQUIRE(base->allocate(600)!=nullptr);
         resource.release();
         check_released(upstream,4);
 
-        REQUIRE(base->allocate(24,8)!=nullptr);
+        REQUIRE(base->allocate(65,16)!=nullptr);
         REQUIRE(base->allocate(600)!=nullptr);
         REQUIRE(upstream.outstanding_allocations==2);
     }
