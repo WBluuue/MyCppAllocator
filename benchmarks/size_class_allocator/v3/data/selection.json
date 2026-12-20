@@ -1,0 +1,594 @@
+{
+  "auto": {
+    "B1-Interleaved-Fixed64A8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Uniform-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Uniform-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Uniform-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Uniform-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Random8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Random8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Random8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Random8-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Skewed-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Skewed-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Skewed-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Skewed-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-MixedAlignment-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-256-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-1024-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-16384-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-MixedBypass-4096-Direct-FIFO": [
+      "V3 near V2"
+    ],
+    "B1-Churn-MixedBypass-4096-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Stable-Fixed64A8-62-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Flip-Fixed64A8-63-Direct-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Fixed64A8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Fixed64A8-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Uniform-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Uniform-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Uniform-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Uniform-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Random8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Random8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Random8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Random8-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-Skewed-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Skewed-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Skewed-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-Skewed-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-MixedAlignment-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-256-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-1024-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedAlignment-16384-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Interleaved-MixedBypass-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Churn-MixedBypass-4096-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Stable-Fixed64A8-62-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Flip-Fixed64A8-63-PMR-FIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-4096-Direct-LIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-4096-Direct-LIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-Fixed64A8-4096-Direct-Random": [
+      "V2 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-Fixed64A8-4096-Direct-Random": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-4096-Direct-LIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-4096-Direct-LIFO": [
+      "V3 regression vs V2"
+    ],
+    "B1-Warm-MixedAlignment-4096-Direct-Random": [
+      "V3 regression vs V2"
+    ],
+    "B1-Cold-MixedAlignment-4096-Direct-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node64-256-Visit-Creation": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Node64-256-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Node64-1024-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Node64-81920-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node64-655360-Visit-Creation": [
+      "V2 CV>5%",
+      "V3 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node64-655360-Visit-Random": [
+      "V2 CV>5%",
+      "V3 CV>5%"
+    ],
+    "B2-Fresh-Node128-512-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node128-512-Visit-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node128-40960-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-Node128-40960-Visit-Random": [
+      "V3 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B2-Fresh-List-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-List-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Map-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Map-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Unordered-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Unordered-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Vector-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fresh-Vector-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Node64-256-Visit-Creation": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Node64-256-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Node64-1024-Visit-Creation": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Node64-1024-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Node64-81920-Visit-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-Node64-655360-Visit-Creation": [
+      "V2 CV>5%",
+      "V3 CV>5%"
+    ],
+    "B2-Fragmented-Node64-655360-Visit-Random": [
+      "V2 CV>5%",
+      "V3 CV>5%"
+    ],
+    "B2-Fragmented-Node128-512-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-Node128-512-Visit-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-Node128-40960-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-Node128-40960-Visit-Random": [
+      "V3 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-List-1024-Visit-Natural": [
+      "V3 regression vs V2"
+    ],
+    "B2-Fragmented-Map-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Fragmented-Map-65536-Visit-Natural": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node64-256-Visit-Creation": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Node64-256-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Node64-1024-Visit-Creation": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Node64-1024-Visit-Random": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Node64-81920-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node64-81920-Visit-Random": [
+      "V3 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node64-655360-Visit-Creation": [
+      "V2 CV>5%",
+      "V3 CV>5%"
+    ],
+    "B2-Churned-Node64-655360-Visit-Random": [
+      "V2 CV>5%",
+      "V3 CV>5%",
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node128-512-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node128-512-Visit-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node128-40960-Visit-Creation": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-Node128-40960-Visit-Random": [
+      "V3 regression vs V2"
+    ],
+    "B2-Churned-List-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Churned-List-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Map-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Unordered-1024-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B2-Churned-Unordered-65536-Visit-Natural": [
+      "V3 near V2"
+    ],
+    "B4-Cold-Fixed8A8-4096-Direct-FIFO": [
+      "K8 near K4"
+    ],
+    "B4-Warm-Fixed64A8-4096-Direct-FIFO": [
+      "K8 near K4"
+    ],
+    "B4-Churn-Fixed256A8-4096-Direct-FIFO": [
+      "K4 near V3"
+    ],
+    "B4-Cold-Fixed320A8-4096-Direct-FIFO": [
+      "K8 near V3"
+    ],
+    "B4-Churn-Fixed320A8-4096-Direct-FIFO": [
+      "K8 near V3"
+    ],
+    "B4-Cold-Fixed512A8-4096-Direct-FIFO": [
+      "K8 near V3"
+    ],
+    "B4-Warm-Fixed512A8-4096-Direct-FIFO": [
+      "K4 regression vs V3",
+      "K8 near V3"
+    ],
+    "B4-Churn-Fixed512A8-4096-Direct-FIFO": [
+      "K8 near K4"
+    ],
+    "B4-Cold-MixedAlignment-4096-Direct-FIFO": [
+      "K4 near V3",
+      "K8 near V3",
+      "K8 near K4"
+    ],
+    "B4-Fresh-Node64-81920-Visit-Creation": [
+      "K4 near V3"
+    ],
+    "B4-Fragmented-Node64-81920-Visit-Creation": [
+      "K4 CV>5%",
+      "K8 CV>5%",
+      "K4 near V3"
+    ],
+    "B4-Fresh-Node320-16384-Visit-Creation": [
+      "K4 regression vs V3",
+      "K8 near V3"
+    ],
+    "B4-Fragmented-Node320-16384-Visit-Creation": [
+      "V3 CV>5%",
+      "K8 CV>5%",
+      "K4 regression vs V3",
+      "K8 near V3"
+    ],
+    "B5a-Interleaved-Fixed64A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Warm-Fixed64A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Churn-Fixed64A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Interleaved-Fixed512A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Warm-Fixed512A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Churn-Fixed512A8-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Interleaved-MixedAlignment-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Warm-MixedAlignment-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5a-Churn-MixedAlignment-4096-Direct-FIFO": [
+      "Unchecked near V3"
+    ],
+    "B5b-Fragmented-Fixed64A8-4096-Direct-Random": [
+      "Head near V3"
+    ],
+    "B5b-Fragmented-Fixed320A8-4096-Direct-Random": [
+      "Head near V3"
+    ],
+    "B5b-Churn-MixedAlignment-4096-Direct-FIFO": [
+      "Head regression vs V3"
+    ],
+    "B5b-Fragmented-Node64-81920-Visit-Creation": [
+      "Head near V3"
+    ],
+    "B5b-Fragmented-Node64-81920-Visit-Random": [
+      "Head near V3"
+    ],
+    "B5b-Fragmented-List-65536-Visit-Natural": [
+      "Head CV>5%",
+      "Head near V3"
+    ],
+    "B5b-Churned-Node64-81920-Visit-Creation": [
+      "V3 CV>5%",
+      "Head near V3"
+    ],
+    "B5b-Churned-Node64-81920-Visit-Random": [
+      "Head near V3"
+    ],
+    "B5b-Churned-List-65536-Visit-Natural": [
+      "Head near V3"
+    ]
+  },
+  "target": [
+    "B1-Cold-Fixed64A8-256-Direct-FIFO",
+    "B1-Cold-Fixed64A8-1024-Direct-FIFO",
+    "B1-Cold-Fixed64A8-4096-Direct-FIFO",
+    "B1-Cold-Fixed64A8-16384-Direct-FIFO",
+    "B1-Cold-Uniform-4096-Direct-FIFO",
+    "B1-Cold-Random8-4096-Direct-FIFO",
+    "B1-Cold-Skewed-1024-Direct-FIFO",
+    "B1-Cold-MixedAlignment-256-Direct-FIFO",
+    "B1-Cold-MixedAlignment-1024-Direct-FIFO",
+    "B1-Cold-MixedAlignment-4096-Direct-FIFO",
+    "B1-Cold-MixedAlignment-16384-Direct-FIFO",
+    "B1-Interleaved-MixedBypass-4096-Direct-FIFO",
+    "B1-Churn-MixedBypass-4096-Direct-FIFO",
+    "B1-Stable-Fixed64A8-62-Direct-FIFO",
+    "B1-Flip-Fixed64A8-63-Direct-FIFO",
+    "B1-Cold-Fixed64A8-256-PMR-FIFO",
+    "B1-Cold-Fixed64A8-1024-PMR-FIFO",
+    "B1-Cold-Fixed64A8-4096-PMR-FIFO",
+    "B1-Cold-Fixed64A8-16384-PMR-FIFO",
+    "B1-Cold-Uniform-4096-PMR-FIFO",
+    "B1-Cold-Random8-4096-PMR-FIFO",
+    "B1-Cold-Skewed-1024-PMR-FIFO",
+    "B1-Cold-MixedAlignment-256-PMR-FIFO",
+    "B1-Cold-MixedAlignment-1024-PMR-FIFO",
+    "B1-Cold-MixedAlignment-4096-PMR-FIFO",
+    "B1-Cold-MixedAlignment-16384-PMR-FIFO",
+    "B1-Interleaved-MixedBypass-4096-PMR-FIFO",
+    "B1-Churn-MixedBypass-4096-PMR-FIFO",
+    "B1-Stable-Fixed64A8-62-PMR-FIFO",
+    "B1-Flip-Fixed64A8-63-PMR-FIFO",
+    "B1-Cold-Fixed64A8-4096-Direct-LIFO",
+    "B1-Cold-Fixed64A8-4096-Direct-Random",
+    "B1-Cold-MixedAlignment-4096-Direct-LIFO",
+    "B1-Cold-MixedAlignment-4096-Direct-Random",
+    "B2-Fragmented-Node64-655360-Visit-Creation",
+    "B2-Fragmented-Node64-655360-Visit-Random",
+    "B4-Cold-Fixed8A8-4096-Direct-FIFO",
+    "B4-Cold-Fixed64A8-4096-Direct-FIFO",
+    "B4-Cold-Fixed256A8-4096-Direct-FIFO",
+    "B4-Cold-Fixed320A8-4096-Direct-FIFO",
+    "B4-Warm-Fixed320A8-4096-Direct-FIFO",
+    "B4-Cold-Fixed512A8-4096-Direct-FIFO",
+    "B4-Cold-MixedAlignment-4096-Direct-FIFO",
+    "B4-Warm-MixedAlignment-4096-Direct-FIFO",
+    "B5b-Fragmented-Fixed64A8-4096-Direct-Random",
+    "B5b-Fragmented-Fixed320A8-4096-Direct-Random",
+    "B5b-Fragmented-Node64-81920-Visit-Creation",
+    "B5b-Fragmented-Node64-81920-Visit-Random",
+    "B5b-Fragmented-List-65536-Visit-Natural"
+  ]
+}

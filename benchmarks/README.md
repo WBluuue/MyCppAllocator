@@ -8,11 +8,12 @@ The standalone CMake projects compare allocator policies under matched request t
 | --- | --- | --- |
 | SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [Matrix](size_class_allocator/v1/data/experiment_matrix.csv) · [Tables](size_class_allocator/v1/data/) |
 | V1 vs V2 · B1–B5 | [English](size_class_allocator/v2/README.md) · [简体中文](size_class_allocator/v2/README.zh-CN.md) | [Matrix](size_class_allocator/v2/data/experiment_matrix.csv) · [Trace replay](size_class_allocator/v2/scripts/analyze.py) |
+| V2 vs V3 · B1–B5 | [English](size_class_allocator/v3/README.md) · [简体中文](size_class_allocator/v3/README.zh-CN.md) | [Matrix](size_class_allocator/v3/data/matrix.csv) · [Tables](size_class_allocator/v3/data/) |
 
 ## Layout
 
 - [common/](common/) holds trace generation, clocks and upstream accounting.
-- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. Concurrent allocators will have a separate study.
+- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. [v3/](size_class_allocator/v3/) compares isolated V2/V3 baselines and four experimental variants. Concurrent allocators will have a separate study.
 - [scripts/](scripts/) runs V1 preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
 
 ## Measurement and interpretation
@@ -21,10 +22,34 @@ Generate requests, slot indices and caller bookkeeping storage before timing. Ma
 
 - V1 runs each Google Benchmark group in registration order within one process. V2 randomizes case order and gives each repetition its own process. Use only `iteration` rows. Convert `cpu_time` and `real_time` to ns and divide by `units` once. Iteration times are already normalized. Compute throughput per repetition as `1e9 / CPU ns per unit` and then take the median. CV is sample standard deviation divided by the mean.
 - For `event_wall_ns`, the inner `steady_clock` mean isolates the event from preparation. Outer CPU and wall times include the harness. Single-operation distributions come from a separate sampler with a preallocated buffer. Keep clock overhead and outliers.
-- Measure memory separately. Tracked upstream bytes exclude untracked metadata, allocator headers and resident-page information. A return to the upstream need not reduce RSS. Keep unknown quantities as `N/A`.
+- Measure memory separately. Tracked upstream bytes include inline headers allocated through the probe. Static objects, untracked dynamic metadata and resident-page information are outside that measure. A return to the upstream need not reduce RSS. Keep unknown quantities as `N/A`.
 - Pinning a thread leaves its SMT sibling, frequency changes, system load, ASLR and process history uncontrolled. Recheck small gaps across fresh processes and alternate order before attributing them to implementation choices.
 
-## V2 · Current study
+## V3 · Current study
+
+The V3 study uses a thread CPU clock for speed, independent monotonic
+operation samples and separate tracking/PMU passes. Each formal speed case
+runs in five independent processes. Traversal excludes construction,
+first touch and destruction. The runner exports V2 from `v2.0.0` and uses
+V3 headers from the current checkout or an archived source snapshot.
+
+Run from the repository root with CPU 20 allowed and the dependencies
+described in the [V3 report](size_class_allocator/v3/README.md). Existing
+Google Benchmark and plotting packages may be selected using
+`BENCHMARK_DIR` and `PLOT_PYTHON`.
+
+```bash
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --smoke
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --finish
+```
+
+Each full run keeps a separate directory in `build/benchmarks/v3/results/`.
+The original published archive is `build/benchmarks/v3/MyCppAllocator_V3_Benchmark.zip`.
+[Archive checksum](size_class_allocator/v3/data/archive.sha256) · [Environment](size_class_allocator/v3/data/environment.txt).
+The reports include instructions to redraw published tables and replay the
+archive without repeating the measurement matrix.
+
+## V2 · Historical study
 
 The [V2 runner](size_class_allocator/v2/scripts/run.py) exports V1 from `v1.0.0`, copies the current V2 working tree's headers and tests, then builds each with the same harness. Use a V2 checkout with that tag, Linux, GCC/C++20, CMake 3.20+, Ninja, Catch2 3, Google Benchmark 1.9+, Python 3.12+, taskset and an allowed CPU. Set `CMAKE_PREFIX_PATH` for external packages. Hardware counters use optional perf. Each run gets a directory in `build/benchmarks/v2/results/`.
 

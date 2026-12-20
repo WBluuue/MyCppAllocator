@@ -8,11 +8,12 @@
 | --- | --- | --- |
 | SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [矩阵](size_class_allocator/v1/data/experiment_matrix.csv) · [数据表](size_class_allocator/v1/data/) |
 | V1 vs V2 · B1–B5 | [English](size_class_allocator/v2/README.md) · [简体中文](size_class_allocator/v2/README.zh-CN.md) | [矩阵](size_class_allocator/v2/data/experiment_matrix.csv) · [二次分析](size_class_allocator/v2/scripts/analyze.py) |
+| V2 vs V3 · B1–B5 | [English](size_class_allocator/v3/README.md) · [简体中文](size_class_allocator/v3/README.zh-CN.md) | [矩阵](size_class_allocator/v3/data/matrix.csv) · [数据表](size_class_allocator/v3/data/) |
 
 ## 目录
 
 - [common/](common/) 提供轨迹生成、计时和上游统计。
-- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。[v2/](size_class_allocator/v2/) 独立构建并复用公共循环。并发分配器将单独研究。
+- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。[v2/](size_class_allocator/v2/) 独立构建并复用公共循环。[v3/](size_class_allocator/v3/) 比较隔离的 V2/V3 基线及四个实验变体。并发分配器将单独研究。
 - [scripts/](scripts/) 负责 V1 预检、串行测量、分析和打包。每次运行在 `build/benchmarks/v1/results/` 下使用独立 UTC 编号。
 
 ## 测量与解读
@@ -21,10 +22,23 @@
 
 - V1 每组在一个进程内按注册顺序运行。V2 随机调整用例顺序，每次重复使用独立进程。只统计 `iteration` 行。将 `cpu_time` 和 `real_time` 换算为 ns 后除以 `units` 一次，框架已按迭代次数归一化。逐次按 `1e9 / 每单位 CPU ns` 求吞吐，再取中位数。CV 为样本标准差除以均值。
 - `event_wall_ns` 采用内部 `steady_clock` 事件均值，排除准备过程。外层 CPU 和墙钟时间包含驱动程序。单次操作分布由独立程序用预分配缓冲采样，保留时钟开销与异常值。
-- 内存单独测量。上游统计不含未经过探针的元数据、分配器头部和驻留页信息。归还上游后 RSS 未必下降。未知量保留为 `N/A`。
+- 内存单独测量。上游统计包含经过探针申请的页头和块容量，但不含静态对象、未经过探针的动态元数据和驻留页信息。归还上游后 RSS 未必下降。未知量保留为 `N/A`。
 - 绑核后，SMT 兄弟线程、频率、负载、ASLR 和进程历史仍可能影响结果。解释小差距前，应在新进程中交替运行顺序复核。
 
-## V2 · 当前版本
+## V3 · 当前版本
+
+V3 使用线程 CPU 时钟测量速度，使用独立单调时钟采样操作延迟，并单独执行资源追踪及 PMU 统计。每个正式速度用例运行五个独立进程。遍历计时排除构建、首次触碰和析构。运行器从 `v2.0.0` 导出 V2，使用当前签出目录或归档快照的 V3 头文件。
+
+从仓库根目录执行，确保 CPU 20 可用，依赖详见 [V3 报告](size_class_allocator/v3/README.zh-CN.md)。可通过 `BENCHMARK_DIR` 及 `PLOT_PYTHON` 指定已有 Google Benchmark 和绘图依赖。
+
+```bash
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --smoke
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --finish
+```
+
+每次完整实验在 `build/benchmarks/v3/results/` 下使用独立目录。原始归档为 `build/benchmarks/v3/MyCppAllocator_V3_Benchmark.zip`。[归档校验值](size_class_allocator/v3/data/archive.sha256) · [环境](size_class_allocator/v3/data/environment.txt)。报告提供利用已公开数据重绘图表及直接回放归档的命令，无需重复测量矩阵。
+
+## V2 · 历史版本
 
 [V2 运行器](size_class_allocator/v2/scripts/run.py) 从 `v1.0.0` 导出 V1，复制当前工作树中的 V2 头文件和测试，使用相同实验代码分别编译。请在含该标签的 V2 签出目录运行。需要 Linux、GCC/C++20、CMake 3.20+、Ninja、Catch2 3、Google Benchmark 1.9+、Python 3.12+、taskset 和可用 CPU。可通过 `CMAKE_PREFIX_PATH` 指定依赖。perf 提供可选硬件计数。输出保存在 `build/benchmarks/v2/results/` 下。
 

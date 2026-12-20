@@ -6,16 +6,19 @@ MyCppAllocator is a C++20 header-only memory allocator library for studying how
 size classes, alignment and reuse affect fragmentation, locality, allocation
 latency and memory utilization. The current allocators are single-threaded.
 
-V2 groups small allocations into **20 size classes**. On the measured x86-64
-build this reduces each allocator from 16,928 B to 5,312 B. Fewer pools leave
-less unused capacity in sparse workloads. Larger blocks can cost more when
-most pools are full.
+V3 retains **20 grouped size classes** and manages small blocks through
+page-local free lists. The allocator object shrinks from 5,312 B in V2 to
+992 B in V3 on the measured x86-64 build. Concentrating reuse within a page
+improves some fragmented traversal workloads, while page management adds
+allocation and deallocation overhead. Address-based page ownership also
+establishes the foundation for V4's independent empty-page reclamation.
 
 | Milestone | Evidence |
 | --- | --- |
-| Correctness | 107 Catch2 cases across Debug, Release and ASan + UBSan |
+| Correctness | 113 Catch2 cases across Debug, Release and ASan + UBSan |
 | V1 baseline | 427 formal speed cases, 193 memory traces |
 | V1 vs V2 | 240 formal speed cases, 400 memory traces, 12 million formal operation samples |
+| V2 vs V3 | 402 formal speed cases, 480 memory traces, 22 million formal operation samples |
 
 ## Benchmark Reports
 
@@ -24,6 +27,7 @@ most pools are full.
 | Benchmark overview | [Methods and reproduction](benchmarks/README.md) | [实验方法与复现](benchmarks/README.zh-CN.md) |
 | SizeClassAllocator V1 | [Full report · B1–B8](benchmarks/size_class_allocator/v1/README.md) | [完整报告 · B1–B8](benchmarks/size_class_allocator/v1/README.zh-CN.md) |
 | V1 vs V2 · Grouped size classes | [Full report · B1–B5](benchmarks/size_class_allocator/v2/README.md) | [完整报告 · B1–B5](benchmarks/size_class_allocator/v2/README.zh-CN.md) |
+| V2 vs V3 · Page-local allocation | [Full report · B1–B5](benchmarks/size_class_allocator/v3/README.md) | [完整报告 · B1–B5](benchmarks/size_class_allocator/v3/README.zh-CN.md) |
 
 ## Project Status
 
@@ -32,8 +36,8 @@ most pools are full.
 | V0 | Allocator migration and regression tests | Complete |
 | V1 | Basic size class allocator, PMR integration and performance baseline | Complete |
 | V2 | Grouped size classes and constexpr lookup table | Complete |
-| V3 | Page-local allocation and page lookup | Next |
-| V4 | Memory reclamation and page retention | Planned |
+| V3 | Page-local allocation and page lookup | Complete |
+| V4 | Empty page reclamation and retention | Next |
 | V5 | Optimizations guided by measurements | Optional |
 | Multithreaded allocation | Concurrency and cross-thread ownership | Later research |
 
@@ -44,30 +48,38 @@ most pools are full.
 | [FixedBlockPool](include/mycppallocator/fixed_block_pool.hpp) | Aligned blocks with fixed or growable capacity |
 | [`ObjectPool<T>`](include/mycppallocator/object_pool.hpp) | Typed construction and explicit destruction on a fixed-block pool |
 | [ArenaAllocator](include/mycppallocator/arena_allocator.hpp) | Variable-size slab allocation, reset and bulk release |
-| [SizeClassAllocator](include/mycppallocator/size_class_allocator.hpp) | Grouped small-block pools, upstream bypass and sized deallocation |
+| [SizeClassAllocator](include/mycppallocator/size_class_allocator.hpp) | Page-local grouped small-block pools, upstream bypass and sized deallocation |
 | [SizeClassResource](include/mycppallocator/size_class_resource.hpp) | Owning PMR adapter with resource identity equality |
 
-Two supporting types manage metadata. [detail::PoolChunk](include/mycppallocator/detail/pool_chunk.hpp)
-owns one upstream allocation through RAII. [SmallVector](include/mycppallocator/small_vector.hpp)
-stores the first four chunk descriptors inline in each pool.
+[detail::PoolChunk](include/mycppallocator/detail/pool_chunk.hpp) owns one
+upstream allocation through RAII. [SmallVector](include/mycppallocator/small_vector.hpp)
+stores the first four chunk descriptors inline in each FixedBlockPool.
+[detail::PoolPage](include/mycppallocator/detail/pool_page.hpp) manages blocks
+within one page. [detail::PagePool](include/mycppallocator/detail/page_pool.hpp)
+owns available and full pages of one size class.
 
 ## SizeClassAllocator architecture
 
-| Version | Pooled block sizes | Selection after alignment |
-| --- | --- | --- |
-| V1 | 64 classes in 8 B steps | Arithmetic index |
-| V2 | 20 classes in steps of 8, 16, 32 and 64 B through 64, 128, 256 and 512 B respectively | 64-entry compile-time table of byte-sized indices |
+| Version | Pooled classes | Mapping | Storage and reuse |
+| --- | ---: | --- | --- |
+| V1 | 64 | Arithmetic index, 8 B steps | FixedBlockPool, class-wide free list |
+| V2 | 20 | 64-entry constexpr lookup table | FixedBlockPool, grouped classes |
+| V3 | 20 | Same grouped lookup table | PagePool, page-local free lists |
 
 1. [Mapping](include/mycppallocator/detail/size_class.hpp) checks the 512 B
    size and 64 B alignment limits before rounding. Zero bytes become one.
    Rounding to a multiple of `max(8, alignment)` selects one of 64 table slots.
-   V2 looks up `index_table[(rounded >> 3) - 1]`. For example, 65 B maps
-   to 80 B at alignment 8 and to 128 B at alignment 64.
-2. Each pool's alignment is the largest power of two dividing the class size,
-   capped at 64 B. Its block stride equals the class size on this platform.
-3. All pool objects are constructed up front. Each serves its intrusive LIFO
-   free list first, then advances a bump pointer. On demand it acquires
-   `max(16, floor(4096 / block_size))` blocks per chunk.
+   V2 and V3 map through `index_table[(rounded >> 3) - 1]`. Class sizes progress
+   in steps of 8, 16, 32 and 64 B through 64, 128, 256 and 512 B respectively.
+2. Each V3 PagePool lazily obtains page-aligned storage. Classes through
+   256 B use 4 KiB pages and larger classes use 8 KiB. Each page holds an
+   inline header (64 B on the measured host), its own intrusive LIFO free
+   list and a bump pointer. Block stride equals the class size.
+3. Allocation uses the head of the available-page list. When a page fills it
+   moves to the full list. Deallocation derives the page base by clearing
+   the low bits of the block address using the page-size mask. A previously
+   full page reopens at the tail of the available list. Empty pages are
+   retained until bulk release or destruction.
 4. Larger or more strictly aligned requests go directly upstream. A vector
    owns these chunks. Returning one scans the records and fills the gap
    with the last record. Lookup is linear in the number of live unpooled blocks.
@@ -121,13 +133,85 @@ and skips user destructors. Arena `reset()` keeps the first ordinary slab.
 
 ## Performance evaluation
 
-Both versions ran on the same Intel Core i9-14900HX E-core (CPU 20) with
-GCC 16.2.1, libstdc++ and identical precomputed traces. Throughput timings use
-medians over five independent Release processes. Tail percentiles combine
-individual samples across those processes. The [original V1 study](benchmarks/size_class_allocator/v1/README.md)
-used CPU 2 and is kept separate.
+### V2 vs V3 — Page-local allocation
 
-![Allocator size, batch utilization, full mapping throughput and warm PMR pairs](benchmarks/size_class_allocator/v2/figures/overview.png)
+Both baselines were independently rebuilt and measured on the same Intel
+Core i9-14900HX E-core (CPU 20), GCC 16.2.1, Release and matched traces.
+The speed matrix covers 402 version-specific cases with five independent
+processes each. The latency study records 22 million formal operation
+samples, another 22 million in targeted retests and two million timer controls.
+
+**Allocation and deallocation.** All 92 matched B1 conditions have higher
+median pair time on V3. Additional page-header accesses, state updates and
+full-page transitions are plausible contributors to the overhead.
+
+| MixedAlignment, 4,096 live slots or requests (Direct CPU ns/pair) | V2 | V3 |
+| --- | ---: | ---: |
+| Interleaved | 2.890 | 6.386 |
+| Warm Batch | 5.636 | 9.860 |
+| Cold Batch | 41.773 | 119.237 |
+| Churn | 6.400 | 21.520 |
+
+![Allocation performance](benchmarks/size_class_allocator/v3/figures/allocation.png)
+
+Fixed64A8 Direct Stable/Flip increased V3 from 6.006 to 11.710 ns/pair and
+97 to 135 instructions/pair. The Flip condition makes 8,192 page-state
+transitions per 4,096 pairs without growth. The contrast includes state and
+branch effects. [Transition data and analysis](benchmarks/size_class_allocator/v3/README.md)
+
+![Page transitions](benchmarks/size_class_allocator/v3/figures/transition.png)
+
+**Traversal after fragmentation.** In the creation-order Node64 chain,
+5 MiB traversal improves from 17.232 to 14.463 ns/node, and 40 MiB from
+95.516 to 65.562. The 40 MiB targeted retest gives 93.943 to 68.976 ns/node.
+At 5 MiB the mean number of OS pages per 64 visits drops from 63.457 to
+2.999, and completed DTLB page walks per node from 0.221 to 0.032.
+Random links and churn often lose this benefit. Completed walks represent
+only misses requiring a page walk.
+
+![Node traversal](benchmarks/size_class_allocator/v3/figures/traversal.png)
+
+| PMR traversal, 65,536 elements (ns/element) | V2 | V3 |
+| --- | ---: | ---: |
+| Fragmented list | 7.314 | 3.412 |
+| Fragmented unordered_map | 7.300 | 3.389 |
+| Fragmented map | 17.087 | 19.816 |
+| Fresh vector | 1.474 | 1.474 |
+
+![Container traversal](benchmarks/size_class_allocator/v3/figures/containers.png)
+
+These times isolate traversal. The vector's 524,288 B buffer exceeds the
+pooling limit and serves as a contiguous-storage control. A separate
+Node128 regression is consistent with a cache-set conflict hypothesis,
+which awaits a controlled layout experiment.
+[Full locality and cache analysis](benchmarks/size_class_allocator/v3/README.md)
+
+**Memory and reclamation potential.** The allocator instance decreased from
+16,928 B (V1) to 5,312 B (V2) and 992 B (V3). For 16,384 MixedAlignment
+objects, V2/V3 upstream utilization is 91.12%/88.30%, reflecting V3's
+inline page headers and tail waste. After shrinking to 512 live objects,
+the empty-page capacity depends on which objects survive.
+
+| MixedAlignment, V3 | Empty pages / total | Theoretical reclaimable bytes | Share of pooled upstream |
+| --- | ---: | ---: | ---: |
+| LongLived (one in every 32) | 370 / 728 | 2,437,120 | 51.6% |
+| HighWater (first 512) | 692 / 728 | 4,513,792 | 95.5% |
+
+![Page occupancy after drawdown](benchmarks/size_class_allocator/v3/figures/occupancy.png)
+
+V3 retains empty pages until bulk release. Upstream bytes and static
+metadata are tracked separately, and neither gives process RSS.
+The V3 report retains the Grouped, Checked and Tail configurations and
+records unresolved MixedBypass timing anomalies.
+[Complete B1–B5 study](benchmarks/size_class_allocator/v3/README.md)
+
+### V1 vs V2 — Historical grouped-size study
+
+The V1/V2 study also used CPU 20 and GCC 16.2.1, with five independent
+Release processes per speed case. The [original V1 study](benchmarks/size_class_allocator/v1/README.md)
+used CPU 2. Historical measurements remain available in their separate reports.
+
+[Allocator size, batch utilization, mapping throughput and warm PMR pairs](benchmarks/size_class_allocator/v2/figures/overview.png)
 
 ### Where grouping saves memory
 
@@ -169,12 +253,15 @@ release, PMR containers and deterministic mixed allocation.
 
 V2 uses a linear reference over 20 expected sizes to check all 3,591 pooled
 size/alignment combinations. The suite also checks all 64 lookup slots,
-actual stride, growth and reuse.
+actual stride, growth and reuse. V3 adds six cases for page layout,
+address-derived ownership, state transitions, available-list ordering,
+upstream failure handling and page-local reuse.
 
 | Recorded regression | Debug | Release | ASan + UBSan |
 | --- | ---: | ---: | ---: |
 | V1 | 106/106 | 106/106 | 106/106 |
 | V2 | 107/107 | 107/107 | 107/107 |
+| V3 | 113/113 | 113/113 | 113/113 |
 
 ## Build and Reproduction
 
@@ -211,18 +298,22 @@ ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 \
 
 **Benchmarks**
 
-The [V2 runner](benchmarks/size_class_allocator/v2/scripts/run.py) builds
-both versions independently. Use a full checkout with the `v1.0.0` tag,
-Linux, Python 3.12+, taskset, Google Benchmark 1.9+ and an allowed CPU.
-See the [benchmark index](benchmarks/README.md) for analysis, dependencies
-and the separate historical V1 build.
+The [V3 runner](benchmarks/size_class_allocator/v3/scripts/run.py) extracts V2
+from `v2.0.0` and builds it alongside a snapshot of the V3 checkout. It also
+builds four separate experimental variants. Run on the recorded host with
+Linux, GCC, CMake/Ninja, Catch2 3, Google Benchmark 1.9+, Python 3.12+,
+NumPy/Matplotlib, taskset and perf, with CPU 20 available.
 
 ```bash
-taskset -pc $$
-python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 --smoke
-python3 benchmarks/size_class_allocator/v2/scripts/run.py --cpu 20 \
-    --repetitions 5 --min-time 0.1 --samples 100000 --perf-passes 16384
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --smoke
+python3 -B benchmarks/size_class_allocator/v3/scripts/run.py --finish
 ```
+
+The full workflow includes validation, independent measurements, retests,
+analysis, plotting and ZIP packaging under `build/benchmarks/v3/`.
+See the [benchmark index](benchmarks/README.md) for the V1 and V2 historical
+builds and the [V3 report](benchmarks/size_class_allocator/v3/README.md)
+for environment details and archive replay.
 
 ## References and Provenance
 
@@ -235,5 +326,7 @@ remain there. V0 had no formal performance study.
 V1 design references include the SGI STL allocator, Loki and libstdc++ PMR
 pools. The experiments use the local libstdc++ implementation as a control.
 V2 takes inspiration from jemalloc's grouped size ranges and uses this
-project's own mapping and capacity rules. Future work will study page-local
-allocation in mimalloc, rpmalloc and TCMalloc.
+project's own mapping and capacity rules. V3 explores page-local allocation
+and address-derived ownership in the research direction of mimalloc,
+rpmalloc and TCMalloc. V4 will investigate empty-page retention and
+reclamation.

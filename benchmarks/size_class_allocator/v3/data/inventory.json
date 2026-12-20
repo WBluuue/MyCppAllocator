@@ -1,0 +1,40 @@
+{
+  "cases": 836,
+  "cases_by_type": {
+    "speed_B1": 184,
+    "speed_B2": 112,
+    "speed_B4": 66,
+    "speed_B5a": 18,
+    "speed_B5b": 22,
+    "latency_B1": 38,
+    "trace_B1": 100,
+    "trace_B2": 112,
+    "trace_B3": 60,
+    "trace_B4": 102,
+    "trace_B5b": 22
+  },
+  "speed_processes": {
+    "formal": 2010,
+    "auto": 1785,
+    "target": 530
+  },
+  "latency_processes": {
+    "formal": 190,
+    "target": 190
+  },
+  "memory_records": 2880,
+  "trace_processes": 780,
+  "memory_processes": 480,
+  "samples": {
+    "formal": {
+      "true": 1000000,
+      "false": 22000000
+    },
+    "target": {
+      "true": 1000000,
+      "false": 22000000
+    }
+  },
+  "missing": {},
+  "failures": []
+}

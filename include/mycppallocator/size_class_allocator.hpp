@@ -2,7 +2,8 @@
 
 #include<mycppallocator/detail/pool_chunk.hpp>
 #include<mycppallocator/detail/size_class.hpp>
-#include<mycppallocator/fixed_block_pool.hpp>
+//#include<mycppallocator/fixed_block_pool.hpp>
+#include<mycppallocator/detail/page_pool.hpp>
 
 #include<array>
 #include<cstddef>
@@ -19,18 +20,25 @@ class SizeClassAllocator
 {
 private:
     std::pmr::memory_resource* const upstream_;
-    std::array<FixedBlockPool,detail::count> pools_;
+    std::array<detail::PagePool,detail::count> pools_;
     std::vector<detail::PoolChunk> large_blocks_;
+
+    // template<std::size_t... I>
+    // SizeClassAllocator( std::pmr::memory_resource& upstream,
+    //                     std::index_sequence<I...>)
+    //     :upstream_(&upstream),
+    //      pools_{FixedBlockPool{detail::block_size(I),
+    //             detail::pool_alignment(I),
+    //             std::max(std::size_t{16},4096/detail::block_size(I)),
+    //             upstream,
+    //             CapacityPolicy::Growable}...}
+    // {}
 
     template<std::size_t... I>
     SizeClassAllocator( std::pmr::memory_resource& upstream,
                         std::index_sequence<I...>)
         :upstream_(&upstream),
-         pools_{FixedBlockPool{detail::block_size(I),
-                detail::pool_alignment(I),
-                std::max(std::size_t{16},4096/detail::block_size(I)),
-                upstream,
-                CapacityPolicy::Growable}...}
+         pools_{detail::PagePool{detail::block_size(I),upstream}...}
     {}
 
 public:
