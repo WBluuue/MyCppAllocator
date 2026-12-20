@@ -1,0 +1,14 @@
+{
+  "V2": "4aa2d718bfb9d0cc97b98392b040a52ee41b4065",
+  "ref": "v2.0.0",
+  "V3_HEAD": "7a8e7b2c4c059fef1d91036ecdff19d7fc034639",
+  "branch": "allocator/v3",
+  "dirty": true,
+  "production_diff": false,
+  "V2_sha256": "cafd4e965cbc4a7d5f89baf5fdc9e2ab234f5ca315c6828a5b2626171109005c",
+  "V3_sha256": "1d0eadd86569e3bfc6056277fc3e9bb66474b167a7ccb2a345b659239fe2e9b2",
+  "K4_sha256": "15bfbca6aa79727efa87034d5f08f74894582def3a64e329897caee75b4f8443",
+  "K8_sha256": "4b8cfbf643582c013e33311d60146dbd01fbfc4120a440cfab592a9ab3cae4bb",
+  "Unchecked_sha256": "b3aa54827041566871f0825dab713beeff629cdb65a03b0c5408c9e35f1f417a",
+  "Head_sha256": "d0a277718e38757c002fb676a8384bc59bf018ce5845ff3f84f29fe890d8624c"
+}

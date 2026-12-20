@@ -1,0 +1,2401 @@
+{
+  "algorithm": "SHA256",
+  "files": {
+    "README.md": {
+      "bytes": 22471,
+      "sha256": "dfe14a7549c10c5230c896047aa395e4e890970f12adfb4aaf62ea8915863386"
+    },
+    "README.zh-CN.md": {
+      "bytes": 21121,
+      "sha256": "7d8ce7506de35e6ea4155035576d8d24a6355a07548cf2af76797e398d322f12"
+    },
+    "assembly/Head-PagePool.s": {
+      "bytes": 7187,
+      "sha256": "5b6ba64ceb08576c4eb99f8869a06faec8808d9e2a739b635f690e36335c0d4f"
+    },
+    "assembly/Head-SizeClassAllocator.s": {
+      "bytes": 13638,
+      "sha256": "0b011b31d101b5b4866458d50902aa44b07cd923d6f3119dac3a12bfc81efe42"
+    },
+    "assembly/Head-direct_path.s": {
+      "bytes": 422,
+      "sha256": "78c5651df3450168468a92f8cf015a3ce0eb6e561da0c1796ff3408fb5034865"
+    },
+    "assembly/Head-page_path.s": {
+      "bytes": 371,
+      "sha256": "b878d2c0205dc7868abf6db48ef85be40922b6a28c4623cdafae3091f38f967a"
+    },
+    "assembly/Unchecked-PagePool.s": {
+      "bytes": 7133,
+      "sha256": "90ce78fbae6a8ebd4cf74226fd09cff201fee34baf2c60895f0e2bb81cf676fd"
+    },
+    "assembly/Unchecked-SizeClassAllocator.s": {
+      "bytes": 13643,
+      "sha256": "657c68e00de3e9b7190fac896a288caeee51e1fb560942855275dda615f908ef"
+    },
+    "assembly/Unchecked-direct_path.s": {
+      "bytes": 427,
+      "sha256": "23456184eed7f18c7f4dc117448825ba6500c4e17fca2e690d8a4e90ee4d37d5"
+    },
+    "assembly/Unchecked-page_path.s": {
+      "bytes": 376,
+      "sha256": "6d3d0201a97e989ba2ed3b3942981786a03a406144bdcb2f32844e0dec9ac151"
+    },
+    "assembly/V3-PagePool.s": {
+      "bytes": 7185,
+      "sha256": "2f79703233882dc41008f5f90a0a938955e7df016e96e31faf822179c1a658a3"
+    },
+    "assembly/V3-SizeClassAllocator.s": {
+      "bytes": 13636,
+      "sha256": "96f2b37ff8758313ddad088b5bb1b5ce8b9736a87f5059dc0c1e3bfdcd6d192c"
+    },
+    "assembly/V3-direct_path.s": {
+      "bytes": 420,
+      "sha256": "688392e661e5cbab34eeca9240050d40e8139382a243e2f3106e0156d8a7f900"
+    },
+    "assembly/V3-page_path.s": {
+      "bytes": 369,
+      "sha256": "5c6f013d3570d8bcc140af0b7ff5de08d48cfc34ed6e9f51b7e14449b48bfeda"
+    },
+    "benchmarks/size_class_allocator/v3/CMakeLists.txt": {
+      "bytes": 994,
+      "sha256": "99c525cf918614bdca044e947ce2745596c179715568c46ba852fe48d1f0ed5a"
+    },
+    "benchmarks/size_class_allocator/v3/accounting.hpp": {
+      "bytes": 10408,
+      "sha256": "d9533b57c3403a90159a0970d518f4410d6cb305e407aa5b72eccf8301b127a4"
+    },
+    "benchmarks/size_class_allocator/v3/allocation.hpp": {
+      "bytes": 5486,
+      "sha256": "357ae67dd3aa4c583668e63ea38ff283bb7e6e8caaa0e44f4eb276220c8585ef"
+    },
+    "benchmarks/size_class_allocator/v3/locality.hpp": {
+      "bytes": 7364,
+      "sha256": "a090e9a894c882a7013b42896d18ae6cb332b0d3215300be92a3d0f6dc7e94dc"
+    },
+    "benchmarks/size_class_allocator/v3/main.cpp": {
+      "bytes": 1301,
+      "sha256": "7673bed0446729960db98be9fd2c2fdc61532d39bdc542f89613c0c1031ea488"
+    },
+    "benchmarks/size_class_allocator/v3/measurement.hpp": {
+      "bytes": 5968,
+      "sha256": "52248971881c52636c735a3c7020550f62ebaaff7c8055c9b75d689ef62f31b9"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/diagnose.py": {
+      "bytes": 2287,
+      "sha256": "32b7e8e356d85d468230853f3f4c35a7b6b1928cacfd0853280fc22f7f5fd573"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/finish.sh": {
+      "bytes": 808,
+      "sha256": "1343d94b248742feaa688e2fdf469847d9aeb606d3be2ec4c12b4acbeecfef57"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/matrix.py": {
+      "bytes": 3335,
+      "sha256": "cc9369351db4c9ea19ea21e54f72057ac205d8a9a958175d2458539f9647ba0b"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/package.py": {
+      "bytes": 6955,
+      "sha256": "eaea4be53f9df1df28f1228293dff658f263256895fbdaa4eb7a8d2c52a49c8f"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/plot.py": {
+      "bytes": 9509,
+      "sha256": "3fc685ac2db51d55e1e7d7948cce2ad3d1ba60cdfde4fd07a1774ff9241b15cd"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/run.py": {
+      "bytes": 11529,
+      "sha256": "858af33e5fe6f484e1319da27474ea92aca8c1c45faa78ef48ca31805f1b7d78"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/setup.py": {
+      "bytes": 8799,
+      "sha256": "e20e04622552cf67a3f51a678f0de022014e624990f7774748c0b85bc4927f92"
+    },
+    "benchmarks/size_class_allocator/v3/scripts/summarize.py": {
+      "bytes": 9352,
+      "sha256": "a9abe347b10c1f99d48706a91e5780f19977fb4fe740191c7b41639c6ca59e38"
+    },
+    "environment/atom-list.txt": {
+      "bytes": 37102,
+      "sha256": "0b30bfad9d1de4f62e557625900976cee5e6cbbbcad9c23e33b33f150b431b23"
+    },
+    "environment/atom_type": {
+      "bytes": 3,
+      "sha256": "917df3320d778ddbaa5c5c7742bc4046bf803c36ed2b050f30844ed206783469"
+    },
+    "environment/benchmark.pc": {
+      "bytes": 249,
+      "sha256": "e97c4ad3b81e591544f2d373a1c9a09f5ecd9a41106e5590fde0ac8b19d7c119"
+    },
+    "environment/cmake.txt": {
+      "bytes": 90,
+      "sha256": "0e1252fcb133da83852d9a963c3867fab16060b7320c8e88d75107423eab1b82"
+    },
+    "environment/compiler.txt": {
+      "bytes": 1079,
+      "sha256": "b574285f8b8b86dcb0a606979ff2ded27c25b4908cba56e5f30c999bf6c668a9"
+    },
+    "environment/cpu.txt": {
+      "bytes": 3556,
+      "sha256": "40cd6413dbe35f5b16277eb9ae41be60ef3e8896f76f5a15f8e0bb17ce4681d7"
+    },
+    "environment/cpu20.txt": {
+      "bytes": 38,
+      "sha256": "fa86f248cb39332b3022317f616cf19e628254b2b21f0b5506b086b1fc69e050"
+    },
+    "environment/debug-flags.json": {
+      "bytes": 5144,
+      "sha256": "85e5b3849e6a87712decb21d09cbb0ec9feddb02411aa684db446f667c639c46"
+    },
+    "environment/details.json": {
+      "bytes": 1850,
+      "sha256": "4c0742aea5f3c87e79cffacee9e11bd2995498d455494062e9d74e1ea49cb45b"
+    },
+    "environment/glibc.txt": {
+      "bytes": 267,
+      "sha256": "9b42de6176f90dd1359718f6cc3c9d379fe377d9bb7fe015938201b018398166"
+    },
+    "environment/kernel.txt": {
+      "bytes": 99,
+      "sha256": "c2edc53ef1c0ed6f65c84f4f6c92acf48ecf8f757387318fae265bb57763a433"
+    },
+    "environment/load.txt": {
+      "bytes": 62,
+      "sha256": "29a09b6ef48f593db7e96294a5a2e0702d90c994954dcb72bf4cb665ce61e6fe"
+    },
+    "environment/memory.txt": {
+      "bytes": 207,
+      "sha256": "6b59e52de7bf81851bd372e3105d5c83537bdaeb5a41805e2779288093def7f5"
+    },
+    "environment/ninja.txt": {
+      "bytes": 7,
+      "sha256": "810ab97f4b3fccb9adf1db7959945b479635931ccc4a0243c34a41b739eae25a"
+    },
+    "environment/os.txt": {
+      "bytes": 382,
+      "sha256": "71ff7a6e248d9a0718344c957ec709cb6f0b18631682fa404d7cff2af3ff341d"
+    },
+    "environment/page.txt": {
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    "environment/perf-list.txt": {
+      "bytes": 367598,
+      "sha256": "8ef784352bd90b4e32dc16c4810a2d9d9e5032cba89ada5fd8d8e4ed237dc30b"
+    },
+    "environment/perf.txt": {
+      "bytes": 21,
+      "sha256": "56f31cfdf63c0561cc9717f1df7db22c931e76d6c44654f0f563a164d768a209"
+    },
+    "environment/plot.txt": {
+      "bytes": 73,
+      "sha256": "96e477aa9ef6cc6863cfe0bb40ca8ec20f5fa116b3818c50ea8c0c2537cd1bc4"
+    },
+    "environment/python.txt": {
+      "bytes": 15,
+      "sha256": "8fca179ec6689be606a9386237f2c3b771c5880c0739f1be0fcf982b6ea8c631"
+    },
+    "environment/release-flags.json": {
+      "bytes": 5228,
+      "sha256": "1b6c09b5767b9b3439bc3932dbd25eb640c9575bbdbdd1c163ad884f42a06d5a"
+    },
+    "environment/sanitized-flags.json": {
+      "bytes": 5534,
+      "sha256": "1a3a2d7b0b49e2a08e82cbb26b46462555f20a3c068911173cd74050619945e2"
+    },
+    "environment/selectors.txt": {
+      "bytes": 10496,
+      "sha256": "9f6ac630033fba0c570e7b89aa7ada75ea8a3b9d06cae0df9c077572f6b90d19"
+    },
+    "environment/topology.txt": {
+      "bytes": 2343,
+      "sha256": "b2fc4f5522a696dec7295e57a1dd7c13462615e36e0f603df144c399d7b47cf0"
+    },
+    "figures/ablation.png": {
+      "bytes": 97147,
+      "sha256": "a6911ec338a8504043a085017cceded10e6be934b3c26a3145aebe7d84ee4e8d"
+    },
+    "figures/address.png": {
+      "bytes": 92251,
+      "sha256": "214ee38407579bb468c74068ddacbc1d3399d3bde5956981374fadc713d35e80"
+    },
+    "figures/allocation.png": {
+      "bytes": 80053,
+      "sha256": "dea1002e633e1c285677ebc7fc6c928036c63dfaf5df41537394356d435cef49"
+    },
+    "figures/composition.png": {
+      "bytes": 99011,
+      "sha256": "5180a0013196fd90be00153d9619bf38f1b48df81e75868eabab1c4b75500b1e"
+    },
+    "figures/containers.png": {
+      "bytes": 79726,
+      "sha256": "73bbc42a094f47014d201cfd4c7239a8b5854fe36b65289be3472d04c58ea796"
+    },
+    "figures/footprint.png": {
+      "bytes": 116382,
+      "sha256": "23e169f89021cd1cdcaeefbe9fc5ed5acc61dece21096467f7c243520114a969"
+    },
+    "figures/latency.png": {
+      "bytes": 87996,
+      "sha256": "ae4b57da96c316c183c255d67907147c9c842991bdfa2aef89209d317cf8e728"
+    },
+    "figures/misses.png": {
+      "bytes": 112801,
+      "sha256": "16618b7508a5677ebed164e18ea42cf840dc52d5a2b1366f176cb17588e09352"
+    },
+    "figures/occupancy.png": {
+      "bytes": 111349,
+      "sha256": "1497f000dd2da9e4604aa90164e72910d1f4231d0cd96cd40732688483db0941"
+    },
+    "figures/policy.png": {
+      "bytes": 95570,
+      "sha256": "d7360cfb83e88262678313954c2c25045994f97fd192c32f3cf5da7c863c2623"
+    },
+    "figures/transition.png": {
+      "bytes": 86346,
+      "sha256": "8ddde16e31b012213cd6af7eeed4aaa23fe6d31d6885278f8ff2f533ec94ceef"
+    },
+    "figures/traversal.png": {
+      "bytes": 89403,
+      "sha256": "ee70a38a206c6ce114ba9e3f9119c9ba2fdf34b28c605360959058a88c9eaf93"
+    },
+    "logs/commands.jsonl": {
+      "bytes": 2035235,
+      "sha256": "d8ff85c2ce36b3debf6927c846a342817e799d4a5fe84ffd17629b2d50204b9b"
+    },
+    "logs/debug-Head-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/debug-K4-validate.log": {
+      "bytes": 1304,
+      "sha256": "9d8bce76ee4d7151c7f36b61080b214a8686d76f8575224c907462429dba55ec"
+    },
+    "logs/debug-K8-validate.log": {
+      "bytes": 1317,
+      "sha256": "32c6bbd5c9447cbb39667a70542ef6f90021a910de4a9aee41f2f8dd78928c41"
+    },
+    "logs/debug-Unchecked-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/debug-V2-tests.log": {
+      "bytes": 26282,
+      "sha256": "a5a280b3de5158a0dbd09a940effecb27dfd45beb1b6c0ba48510ca6ec5990ae"
+    },
+    "logs/debug-V2-validate.log": {
+      "bytes": 1230,
+      "sha256": "e502c6beff6752ae7af1c9b0e5c5b26ba871299d890c10689337ee0ea9d0cd76"
+    },
+    "logs/debug-V3-tests.log": {
+      "bytes": 27707,
+      "sha256": "45cd9cdc8959967ea42d9ffe20876a1bcd80b3ba31a3764bfd466d4bad13df37"
+    },
+    "logs/debug-V3-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/debug-build.log": {
+      "bytes": 1109,
+      "sha256": "572593380608d5ca923d37422b82b199cfbb80e6eeddcd2bd7f20d7a7c176c35"
+    },
+    "logs/release-Head-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/release-K4-validate.log": {
+      "bytes": 1304,
+      "sha256": "9d8bce76ee4d7151c7f36b61080b214a8686d76f8575224c907462429dba55ec"
+    },
+    "logs/release-K8-validate.log": {
+      "bytes": 1317,
+      "sha256": "32c6bbd5c9447cbb39667a70542ef6f90021a910de4a9aee41f2f8dd78928c41"
+    },
+    "logs/release-Unchecked-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/release-V2-tests.log": {
+      "bytes": 26286,
+      "sha256": "16064f6894ca3bbc17e436caa87cbd8e226c1649b355605b2ca4e65952d7dc4f"
+    },
+    "logs/release-V2-validate.log": {
+      "bytes": 1230,
+      "sha256": "e502c6beff6752ae7af1c9b0e5c5b26ba871299d890c10689337ee0ea9d0cd76"
+    },
+    "logs/release-V3-tests.log": {
+      "bytes": 27711,
+      "sha256": "a0dbe5506d5767c352a67d8090a318054b14b8c83b55b92f859a3780a58418cb"
+    },
+    "logs/release-V3-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/release-build.log": {
+      "bytes": 1111,
+      "sha256": "8a2d193cc943f7d8611879d6cd38fb4132ffb3389e37d8b9352aefcf949d20da"
+    },
+    "logs/run.log": {
+      "bytes": 3097,
+      "sha256": "9425b3388da30be6963d6200e1a285889bf30f21534c2be689b203b0b4451fea"
+    },
+    "logs/sanitized-Head-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/sanitized-K4-validate.log": {
+      "bytes": 1304,
+      "sha256": "9d8bce76ee4d7151c7f36b61080b214a8686d76f8575224c907462429dba55ec"
+    },
+    "logs/sanitized-K8-validate.log": {
+      "bytes": 1317,
+      "sha256": "32c6bbd5c9447cbb39667a70542ef6f90021a910de4a9aee41f2f8dd78928c41"
+    },
+    "logs/sanitized-Unchecked-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/sanitized-V2-tests.log": {
+      "bytes": 26290,
+      "sha256": "6c63fbb9dee0d5730dd265d06d6b3298acdb22f0c20ed6ea54c4e98179f7b74f"
+    },
+    "logs/sanitized-V2-validate.log": {
+      "bytes": 1230,
+      "sha256": "e502c6beff6752ae7af1c9b0e5c5b26ba871299d890c10689337ee0ea9d0cd76"
+    },
+    "logs/sanitized-V3-tests.log": {
+      "bytes": 27715,
+      "sha256": "56ae7aa45d8b0cbb49d2be5d61ea211a2ff0e08cf65b83e93a5c7dd49532cfdb"
+    },
+    "logs/sanitized-V3-validate.log": {
+      "bytes": 1306,
+      "sha256": "e9cef4cc3ce51cf3a600d7e60f6550b88899a9977731beb3a760db2f0c10b967"
+    },
+    "logs/sanitized-build.log": {
+      "bytes": 1113,
+      "sha256": "9e768cfb6c9ed4477833718a13c2acf48865b964715c250d17dda8b70b3d2a04"
+    },
+    "logs/smoke.jsonl": {
+      "bytes": 283413,
+      "sha256": "f286dd56d0d26a1944ee2da0861e98a17ebc2272947bd7f2ec537d9d83b765a6"
+    },
+    "matrix.csv": {
+      "bytes": 84607,
+      "sha256": "87848f86d3f2827e4d79cb88824ad45f4ec67b0690776b931172ffb3b3300a75"
+    },
+    "measurement.json": {
+      "bytes": 1071,
+      "sha256": "b7756cd56463799b813c452afdbff385c7bb1a4144943be70846cfe71aa27f8c"
+    },
+    "processed/activity.csv": {
+      "bytes": 19135,
+      "sha256": "2883d4f7781e1f4a7168f0b74f17ae66e4f85d63522c19cd55baa324d9e10e55"
+    },
+    "processed/capacity.csv": {
+      "bytes": 3196,
+      "sha256": "e35b74f7ba8321999c4ad0874fcf1750f2288b5825c29db412104f6ed64955a2"
+    },
+    "processed/comparison.csv": {
+      "bytes": 100136,
+      "sha256": "440ea734a1a04f139cebe4b823d57b09313a590de116bfd484c9eba5aa25f681"
+    },
+    "processed/inventory.json": {
+      "bytes": 697,
+      "sha256": "c790e8b42239a7283045b56f020c1bf909642427ab4cec35c831996b50f73448"
+    },
+    "processed/latency.csv": {
+      "bytes": 11896,
+      "sha256": "c0f7a44aacdd63de5715a159df7960357f2eecdfc576a3b6d9e414ba0d16208f"
+    },
+    "processed/latency_processes.csv": {
+      "bytes": 59288,
+      "sha256": "a7f9afa6f0288486a7513cc9b4e07bc5d42f50beb480a11998f6179d7310071d"
+    },
+    "processed/locality.csv": {
+      "bytes": 45498,
+      "sha256": "2acbdcc9c3c2e02a97d0e17e6e411c01bcafdb58b9d5be74cb36707001d87433"
+    },
+    "processed/memory.csv": {
+      "bytes": 425763,
+      "sha256": "d4b5768de82aa37356f596a2697e82b47e8fa0ae09cef64b6a410b5acba54d29"
+    },
+    "processed/pmu.csv": {
+      "bytes": 1039579,
+      "sha256": "12c56041f209d05388f2d9122ecde7d21afcea17d2a36603ef14396aee18cda9"
+    },
+    "processed/requests.csv": {
+      "bytes": 15264,
+      "sha256": "cb8fdc526d47a38791e3a947e06f31938fc4ba6647e5c1c2bfdd555e8edbdd6d"
+    },
+    "processed/sensitivity.csv": {
+      "bytes": 1707,
+      "sha256": "73841952db7cd12d1335131cb5a6e4c18495a64c523536cc48ffc878bca26d7b"
+    },
+    "processed/snapshots.csv": {
+      "bytes": 1227171,
+      "sha256": "89a657ddaaf3374a18c0a75b1f3e27d6037c12f0ce7c6ce613e6e09b5d01b651"
+    },
+    "processed/speed.csv": {
+      "bytes": 312362,
+      "sha256": "e0aedbc3b1ce1a6083912daccfdaa482de7956d50b99e115fcdaf6ceccb70d01"
+    },
+    "processed/speed_processes.csv": {
+      "bytes": 1161075,
+      "sha256": "1913bb2c700b4fa767b889f56f8beaf587ca9b595ae7bcc3a95c603fc84da128"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 80434,
+      "sha256": "36d0f4f41f030f9ad0213b33aa216cd18e872fab2702218e79527b5d9baf9288"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 85620,
+      "sha256": "fd875421feb913f8c85e8d9c50735ac074f78fac1c17fb56ba51c94a813fb3a8"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 75335,
+      "sha256": "19922e8e9c458081e31cd360d100db304ef4afd9c8e4c511a8b9c52846a87239"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 77872,
+      "sha256": "e4e94ce49a594c34da15784feaf99150121041d3ac7013210e82d8c5a13d7e28"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 78750,
+      "sha256": "ede40a03ae9d37675ce79f9314eac9e75c3b4d4f3c6a86b4270ce252d7c03d3e"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 119901,
+      "sha256": "72092ff3b01d5f658845a654ff75011f20ab1edef1538b1627601b2526e16e44"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 131428,
+      "sha256": "45d6dc278c92860faf154af4cfe887b71d5574ef7524468a9753ae6f613ceb5a"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 119839,
+      "sha256": "549647764ade87d268aef85c0c318558c45b9d021d8b07547092720235e41cae"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 120094,
+      "sha256": "ac5eb726572be332f928345abd487108406c80ef754cbfd1d4c605ed76b6bbad"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 119666,
+      "sha256": "c7fc855913d7bb5f6582fa0fbfd169383f8016d9af31928dd262b867be7f9225"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 75638,
+      "sha256": "b2585d6e468be6f374317827cefca4f6c638f433012cb11b8a6f97a643c935cb"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 76333,
+      "sha256": "8055932829daef84d2a706322db21029e4cb4ecdf8fa58ddf2add1be5736b265"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 81265,
+      "sha256": "0775ec0f8b4aabc1f1339b0a55acd48f85af39e6f8f61b50e84ec9e63189e544"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 74638,
+      "sha256": "df0d69596046f18887e7cd63da1d38bf021e12f846a32984c20cc89bdeb6b086"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 76617,
+      "sha256": "02a3557bbdcec89d2d592feeba52a1fc1cb08c7f522a9e21b39dab62116b1297"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 119701,
+      "sha256": "4406a67d1d36b3baca827db6c1a194c84b56ab0397e1a87c19daf3f6d366cd38"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 120347,
+      "sha256": "448b90c46f4e617549fd21d7ab4d9df37bce378c082cdc266454761a104ac1c0"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 126352,
+      "sha256": "1801b9efafa411b2a9cd47143e9f1a1f78c7ac7a0deaf05bb1e495af865babc3"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 124811,
+      "sha256": "ec4c0366752f73c803809785c13307aeb2746561e1f9216fc65dae0f4d83b3b0"
+    },
+    "raw/latency-formal-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 119758,
+      "sha256": "b8b22384ed8517814c191af77b0c8b7af8b45592426ae7751c956ca56853df26"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 101080,
+      "sha256": "2d349a588a6522dd65074834b107c6cc751682f813393d4ad6320e2c4930a0e8"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 101200,
+      "sha256": "a68ca0d20a3b07bb5b34968fff7509964cdeafdda1d22aac2fd40338be69aa93"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 102083,
+      "sha256": "13232d4586913ac7e9cc16f5050db9c2bd0ef36f7ec721135d5e335746350001"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 99599,
+      "sha256": "e71be1945ed286f60a1c2db6d95c017deae06651df69407751ef6743a3a37090"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 98046,
+      "sha256": "807f735afcfc1b44afbb868e31e645aee76fea43be7c7ecb6e8d3d19118a6ca3"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 126449,
+      "sha256": "020fa4ae84168478bb23ed2c6718cd4f6a68a75ce9a183acf221b76761bf3288"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 120843,
+      "sha256": "329ee2301bc5c125c9d48c4857d5e59c4753e79fdba0c43d16d785a03b1a16b4"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 121865,
+      "sha256": "3fab2bed3613ae8ae3e70acf3189f3fa7201de3e77b50866c437a5914c0136aa"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 127903,
+      "sha256": "b909988aa48327381ccad0500cb7611b199b6abc1e7b67ccf6f08c2eaceb6357"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 122517,
+      "sha256": "f8eafa77d0f8e733cd1f9ad5ec83679d086fdcecfdaf33dd051f47fd57e76e62"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 96936,
+      "sha256": "24276ba49d207758e5bc3be9b002e0242bfc75611b75935c744dbc8b5f3ae868"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 98719,
+      "sha256": "01f71ea515ebffa41579e205a24287fb1b06cd6087923a323e51f73e7952109a"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 97380,
+      "sha256": "601e816a549a4cdb2701f841954ad7858abbcf525c667ab89b283af35fa8315d"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 103118,
+      "sha256": "edd4829076c8490fd88b2e90bbd2a5f41b02b4c81eda150b25d239b42f5a5047"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 100215,
+      "sha256": "64143560110b7879b880cc497851b4d9f8e587699455d670f8177955da1c2ece"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 126800,
+      "sha256": "fbaa7995f0b43cda4984fc48e3aa2bed168fc401038ce715b9f6946ae2d5e477"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 123048,
+      "sha256": "ebd4c66d82f0cb160d440b4709165ae9c5ff85b89bfccffa9edbf5c569282c2e"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 121089,
+      "sha256": "51f785dd0f916da766681d103be8a138151aa4b992095c266b91a31d4096ee89"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 123876,
+      "sha256": "dd6bee5b2139411115124ed826202f2dc0b3eea7403b79be017011483b9f5fb6"
+    },
+    "raw/latency-formal-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 123203,
+      "sha256": "0019470456bd96c355af5e6b7647dda158c42d84b9a0fd1554d5f5da3235fa39"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 123609,
+      "sha256": "809a95c94fdb2c93d6054e82035af91d155f8a3f522d4bead4d567d3596b976b"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 126603,
+      "sha256": "09d2b077cf7aef2c33381a78cf035b1da1f39a9c1fff2ffb8091c4cfb963d134"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 124133,
+      "sha256": "6901e97435c2c1c06446127f6570f276619566af028bd8ad050b91a93639491c"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 130610,
+      "sha256": "ba180a21ed02b7b4a346610d562fa2db89ee18eb395709d1718f86363f978dba"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 123609,
+      "sha256": "f5f5c4dcfbdd32dd289c3b96450380a534ef03a04cce354da56a7d7b8c6d8c9c"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 141747,
+      "sha256": "ef3263467d702f7922d6298cf74de33cea3146d2733f131a5230bbf6213b73e0"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 144273,
+      "sha256": "104fe77f9f709a37c3d6f4875bdced18b55885f594212fb1fc55407ec38688cc"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 142448,
+      "sha256": "f6eb3bc4961eee86b91dad8f06927cb35fc345bf505ea5a86f8e6276887a55a3"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 144673,
+      "sha256": "c043e44b8f690a810ab3ffe4cb2c1b316916a2c96a237191678c920c0291ccc6"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 140721,
+      "sha256": "a372f7acc4f62ba52164d76c17b42208a8af8d1b6f8fb3427d230bdba3f9e280"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 127564,
+      "sha256": "ca63ae90377b1284f33673de50b7a13dbd3c2f8c5350c4e107ab8eb362b2ef40"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 122824,
+      "sha256": "813b8701ff2d0bdd6cae212d6b4592c4ad4512715960a7fe555a4003140e152f"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 123362,
+      "sha256": "5bab74a55830d481b6f900518f50f3d2d6e8ec42d6de4b00527a29d495fef8ff"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 125823,
+      "sha256": "fdd4852e7f1a37bda6dad09ce11312ddcacb2e9a5eb7d4de347d6f59b6346a88"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 123418,
+      "sha256": "725e5d768e7d99620c8ab04f6935f39ed65fa0016f1890ac4f4c45c7b22c1131"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 142950,
+      "sha256": "0d132e118882f406d398fd0b43fdf3593c429b1ffef695c2badd5f6507fa29ef"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 140748,
+      "sha256": "8a842e5c883a976c95a7b0efd55c1f9f21b5c84cdc066553b3271a5b1d84080b"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 142250,
+      "sha256": "87ca0e545d82a1a13dbbd02c25a10db4a0455e54873970a67ef82d26455202ab"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 143846,
+      "sha256": "222e9f8010cbbaf81c1c9b16d5795218f2ec3354c8282df7d87db0c61d504102"
+    },
+    "raw/latency-formal-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 142737,
+      "sha256": "8b9436099e221a3d1f848c9dff946cea2c79291b9fdc9939752cda97ce865b11"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 114353,
+      "sha256": "bb6a24013907f03e7b402c43b8d05bb71ddd3c9185e98b6b7a505a0a51f5b431"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 109699,
+      "sha256": "7bb84d6af2b521fee232956118888760207b1696a914188937e7a281e3f6b643"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 108674,
+      "sha256": "fda715bef1fc380fc1d53e61c7214ff99916794a8b7a7f1b6b47b33574a4f269"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 114698,
+      "sha256": "0bbecc1e452bf8c1ca53088c4ce6482e5adeb881c06b8498b504b6494d4e272f"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 108545,
+      "sha256": "c606fec6f48f384f6cc078a6ca3d7870bcfd2cea5a6696ca96c80c8106406d8a"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 122245,
+      "sha256": "5ef1303d470747c869e58bea136abdd6b1f4d50c6dc723e5f4fe08ab225f6b41"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 123377,
+      "sha256": "71c7af0b4886526301c4978023fa4503acaa177f4d3693264c4e92b1442a8f58"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 121597,
+      "sha256": "58614958bb4eeba2fda82ff95c8b37dd14b39903f19770e99c6c05ac2cf119c6"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 123550,
+      "sha256": "1932769ae8146daa6c96829759dc1231eb809534c4909343746330d94eea3b37"
+    },
+    "raw/latency-formal-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 121015,
+      "sha256": "a680ccc0d699733e61b3d9f55681e74d0c7e0df3d713f3f595d1fb5b22671d65"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 133309,
+      "sha256": "64224b176c78c1cab32aba2c0af9fdc7af93630cd0d612858abd28960470f8c9"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 134966,
+      "sha256": "854a5d1de1da8f64a24ff432e3962f06ce052c3359b393c40db557faa7dea117"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 135198,
+      "sha256": "1007d141af4296eae94e0ae63a1760bbc66cbd3648ac7a7a565ca2bd4263c39d"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 134503,
+      "sha256": "3505632b8f168dad08612149b222d34ed5b60f86b583730a97066fdfab0078c1"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 133218,
+      "sha256": "d4d43b041fc5ebc48dc3e32479bc14f5e841387cccbef390329c21d313b6e73e"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 197494,
+      "sha256": "3b2f8258ea05c198f7d2d99b95e23ea115fba0542d1677c3409be5015f978f4a"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 190296,
+      "sha256": "84b121022315956468223c400ce44e2063be1d3143b9d7423b75bb1bea4c227c"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 189445,
+      "sha256": "9e2f9e81586f4e8b085ee5cae3b70db1e2738a8a321495ef600ea6869cd52a93"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 188458,
+      "sha256": "a85c38d98fa6e12c9608147fdae8d60474c305df9b84e089b7043968dbf826ed"
+    },
+    "raw/latency-formal-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 195785,
+      "sha256": "dc9035233a7963a90448d29b0fb8a75c5569a328b0d1e691909535789211ab43"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 56222,
+      "sha256": "c53d181e3ad94f82f998f8a5ead8089a62c339922b38f14d93bca92c0666f3b3"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 55986,
+      "sha256": "40180ce4ab5dcc78b94e8724ddd962574584d17aea51f2f99749f0f400510179"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 55162,
+      "sha256": "215a4ca186c18f7780c437036a68b0a7e4b416838288dd6144761f652ff9290f"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 60179,
+      "sha256": "3f476b9d22ea79c34c5704225abd5b19e2c18f10585391bcdc1449ed350ec083"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54129,
+      "sha256": "c50e00d269726c27d790bdb85fcfee54143edba58286fa0d3fc2a3e4d957ea21"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 55340,
+      "sha256": "a67ce9f443866e68d7d5b60f2b8b11fd70cc8159ec906d225d7b4fc476f3251c"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 52777,
+      "sha256": "487a993814a3552f0dedf658af785ba9926633dcd8c16fe61f100d07123a84f1"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 55234,
+      "sha256": "622171309048fde8ca50005d96e34ffb256cf0576e46eabafa85fdffcfed6160"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 60240,
+      "sha256": "7c6fcf87172b14f4c1e0a488f5f7a9138cf17fa39341576c9a60ff889ef2c257"
+    },
+    "raw/latency-formal-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 53362,
+      "sha256": "fbe3d2ab847cc6e4bc9f85626df2cbdc375d145d37af7a3a4fea0d7156d82846"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 54140,
+      "sha256": "6e7a2c1d6f41a4fd7366f863114e36b8f6d4b74fed2b956f8b68683975ea327e"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 54578,
+      "sha256": "74dc82948da6bc0e8f01ba332490b7dabb1eb4318190a534bac10375b7c726d0"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 54510,
+      "sha256": "a6ffe8d13ebef38383d8d4ab09791b7256601889e7bf9c5dfc0e762bf4ded0e1"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 54151,
+      "sha256": "8b85e36433cb754cf3fa567cda65d628a719050521e8e9c902f18e4effb459c4"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54305,
+      "sha256": "48e31abb262f37dde38034c87e3b59daab4c50e87f08d621e8662737a6fe061f"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 53606,
+      "sha256": "865e7fa923c241f8150c059eefc6e28cd69c6c5702a147f05c53bf5c88eda272"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 55290,
+      "sha256": "90e34ad04e14726a0fe8ffddf6d07b226eec8c57ee3a05272f14763702325799"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 53792,
+      "sha256": "7633f314ac59aa97f5a4933c0ecae863ae4ba0193a6d46f1adbbfad51f4e6e58"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 54093,
+      "sha256": "0e2f9a0f3f2661b72dd76489558e28fba40a92320437ad087e797aabdc49e11d"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 54236,
+      "sha256": "34566f034ae34ebf46defc64f0255bce6a22a6f94269ead0819a05644d9c0ec7"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 57161,
+      "sha256": "f19e3975ed5c1b024d2ef720c305c776551a5ffc72ab197d768f81a86d935054"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 55454,
+      "sha256": "a40c1d8d225714fc0c409ec28b368a04696a720500c59cb597489cfb13c12d4b"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 54818,
+      "sha256": "c1ef533c4d9ffb1b84ea5e4a418fcda9b82cb0b6a9d4ceeb3659846d6d1a01d6"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 54877,
+      "sha256": "8f8fc998e9553df4377d347b61dc7aa2f6b4c7aaab36d0dbfc654bc6850f40e8"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 52244,
+      "sha256": "4377f134efc98f6d040cba9902c75014785eed2a33259665a5b25cf764f26947"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 55535,
+      "sha256": "626d549e5e0a18d88bec5276c75af2fd5898764bfd531c97571afb8287d80d76"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 56222,
+      "sha256": "aef92a3fc14486005a1542e1474d43c232be54df9dcd0381f241b4261ebe4570"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 54282,
+      "sha256": "585674765b351fd3a20ab7e10bd7f95033477c979b29af4440598a17b477df10"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 55407,
+      "sha256": "9818f4785517dfde48e841b6e6b6071bb13a1b0c747a1da3729a1c7a94a6176f"
+    },
+    "raw/latency-formal-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 54718,
+      "sha256": "669ac91e5888a9bb42f185f7198288179b2224f3a56563e5898ec67d7e4ee821"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 56152,
+      "sha256": "6663bf8b08062b51744a9335116bf51289afe8025cc1f4c3accc4360829d6912"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 57522,
+      "sha256": "970e0cb0a4557455957d5a33fdb379e4295924a5129b3fc0b3fea6d9298fd1fd"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 56421,
+      "sha256": "35deb80c77bebc4cb72a870b61ef58573e2a396b88cb435b66b041a21eb9aeee"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 60554,
+      "sha256": "3fcf8a76dba2f12ca7b555d0fe0b01e40f7731a7731bea5be1f354d881d4a7bb"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 59911,
+      "sha256": "607d45b37141a06a892b8583768a511edd03e1ee653fcac2effda49d609c97d3"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 80112,
+      "sha256": "f6e6d1ac068401c519455f50c502be0af679c714fa527af371b729290a9f2736"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 82831,
+      "sha256": "d36676d806efd81a07fc23b5bac5ccf9202eabfa15e1323f581ae53fb520be45"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 81873,
+      "sha256": "c07320ee0eec8215e63604a6585f9cd1a2921e267f76db4307dc4ba401686f96"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 87269,
+      "sha256": "94a3d53f2e168ebc14251e2cb39b1d9bf07e822152fcf9ab43ea785ed0b57a3b"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 89564,
+      "sha256": "50bbc18a71ad42a1ea265f650189911464b8955c18ee51b182b76cdc76dd2c2c"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 55657,
+      "sha256": "76a835f1c6248412ca1b325f7eb866b6ce27507ed6dc8d6fd011e80c5b854e9f"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 58320,
+      "sha256": "a82bd1a98db685f2f77e920e14fac880d317fa399fd140fb110dd1930f7bab1e"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 56409,
+      "sha256": "3ccd4ca5e797322bf37400d72081547163f101808254644c6020ac911e1afe6b"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 54869,
+      "sha256": "1e4530d95fae4492cf7343ddbac7ae66e6a1bf957fa6a623e7955e4dc1abb1e2"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 57597,
+      "sha256": "b730d703116a56e82e077ab94617292e10c3866e33a4ba0cecbb47fc78a27120"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 89142,
+      "sha256": "7c600140c842282ddf601aee8cc218d5963a2cc1c3e57e28cc1f70518a3ac511"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 93775,
+      "sha256": "49b3da2106f3f68fdb59525f597f43abe2697134241403f6e91d6474f06d676a"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 87972,
+      "sha256": "dcf2138bd6b4947c40bae25f172ec7a18c7f6a0a5e08acda26a1ae8ddf820172"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 85248,
+      "sha256": "96c5c8314429a3ffb8408c68771f7f831f7e14e04ffd58ade09c1972b32a5928"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 93424,
+      "sha256": "4167522af21ab7780c4e0f886ccbe2acf639507dbdf7c6521c76dfca6b5d1f9e"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 85323,
+      "sha256": "8940c1467f9d906b59a9193dd684b9f419191479a8aa62a12493a84193d2d774"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 82877,
+      "sha256": "2ad163dc5ebf412b121a1b8299a855804c705e6c00028f7aa3728dda2c01d1eb"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 82235,
+      "sha256": "d239b62daa3e1c11d941ebf4af695f9166be619bd9fd0239bde8a4bcdd98a8c9"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 79848,
+      "sha256": "a577af1bcfb3c46a9dd8ebe85b178279447050a31ca1d17c33cfb541e4eac4eb"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 80090,
+      "sha256": "638931006cf5ff39e4bd71cab17052e1b8a38b48e075672d1eccbcdf629cdbcc"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 95384,
+      "sha256": "245500fd8521eb25ce6b8778f37bcdc5f756f0564f1824f9780cad7b894fdb65"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 99733,
+      "sha256": "9a7ddb7e062682d32b7cc8bda695bc892d6e70e61a789e3a034f097f263d670d"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 96417,
+      "sha256": "369acea6ca9905ece9e53af9f36184a285b58015cc5027ecb8cbde2fa4eedb02"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 101316,
+      "sha256": "8494734b3f39a745ba320679583109bd0a933ba80d93ea892517218428109a3c"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 97784,
+      "sha256": "2f8a33c62d29b87fb589e6a43570865d1ff04b22923ec9e227d2f10bf6c777e3"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 74225,
+      "sha256": "efd6118b55dff3c6ba8c42f5c7cc5fe5e6c1b9439a2bb5801884dcb48d905931"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 73012,
+      "sha256": "97f6cdeba9c434f9a8d02e0e55b347728dd64483b25f0468528ca5026266da85"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 75882,
+      "sha256": "306be9d60685d349a1b85c46185a9db69f44895bec530f094326ae9bbdc31a3e"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 78103,
+      "sha256": "8db082af86633e8bbf184fa180c772b0b01cd254c6784b7efbe8926b5814472e"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 78348,
+      "sha256": "c9e9e300c8e6dc8783798212d50ddf9e89b41801229d8b142bb45f59c1090da8"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 102835,
+      "sha256": "61a95092d1d44ee6cfd2feb47600c3089fa87795287da48c99cdb9c7f03c8451"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 101437,
+      "sha256": "c5898328adf16a4b13e2079f35b1b25fb3cfbce0142e6177ed3cce4a72428b9c"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 98044,
+      "sha256": "61a509955930c4e0cf585afdf7c9bf3a9de73eadfaf5be53f0a8ac5cc53efe8e"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 99285,
+      "sha256": "321cee2a9d0623ffee57acdfab22052ba63d777c2e88fc9d6d06534a9f65b4a4"
+    },
+    "raw/latency-formal-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 96562,
+      "sha256": "98c8fe12c2fd124fb42c3125c716ee154b32448b166f325077b8f257be09da9b"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 56373,
+      "sha256": "8bf7d64a62b4f56a6485d1dd6f6e69f2a4bddae43138e3a9673393648e0ef4c0"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 53820,
+      "sha256": "04a05e4965fbfde344f4bf5c7017153738436c45e9915fca721681811b80c669"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 54619,
+      "sha256": "f9257c3a98b70d850abde1c8fb35f89fe5e6df9ae31d414f267913e35a5c4813"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 56237,
+      "sha256": "20aa608df63f46bcbc28cf1c2f6505cef6dca8e6d72c717fea7597544063d291"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54741,
+      "sha256": "f159d2f9f28f1b75e32f2b87735708654acbb2e7cf0469592631a9b7cefc6486"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 53796,
+      "sha256": "3fc08e879118ea45d7277cf1fbf1f7b8292dd9f6116c852beedfe866caf1e7f5"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 53190,
+      "sha256": "52f0273600fa7ce232f986c55f2d519c14fa3628f8ef2b41b994076ca6c209af"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 53062,
+      "sha256": "4fb768ad09991732396ae9ffd4b9e1331e4c07902e4d1b2fcdb7a8c9740493cc"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 56070,
+      "sha256": "342ee3dbfa49071b99c0b68a12b0a8e5ce0dfc10ca11df0f7dbe3d14b3e4ded0"
+    },
+    "raw/latency-formal-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 53330,
+      "sha256": "7ebd6e8434071f7c8f914842e602c475bc4c25d8dc8ff748349b989cef463abe"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 53818,
+      "sha256": "dbaf35eb45578eeccfa49cd0206907b6fd8f83ca2b6778d1ca2e041353d5ac35"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 53467,
+      "sha256": "e31d6118216bc3c490af89f4beffadf2bb891f9f9908e4deba48e009fbde1efc"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 53996,
+      "sha256": "5b93bc4770d35574668fcf94cea700e80b884f60a8449c8858996baf2e19a883"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 54426,
+      "sha256": "679830ace6384cfeaee89389c59995234a6b20423dfe52dfca1bb44a9e29c42b"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 53855,
+      "sha256": "73200c3c66d6b09c9572413c857e601d6eed37b28ed559206634d07a07f14f8b"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 53984,
+      "sha256": "547454764ded923404c94040b009029db3c558a22d7bd35501472fdb88620c54"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 53682,
+      "sha256": "4d7dd0fa0e347cbf47d851a10908e7af384f14d403f63b49fd6683e8884a04eb"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 53584,
+      "sha256": "90c1ba95bb7902e437f38466e44514fbbd322010eb32fdd2959ac721f0f192ff"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 56679,
+      "sha256": "6ff7c379bec6c0e0e0ee917af4422f11348c611b1c33535e2cff83899288e323"
+    },
+    "raw/latency-formal-B1-Timer-Clock-0-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 53466,
+      "sha256": "a3872b8f65514f85af9b1c197c70f000076914cedee58657457fee5963446efe"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 110502,
+      "sha256": "db0743ef6518d3d8076b70686c6a059d4fe0105fdbe3a8ba2886621e9b409df5"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 107733,
+      "sha256": "469a215e2e82f0b61188547e21f5a1a996fba4a3a21f50071e859c4f8e550b6d"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 109556,
+      "sha256": "b9cdd10b508acea5ddc32f64646ec324576b9044eb937552211bb862b49add6b"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 110655,
+      "sha256": "42dc6891e8f459c6b9c590c65ff594d9470c1681b61e2fb7c4a705cb2efb210f"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 103788,
+      "sha256": "28bda95d7bb294902d6a735d0cd50a04f25118926186ee9693dcda270e3463a2"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 122474,
+      "sha256": "029570461210ce5bbda8569dd01ea35cd006f1d2f699b8e58ca0e7f58180b133"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 118300,
+      "sha256": "149e190e1d16ff10033b54e71529285c5af76b5da339d0c202ca9b5a93e1ec84"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 123925,
+      "sha256": "6b145a2c1bec83f4e10c57f1216fe23a575f0f08a8529f9c82554c86f245c47d"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 124665,
+      "sha256": "4cdc193151da6ca2859ee0370c98821c02290e0bcc93be9791e697df3d540d39"
+    },
+    "raw/latency-formal-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 122743,
+      "sha256": "9ceba9a52dea806312f8c3581a19b8e37cb2316f32b0571d907bc49a966c0ae3"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 136127,
+      "sha256": "65d8c8777055f84730b6a0bb4ea44969fa508f96b49e24e51a8cc9c015ce3c97"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 131815,
+      "sha256": "bf5d9f67b4a853af2d91ece06530aef27315492949f1222c9a4c261e18d46a40"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 125815,
+      "sha256": "cf608868fbec2d47b24885f4a058526e78abd1b3536615df8f2dc4fcd157408a"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 130122,
+      "sha256": "0dba34141f7814a9affc356d0d18a06dbcbb08febf38804267ff6a417a3de94c"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 130998,
+      "sha256": "b199db2c8049d53d5b6be580afae87dd9385eb30c7ad7dedbf668a6f62da0483"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 176456,
+      "sha256": "3ee366ae89bdad2c83828729bfd95a0574bc3b0c45289f4d88189fe20a18af73"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 182044,
+      "sha256": "564b06d5442f6230d18598e8d4221e845d905bc8637dc32e1b2517d5783be7b8"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 175723,
+      "sha256": "a7d0a689b0f06c838401dc5cb6eefb804c96c94d40a46d0343bbd57fac68594a"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 175413,
+      "sha256": "5cc18c0ed03c45f4f08ba61c0d9c13fe294c3e0bd0069925f32e7b73f6410d14"
+    },
+    "raw/latency-formal-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 172896,
+      "sha256": "19b0548677913fc54042d2c72ee5c193accf68caabc2f7fd41e56e9878492c3e"
+    },
+    "raw/latency-formal.jsonl": {
+      "bytes": 46316,
+      "sha256": "64153e265bc6c1bce46ea7a31def29ee033d57e1a3a52076e4503f0a66f36b9d"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 80601,
+      "sha256": "44a52449caaa3645dece5e705171a99c20f54eb396e2b3a851abc96a5d1cb77b"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 75673,
+      "sha256": "b41f71fdc7b5a3d69ed3f9718d603808f59906c91344e58b23abc9e9c7c63a74"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 76763,
+      "sha256": "b311a5a4edbcd8c66ab13656fa0f9ea291c9ea46f7f2cd63f776d7778873b61a"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 80453,
+      "sha256": "9eddce7441298171c0ae6f2001e8feb9a04e2011aeb551319bb30ee7df76ad2c"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 75580,
+      "sha256": "63c9e9471cd0904ef9e7ab6ece0a52524ec1bbf482d5390fdb4e930069de8f6d"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 120882,
+      "sha256": "96b87ffac64f0eba92e9b39483ea5a6f20cdad2081f18e49baccfb15f3689fb6"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 124788,
+      "sha256": "fa7fc7ed46604f0e8c8f7a7434b1c604a2b3edfc35a6be474b9dd76fa75548cd"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 122599,
+      "sha256": "38037b443d12814d492cdbd4032765e767eafa24de130afae2b2bf089eae0ad1"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 124728,
+      "sha256": "c56c60bca3706aa655fc927c5e35d932881df6e4b1d5d96c56ec6dc24d5d564f"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 126071,
+      "sha256": "90e9d3007ae89543f2f9b9eb0bb0c171eb29a12cbe7495a1e93f6d04b4fd77b4"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 77324,
+      "sha256": "dc9cb0d9aebc38bd68320c7ac3dcb5c6c9c235e3b9c5c40cf8f4854fe04a7d6e"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 78891,
+      "sha256": "3b2430eac553b0347c04ab1a4c26c8570350ddd96eca2430606e400d26b07a3e"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 76316,
+      "sha256": "50149274177d8919dd62e57ec953332436d1d4f0746a53496e56d71aa3429cdc"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 75172,
+      "sha256": "ad0f7d8d209021c1b6daaa7e8664444c701569b984cf847c9cd92c560239dd6e"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 73366,
+      "sha256": "4ec4cbc61094d42b3822964594ef558a1c237604f8ddec50c2a746038977495d"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 119814,
+      "sha256": "255d304df8e816c1895a9f88aaf942f4986fe71399c64388eefd3125549e6778"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 126384,
+      "sha256": "71b4f4fe1b9801dcfc5a86c1f6176ba33494e0023ef53737588f6cc511a1cea0"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 127140,
+      "sha256": "0ac75c23d5b1cb554879378c3c282a389bc42664dc637fa6581ae9c38ec806b9"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 119632,
+      "sha256": "814f8d0168039de536972bea6baaec405b24868ae99b49b7c328fab011a52b1c"
+    },
+    "raw/latency-target-B1-Churn-Fixed64A8-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 119868,
+      "sha256": "e22b0a8f19e0eb27f26876921b254d938dbca8db4ff822f83b84b749ebb43ed4"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 103068,
+      "sha256": "81d2d0c5525104a560a7caad8aca42111251425946d19c99fb69d5c36d038818"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 99685,
+      "sha256": "4c1cd9a98d004cf5d955346582614787eda23869b8ed4282cd01d44a6dd93a70"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 102603,
+      "sha256": "2ba3c66eb70f9f91b3f8bbae438d3344080f44e424ecbfb5a60badb8dc3ddc74"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 97396,
+      "sha256": "5330a4cbffdb26760ae7f766800728d3952f4acddb258ee73b6ebe4ce9d483a3"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 98420,
+      "sha256": "b81aafcb3492875ce3d6b9d5fd68dc0498948e2e34c6aeaea4b8da06c05d9ef9"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 125894,
+      "sha256": "74198dd0b2958388d88d54f3435f0087158bacc5ed8d8dd55068cf5b44d8b6f0"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 122419,
+      "sha256": "3c54b904089ff9b96120d612d5a8772ef56ebc70e97979cc10b00a685c76c7e9"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 127787,
+      "sha256": "4b1eabecffa389f34ad110ad0e60c43996cf100d9b9ab71a7d5cdb9dc91bd457"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 122777,
+      "sha256": "9981fe750e0a18fda629b3d90e932c642237a8de06d84b89e113cbdaf7d97b16"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 121759,
+      "sha256": "1d0df3b8726c356eeca798ee77c9a50072f41bf9600e9b6df7d1cd86fe60aa03"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 97359,
+      "sha256": "546ff67306299210c653613da6a356eac60dd894fbb8d38e104fe418ff07915b"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 100168,
+      "sha256": "94feb10a3343687f7a782a3be004cb6cccc8672daf4a15940001c5e6f959cacd"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 98625,
+      "sha256": "01ba260eb508a59a68a9e5c9098a8c92c7a6d1d2d6c8082de04e85ca91949aa8"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 102834,
+      "sha256": "33b61060fef21df7e937a515dd3612fc6a94c0f99e59ae9179db690b2756f066"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 97726,
+      "sha256": "ca60c5b25cc54b27adf273032feb3da831d1e6e8c63087f66ea34eee6ffec23b"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 128854,
+      "sha256": "291d78f977c11d095e0f718df2751145ecff447039dcafc1695d40cabb2837bf"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 126563,
+      "sha256": "deeba964b3106aa552d5c7bf0e70e70a52479b596a7961cd588c3c9c3de0e8bb"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 120746,
+      "sha256": "408fe5e1defdf0d255e5c79a1c6ced87339f4203e3a0bd0f928f0614640818eb"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 130812,
+      "sha256": "ed347ba55707c73a9b98423dfa3fee728b4f41e97f742a44606aff9ddd6271e1"
+    },
+    "raw/latency-target-B1-Churn-MixedAlignment-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 121045,
+      "sha256": "703af1262f4d39cc739d58984e7c869425501dc9559fbe3f98044490516c5ac1"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 124410,
+      "sha256": "a7fd31f6434011c4fff976b06ebcfdc822af83f1b3fce6dbbc5cf612d84618a2"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 124522,
+      "sha256": "5473ae8070a7a9b16a7c65c4991a1374334c0f0ae1887ae2eda5bd6bdde14215"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 124387,
+      "sha256": "0b1877c7f734ad9f427666081cb64cfe7b4eca7c453e664576f3c254c6f72fcf"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 123786,
+      "sha256": "966d80cf3186ac75eff92901748e2ae9388f9d77f3627d525b499f2bee737f17"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 124207,
+      "sha256": "2d66165cfaf36f87acdf610c369694baedf58077b328d62466d8e4ca2e0f453b"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 140871,
+      "sha256": "7389d1f5e48250602d1ee345729f10f5c2eab8da4794419d62762aa9d0878292"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 140540,
+      "sha256": "e678d2c8e1ee08804d6b2320a10416e711dd5a6c2a4e053ee4a844ba2957e503"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 141418,
+      "sha256": "1b6206a9181b83747790a0c1c6cf32d1cff4f7bad6070bdd0c0908cf3acf66a7"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 145712,
+      "sha256": "5355d2c372a560ca7e833d43a8a0469a9f447e0d35d3c1a4a15b8c77719b28e7"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 142679,
+      "sha256": "aaf98a8b54c444ab59a3ccf5827eb3aace67cedf43bfe4811115aa69b7b2e695"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 123698,
+      "sha256": "daa8cda04414397645763c9d1b96d5e0b872f9c3a44ce9882872981a859ec88c"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 123317,
+      "sha256": "66b48a646feaa301dfcec1533c6b7e4a9918295b918964fd75ceb1894d8ee71b"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 123543,
+      "sha256": "21adbbef75c731a3bf01870978bcc10ca8a04f89390d7c4560c2f55e6de80eda"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 125826,
+      "sha256": "9358391e6e17c018f1a11db1bf543a71525431907aabb95ce437702abc5a42f9"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 129402,
+      "sha256": "c1569b2c80538e4daecadded472020f9ce4d88a07a8d1c24f7c0801254afcaac"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 143765,
+      "sha256": "a6c1a21f1c4df80877d7080016535bb099a12b49dec31c82751ddd5a25f56e1a"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 143328,
+      "sha256": "e3171d5d4a25f30ccbda4e1924fe4607470a76f545696bc6c5bf6c7971107b93"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 146351,
+      "sha256": "0bd546a1b41252de4288a106aa62e345c4fcc08b1bc149e9e60de94c54626dbd"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 142095,
+      "sha256": "739a4fe437b23cd9e91b3bfd052f47696e9bdf4ab76c0f688256b0921ae15f47"
+    },
+    "raw/latency-target-B1-Churn-MixedBypass-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 149555,
+      "sha256": "68747da548df8aa9fd31d6293f2d9d9d81a755f3cb94d03eb25f408741098634"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 108647,
+      "sha256": "a3793a000ceded1dc68536be192d5e92e29df6f176c8db6c67de532bf8a3725e"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 111588,
+      "sha256": "f855038868842dfd7510c746df62d76c99d253286e5fcb5f8d575d0faea1692d"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 114557,
+      "sha256": "799333449d9aaabe70dd2a583690ee8a21e3af9c9c66a5234531ac139aba73f9"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 108544,
+      "sha256": "722e647a827e77596e75ddc06bc6c555ac53acce2ac7b27417477a68762a2c19"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 114723,
+      "sha256": "650d44baba8a1fc0cbe0764dd0e4b830e9904b66200f7d5241e1dbab0f7152ad"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 121720,
+      "sha256": "3d4daf6971c42caf4a4f4daa3c5aee2999f9064ccad17a93c271d3217b01de0e"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 121359,
+      "sha256": "713a1c3538fc76899266cfe94b54078a38acafb005a26dcc6e1d2e861a02cbd0"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 121553,
+      "sha256": "4076399ce36cdf783e7b398869462081414543068727a8b5c11e8fb9f75ef2b7"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 121777,
+      "sha256": "24e7f90de3bee2285483c3f378ca38b490dd0cfd1e0bc11004fd33792f220928"
+    },
+    "raw/latency-target-B1-Cold-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 121552,
+      "sha256": "03af53050a69b5e64e1dcad21462a6e6e372d538036b2638209ca09ab8248c83"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 133474,
+      "sha256": "75a38953f26b8a4bd001a511465589db2d7b825e8a80435a16a4acd740c786e8"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 137146,
+      "sha256": "7a547ecaaad4940559b0920d3a5b82504745feb10a4cc1fa4891e78b1f685a0c"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 137680,
+      "sha256": "e32a3996a9f372f0dead4edafefb47899e7b63b5121f32c49410510a04ce6b4a"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 134735,
+      "sha256": "9e0641a191528646a1581fe065b34efc8e85aedef19af9d0bdd5f49c75b8e12a"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 134647,
+      "sha256": "a9f1ec7ed4062a5ce841a0c3ab3d4ff6a1971355f4c35f5db42856ac8eb69661"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 193812,
+      "sha256": "e84465c1dd4ecca606bd512c16786f862437235b86af6f31d4e2d060c22b73dd"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 194635,
+      "sha256": "d6ed70b88a2bbb67ed882073a09fd981c637acb0043b09e19d1117a2e6cebd36"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 191156,
+      "sha256": "9a35994174788ad0b1af8024c551e20fe3aa21c7d9d24651a981dc73adcc7759"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 198751,
+      "sha256": "577fa04e086f3e387bf6321cb06ccfea6825f5654ecf9869bf693cd11d9472c9"
+    },
+    "raw/latency-target-B1-Cold-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 190233,
+      "sha256": "f24a8f082e4cfed498d538154c09674dacf1b845905aec21c8b47e7e3394d365"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 55218,
+      "sha256": "c99b5b50f4f897559195cb772cc16f4c5b3105b3015dc8f4005b8cdf6bce3a7a"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 55587,
+      "sha256": "49cf247122edd0829699bff03da1d3082b5c13fe2aaa8351aadb4447c41341bf"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 55895,
+      "sha256": "5fab3e433dd1d91ac64226cdd19929f0a5a8b188d222529ddbe4c7e45d8aed02"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 55243,
+      "sha256": "61b904c7626275c50adcd0797d2f2030fc10c7922f70d592b12df3f9b09d6288"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54974,
+      "sha256": "b0f4222d848fbea505b3ad4bda2233513e8cf3a7ecdaf4d621b257b39b4fbf8f"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 53915,
+      "sha256": "469d1ce1688c2bc59ab5d9a9ddae74f3eb43e5a09feba558b651c98e2a1becad"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 58927,
+      "sha256": "b415f82c6c7ee3733dfe742b61ea1b035eb4ef1fc7cb0bde6879adf468fc7620"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 55991,
+      "sha256": "9c9e872627bf46aaddf8de9390887f5bb8861ceed93010c916e62d206bc32ed1"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 53514,
+      "sha256": "d798fd106da8e78719904f1a257285b58a138bc046def9a0c8ea5cbeae1ce313"
+    },
+    "raw/latency-target-B1-Flip-Fixed64A8-63-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 53216,
+      "sha256": "d0e763d7a7362c31690a5eb3ba6148fc6f9dd0f1c1501b3ca561bcc2d0c1a46e"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 54619,
+      "sha256": "241336815de68852a0ddca65543b141f911c68773599b4d8757cbf143ecb6c2c"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 56682,
+      "sha256": "c2b36923c75d9ec56beb0fb16bb42538d00cb933e7e3511683b8bcc21bd0fd18"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 53858,
+      "sha256": "3877b4e2e9687e543b6628de260802db101896b219642986b3e03b00193f8108"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 54241,
+      "sha256": "fa011cddcf126333b82bc965c8dff16942570c78ddad3681e4a5405a27e1c921"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54279,
+      "sha256": "a11283a5a2684937438af4d6b57eaa17248c25bc4ff426682cbc28ff6922d932"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 55250,
+      "sha256": "91794c931316694b808659174cff4246f724e86e3dc93b25174c5a4f52fc78ba"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 56478,
+      "sha256": "4c5a2cf3218041063da86bd4bd796c74d0ed8d0c9de3315db197056dffdd0921"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 56743,
+      "sha256": "9e224b4b1aaa9dbfb75dba1f51a0ddfec99774f796271df38c0656f4dda0f146"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 53224,
+      "sha256": "65f210f10d39c99f49181cf4db7aae057aac540148cf2778a0f247a4aeefd18f"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 56036,
+      "sha256": "cce7d63ef4de03a63550cc02a712461d54171b271ae810af67b43cae535517a6"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 55463,
+      "sha256": "d29a53ae24188ff56dc67f2e6ec2a364f2fabfcec9a25663f74a13d812771179"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 54488,
+      "sha256": "a989fe20b180d798bac57205cda819eaf3af188d0893717e1086cef018aebebd"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 54721,
+      "sha256": "935b7433066e13d011f36731d7e468aeb5a7e39f6548312c2fd3c62f5557806f"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 52388,
+      "sha256": "0ce04f4730e17edbc86f812149a75b0fd076131b9fe4be700bd87d4261cadea3"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 56488,
+      "sha256": "8f78169acf0935502303143484932845caffd1d382f259bd2d9ea4a71fd40dce"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 55457,
+      "sha256": "717a08c6727e1445563cccf95fd8a8310d234ac9f2502644140806419156b719"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 54920,
+      "sha256": "bc081b33c9252e6de2e6de247c6bfac5f45f71961c2faa74b66cda676d737b21"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 56582,
+      "sha256": "c296dc3e6142cb1a976d939f451af0e8879dd35d11bd8c4d6916c1919edc3599"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 52912,
+      "sha256": "f428c096beeed71aa538d1cf30fda987dcb813256d60020076ce4d48a74010bb"
+    },
+    "raw/latency-target-B1-Interleaved-Fixed64A8-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 54991,
+      "sha256": "a8763c8c00f52ec980a34386d3dfdb96710857f4f46d03f5e6f9f4a34e852979"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 56351,
+      "sha256": "73331ba919af8f6e0a2b08f9dac8c619b9bcf450daa1d31cea5982052f4b3353"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 63055,
+      "sha256": "2838dd871632a622a10eca84ca93850e957ac8e48fa53bb69ffbb4bad1b9d93f"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 55899,
+      "sha256": "c4922e3cc1ae005308beef7bb923037e04c5897eae58d6c740c0c0b83a71e9f5"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 59095,
+      "sha256": "b3f7491c54ba4c05c443219edd8e5b65e4a1a5e7b2654cf541dbab641fc195eb"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 57876,
+      "sha256": "637dde0947fab45d3b0e8a8fa4daabba4f2b1f77b6b48fe8cc7616bddf5a7b01"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 79205,
+      "sha256": "614e1881208c4baebedd4ef9301120e0ba2262b7b99606007eff4c79b7ddd81f"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 83839,
+      "sha256": "c4388eac16f75d236720be1ea66a89815b6924df06994cdb56285d5d2d55cf4a"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 83783,
+      "sha256": "9c39f38184a228fb11842cc7e3f50bc260c89f368612994c103f5c1d148fbcae"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 82839,
+      "sha256": "641a702917d6cd4cc3e00859db3448a0e094e8018a9d05758ce85befcd0e822c"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 87847,
+      "sha256": "92ae910505a18c6e31f152a96e937b7ff535e455af45360b664d9c3378571222"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 56892,
+      "sha256": "b740644527f8ae84bfbeb4c4e2047ea746fee2a30065244e97be9a16ccae9c08"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 55185,
+      "sha256": "183efb5cf355775566748e2436b1c71c8031776255e2c58f31d64c0ab5bfd6fe"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 64475,
+      "sha256": "9ebea99a3fd5817eb24858828552d0a59dbfcd64c8946460c416c7dddf4473c9"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 56547,
+      "sha256": "7e86ed8e06ca24920c97f3638f6b559b0291a2b706d6a21ffc5e99b5c4a542ce"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 61884,
+      "sha256": "12641aabde24c2c8a1c4fe3074f0e511029a424c2449520c81812054fdea8b36"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 90306,
+      "sha256": "c3710caae0de1d83e5ae9d56c2aa062eba28d9cc6799e5791fdaac4ee30cf662"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 91130,
+      "sha256": "f714b53a1694c59ab8a62e09f376d38223b3072eaa7800a406a7a6d82ef7b10c"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 90667,
+      "sha256": "6a78be23e34848d6e0ed765a57774deec4c2765fc8bee0ecbf75b77c6f6e9f38"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 85622,
+      "sha256": "f150473583ed089448d81636f6599a98521acebec795e825e5001f8594d8da9d"
+    },
+    "raw/latency-target-B1-Interleaved-MixedAlignment-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 86209,
+      "sha256": "02fb1df94ab7fb567bb4e92cbd6fdd46060ba748b926fbe02879a91556e8defb"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 82240,
+      "sha256": "9509607c3535ec7622670912ebb91243560e1d33306cdac8c00a28831d732633"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 84034,
+      "sha256": "908fbe48c87e9a261e5e7fc056f4dcec89231d01d910df477ae3f62a222cc4cb"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 80004,
+      "sha256": "65da8388881f117fb305cae1b265a5a64e1f0ee138c28ac6c8ac99a0e606c744"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 80853,
+      "sha256": "8504cba3d112808dda8406091f4c53d9ded8a2bf202c61397739a52401f351eb"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 81140,
+      "sha256": "6534ee43499f17ee32ff4abcd170ec582231b968db92a31d3745c39de5b175b9"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 96148,
+      "sha256": "ec359d2141fc547cb0c38cf7b61acde8b37c4c9285e36ca9bcfd4e0226c843a5"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 101761,
+      "sha256": "deaf16dec4f4e959cbef1c38ac4dff2107848066d31aa2b03c897fc5241a3590"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 101139,
+      "sha256": "8eaa497c8b93d0a2f37591b08632487af635eb4f5316fa2798511fc90ec344a9"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 97705,
+      "sha256": "7be93e037b60988aecaab06cbe846b2a0bc8a7e95308020ebd570e5982faea86"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 97171,
+      "sha256": "d264c479256ef10181fe2f502a06561208915f13de42ab57d38ba5358c806afa"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-0.u64le.gz": {
+      "bytes": 71826,
+      "sha256": "c1f428685c013e5fad94b3873dff9eb66bb0966cf9ea4269c4933bf7b35e5c33"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-1.u64le.gz": {
+      "bytes": 76129,
+      "sha256": "1798de8749001757c673d5bb43b88c7e9689f6f6d4643f83b36754732a202c6e"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-2.u64le.gz": {
+      "bytes": 71949,
+      "sha256": "2cf60bac7e0c1f7891d6f6579b929cacb9774f7d822b51abfaf1a271e9a6e98a"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-3.u64le.gz": {
+      "bytes": 71447,
+      "sha256": "0b2bfea4f237f1bb2fb44135a127bd749d600959bc399047ac2a4786a7f9e4cf"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V2-4.u64le.gz": {
+      "bytes": 71757,
+      "sha256": "c3f59f9310ced2ce7f0a17bc41295ac261d348b78b9d70328882b0e4d322789b"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-0.u64le.gz": {
+      "bytes": 93094,
+      "sha256": "a37e9a9503aac4977162fcaa6f13fa5e7e1e7a52fd3510f5da7e7cc7237af63e"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-1.u64le.gz": {
+      "bytes": 97366,
+      "sha256": "9112c0d9674ce21c2a1e617246761627ec26552c38e0bde1c2becdc92940ed15"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-2.u64le.gz": {
+      "bytes": 96774,
+      "sha256": "df0b084d2bb6519432b7f0ff84cda48ccc3b6f19e4764217152f0a5a54245089"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-3.u64le.gz": {
+      "bytes": 101812,
+      "sha256": "75405525c47ffc15b140ebe38ddb33058742484b8d938b9b8ccc36d3193e9e6e"
+    },
+    "raw/latency-target-B1-Interleaved-MixedBypass-4096-PMR-FIFO-V3-4.u64le.gz": {
+      "bytes": 94717,
+      "sha256": "ae3c12f0b0437b35537a1841f6737d8bbffedcaf2e2816d0bb5b3bfb0ea27d27"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 58108,
+      "sha256": "a0879ccfe9487479f7ce870a2be8f78bd030454e55a4f2930dc184d7d6b3b2bb"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 59664,
+      "sha256": "462414f161462123dd83e1b22abb6329611c2fbc244257c66c84efc247acd00d"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 55378,
+      "sha256": "3ce4759744da5a4678d3125c70168a1e49b3c8b8fee47c2bac2613628b25c5df"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 55072,
+      "sha256": "04841278a298e427e649a25ef5ca0683a58db16a4ec338290902b27a04234974"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 57541,
+      "sha256": "c6181357883868eaed392a9551578a05e56c36a374e66c2dc0a89882f92e663c"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 55295,
+      "sha256": "c35b61a86f29b82dd629719e101f76b0a4f19f052633523df1673dd6a1a38319"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 56331,
+      "sha256": "96a05c8922d6cee5254f28d1fd2bb53d8fed597e52f4af4019edcb9276146279"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 52440,
+      "sha256": "0ac8fe68aa1983d0c5f9d327951cd888599a4c870ee17c2370e25bd522341e0c"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 53229,
+      "sha256": "22f7ca09b097bf37d3651f5313a42d9a3826cb49860db5ed63ddf0e814d99724"
+    },
+    "raw/latency-target-B1-Stable-Fixed64A8-62-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 56587,
+      "sha256": "09fa4a52f7824b3eaa3d541639598b7847e96ddabf6e436b954093c191dc2456"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 54083,
+      "sha256": "d7bc4426c746b49ddb538b1aa0348c160ca3f0ea05e362e0f6d6d9f800cd0678"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 50521,
+      "sha256": "a66c83bbc742eaa513172c08638dc9041223fa8ec4ce47b712e1e762283549af"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 53106,
+      "sha256": "a306229abc6d74488ad9d1ab285c4b982adbba8008cee90fb5d587a06084f600"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 53857,
+      "sha256": "f860fae70c21572f6fe28dab966135a76f03912937dfdcfdc561cf04db1bf08d"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 54462,
+      "sha256": "7d9af2b4da1378b8d9bd1bae06df0860c0256ea491db2561712d36feb9c3d76a"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 51109,
+      "sha256": "55b0b18a924767021933f84c89cacd694aa47b998c202be49f91c1a6bc759299"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 49170,
+      "sha256": "b02cf5dc4118d1c1a8f2bab1de29e940ca777042fcb4fd653af42da2dcb418e0"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 53140,
+      "sha256": "3d3d406215f51ef9b87775f67fb25a02e0c97fe9ec0abe41b843acf3821b5641"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 52926,
+      "sha256": "88c0bced5fb34436aeb95c725a637fbc5d156b7fde1c74dd59a2fc20d19b484d"
+    },
+    "raw/latency-target-B1-Timer-Clock-0-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 53403,
+      "sha256": "190ab78731c7d7de89f5be02d379fbd7e46264b01bad7101a96e0dbe17398f52"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 109238,
+      "sha256": "6453e850f8c1f64d08470253e0fb6ecb667fd52186216d407dad58650c58486a"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 111993,
+      "sha256": "5d3fe37931ee44e728d6fe177ffa51bd4da7e01ef0a770f5c78976d3be7b6022"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 113795,
+      "sha256": "5cae3e96c483159df81b9db6f64a602b4d9247016f9f2c9803dd45616d682608"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 117171,
+      "sha256": "6de61e608ba55716d28a7b21b21883c08406e458b22e32f96d315d16409e8806"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 112351,
+      "sha256": "0bc3cbc9dbbf8749e75ae06db26f5f70a0b9737ab71cbabd2ad0f29083561bf8"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 123577,
+      "sha256": "9a6c3357ae9fed327819c377b312739aab3c62602ae66766c5c6fe9f44b54028"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 121477,
+      "sha256": "c87a766e5eb5ebf59703320e337e2f7f7577e9539d40696d9167b806c9bdfe03"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 125754,
+      "sha256": "30de4c476122443d5f035c71e5a097f446b90dd57b511fe9d6c699a760778d62"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 122380,
+      "sha256": "8f4e9c2aabfe76da4c79305668ff916b06bc80c61eb9335ae9d8cc7b87dc6458"
+    },
+    "raw/latency-target-B1-Warm-Fixed64A8-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 115559,
+      "sha256": "944ff58eac3864f169f16f00692c0f4c1ba8adac31f8d7ab546c377c5d6372c6"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-0.u64le.gz": {
+      "bytes": 124236,
+      "sha256": "d1ee5fca7abbdc96278fc49283f3bf678928e59d24993caf9a94c2fe78ffe9bd"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-1.u64le.gz": {
+      "bytes": 131920,
+      "sha256": "4325f9c4bcd96af1bac0ef5cd956dd1785805f8d2d809a5639f210a3e8c47236"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-2.u64le.gz": {
+      "bytes": 133631,
+      "sha256": "945b4c82f24244ba2c94c5af7af69c0bcbdbbe17e1b4e6c9003550cfd4504de2"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-3.u64le.gz": {
+      "bytes": 127480,
+      "sha256": "ec585a154c25ffb6bbd30c814ae999727298f2d3b3798211da1f7b562db2c598"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V2-4.u64le.gz": {
+      "bytes": 132900,
+      "sha256": "54a4c32485fab1a35dc64bcb3652e450550ec1f32f8a6b8c9a7c5957a9452a97"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-0.u64le.gz": {
+      "bytes": 173620,
+      "sha256": "4b92091e6e36c0fba86b005df044e263453d9fe3d4659d686196bc9f7c4f1a63"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-1.u64le.gz": {
+      "bytes": 177294,
+      "sha256": "698665cf258e27cedce291f5fc30ad3a668a765f3039612a65af67babe31237e"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-2.u64le.gz": {
+      "bytes": 174864,
+      "sha256": "da24c2cf59c3420fa4c9d8f5a4a92c72edbbd906c101bd36a5101c26b7516761"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-3.u64le.gz": {
+      "bytes": 177323,
+      "sha256": "79303d3efb8b30542f080386a4f0a33627d3c922275a0b3abd0ce6a915ed5caa"
+    },
+    "raw/latency-target-B1-Warm-MixedAlignment-4096-Direct-FIFO-V3-4.u64le.gz": {
+      "bytes": 175139,
+      "sha256": "8b403608a7b8d2249f8bfcaadb2d48888a381bb480533b8b348e4a628f558a29"
+    },
+    "raw/latency-target.jsonl": {
+      "bytes": 46315,
+      "sha256": "ed52ad461dd90b05c0796600272e885a3260775461360fb41cffbfb224a962e9"
+    },
+    "raw/process-perf-B1-Flip-Fixed64A8-63-Direct-FIFO-V2.txt": {
+      "bytes": 286,
+      "sha256": "cf540171b4554550d38df5a3fa0addaf8e7ea58555cc4a28958ae3333f1faa27"
+    },
+    "raw/process-perf-B1-Flip-Fixed64A8-63-Direct-FIFO-V3.txt": {
+      "bytes": 286,
+      "sha256": "09f2100622964707ad08108f3c2691f0633070e412a7971d189e033805477e35"
+    },
+    "raw/process-perf-B2-Fragmented-Node64-81920-Visit-Creation-V2.txt": {
+      "bytes": 391,
+      "sha256": "d8b56a53ba02a4d160d7948889d606bf1387d16635ad077a99fdb2c002af45c3"
+    },
+    "raw/process-perf-B2-Fragmented-Node64-81920-Visit-Creation-V3.txt": {
+      "bytes": 391,
+      "sha256": "e187cff225a30be049bdc28e8429b4253aa43e59c3ffa174d123467da321e37d"
+    },
+    "raw/process-perf-B5a-Warm-Fixed64A8-4096-Direct-FIFO-Unchecked.txt": {
+      "bytes": 286,
+      "sha256": "3d11773c3bc983fe167a2cfe9dcce8a92e5b59eb61b48ce8b031414438af2613"
+    },
+    "raw/process-perf-B5a-Warm-Fixed64A8-4096-Direct-FIFO-V3.txt": {
+      "bytes": 286,
+      "sha256": "d98416bd67867a4a0800f613ca1bdb3d00d7e720cee8b5854f84c5d3db4b264e"
+    },
+    "raw/requests.csv.gz": {
+      "bytes": 167076,
+      "sha256": "c8a44b87c84688819b26280c03d5c32d7bdd1319f1c0f99e3ac338de1e9357d3"
+    },
+    "raw/sensitivity.jsonl": {
+      "bytes": 73395,
+      "sha256": "d987997083b549bf96292c5eed9397559906adbe336b58138cda5dc754e456ea"
+    },
+    "raw/speed-auto.jsonl": {
+      "bytes": 1193879,
+      "sha256": "ab940becf02dab280f17df2ce4f3b9a590fc0f7189364477867204c867f16d3f"
+    },
+    "raw/speed-formal.jsonl": {
+      "bytes": 1341370,
+      "sha256": "d77816e1a93ffbcc8753be549bd5795ec230d01f0998db7efff86fb79d5ac0c0"
+    },
+    "raw/speed-target.jsonl": {
+      "bytes": 336868,
+      "sha256": "15a1e3f8954f171cc355e7a38fa80fa3969a263b667070a1fdc848e308439d11"
+    },
+    "raw/trace-formal.jsonl": {
+      "bytes": 7410207,
+      "sha256": "1a2017ccfc2c2378be01bb24a00a30d616bc1e94ed9b8db8c13962119382a050"
+    },
+    "selection.json": {
+      "bytes": 16095,
+      "sha256": "94a36aa13943672615559b868bd02b56cc66fdaa89d0ac769034626b2bb0552e"
+    },
+    "source/Head/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/Head/include/mycppallocator/detail/page_pool.hpp": {
+      "bytes": 2783,
+      "sha256": "8b07d43a930bdf87335869a0665634731722bc2717233b8f11735731d8981d52"
+    },
+    "source/Head/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/Head/include/mycppallocator/detail/pool_page.hpp": {
+      "bytes": 2859,
+      "sha256": "4539e69cdb5b5d08060b6d985915952dbcf3f0d1d646473a3ada2f89623ad207"
+    },
+    "source/Head/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/Head/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/Head/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/Head/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 3233,
+      "sha256": "bbbe69f88c25ee5f5a66b0ef0ab9a37aa25d542a029f5784803d41b713270a00"
+    },
+    "source/Head/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/Head/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/K4/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/K4/include/mycppallocator/detail/page_pool.hpp": {
+      "bytes": 2648,
+      "sha256": "3bab9a68edfe8af44fcd88a6bf64439bd46540aa73360114dd23e2e0d12da404"
+    },
+    "source/K4/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/K4/include/mycppallocator/detail/pool_page.hpp": {
+      "bytes": 2864,
+      "sha256": "67f215f637ccc20b275e9c073153a432ec3890de7a54adc5cca1a04ad9526dd3"
+    },
+    "source/K4/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/K4/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/K4/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/K4/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 3233,
+      "sha256": "bbbe69f88c25ee5f5a66b0ef0ab9a37aa25d542a029f5784803d41b713270a00"
+    },
+    "source/K4/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/K4/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/K8/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/K8/include/mycppallocator/detail/page_pool.hpp": {
+      "bytes": 2648,
+      "sha256": "3bab9a68edfe8af44fcd88a6bf64439bd46540aa73360114dd23e2e0d12da404"
+    },
+    "source/K8/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/K8/include/mycppallocator/detail/pool_page.hpp": {
+      "bytes": 2864,
+      "sha256": "1a3b335754e36efbc993b35e1f0d0194f87846ec0386829d9d338e30a41c2727"
+    },
+    "source/K8/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/K8/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/K8/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/K8/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 3233,
+      "sha256": "bbbe69f88c25ee5f5a66b0ef0ab9a37aa25d542a029f5784803d41b713270a00"
+    },
+    "source/K8/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/K8/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/Unchecked/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/Unchecked/include/mycppallocator/detail/page_pool.hpp": {
+      "bytes": 2648,
+      "sha256": "3bab9a68edfe8af44fcd88a6bf64439bd46540aa73360114dd23e2e0d12da404"
+    },
+    "source/Unchecked/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/Unchecked/include/mycppallocator/detail/pool_page.hpp": {
+      "bytes": 2784,
+      "sha256": "04cf0e7b96a37f337c4f304c8ee2547da72a574daa55978808122cddf24241b5"
+    },
+    "source/Unchecked/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/Unchecked/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/Unchecked/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/Unchecked/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 3233,
+      "sha256": "bbbe69f88c25ee5f5a66b0ef0ab9a37aa25d542a029f5784803d41b713270a00"
+    },
+    "source/Unchecked/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/Unchecked/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/V2-V3.patch": {
+      "bytes": 7607,
+      "sha256": "78d750928bf09b73aedab1c57e36e613eaa9d4897f7477b9016534115b011012"
+    },
+    "source/V2/CMakeLists.txt": {
+      "bytes": 472,
+      "sha256": "d8f63dc95d8af25aad26f0eebed6e4e2b37ea7dc2aedd704b9f8a6c651a6c3cf"
+    },
+    "source/V2/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/V2/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/V2/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/V2/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/V2/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/V2/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 2902,
+      "sha256": "63a70f44cc788d1c7220316dd6ad9ca72bcf21ab7b10cb9609f373c7662961b8"
+    },
+    "source/V2/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/V2/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/V2/tests/CMakeLists.txt": {
+      "bytes": 678,
+      "sha256": "f392060c31eac57a65806d467782f2146f35a165a896833b4b86f1406b9c34e8"
+    },
+    "source/V2/tests/test_arena_allocator.cpp": {
+      "bytes": 25217,
+      "sha256": "837b4621fb7926ed0a4c3e36fc9a79e71e2663b79b437698bcc05eb00c1199bc"
+    },
+    "source/V2/tests/test_fixed_block_pool.cpp": {
+      "bytes": 13591,
+      "sha256": "5f8463ef41aab60d7bb9050ffe7f51644cd4d791db837bf7812776eed13923b5"
+    },
+    "source/V2/tests/test_fixed_block_pool_capacity.cpp": {
+      "bytes": 19272,
+      "sha256": "b756b1e377b5501921e81893627cb97a411888a38b66e6603501f67872f8378b"
+    },
+    "source/V2/tests/test_fixed_block_pool_recycling.cpp": {
+      "bytes": 12294,
+      "sha256": "1b766c273a5a9022b80234904ab9d63cc9607bd20c854d431db9fae9afbf6dc9"
+    },
+    "source/V2/tests/test_object_pool.cpp": {
+      "bytes": 10205,
+      "sha256": "472a7ecda036cae58dc699e5c8142d4920baef685b158281a0136daf05bfe68f"
+    },
+    "source/V2/tests/test_pool_chunk.cpp": {
+      "bytes": 12073,
+      "sha256": "9df84e3ec2d5738e8425dee2a624c9ca26b85494008c7e96df1924d47f88c989"
+    },
+    "source/V2/tests/test_size_class_allocator.cpp": {
+      "bytes": 28492,
+      "sha256": "8d9d347d81082ef374c8e6929fd778c303eca8a45fc4f2e6e8967c1cfb24e61a"
+    },
+    "source/V2/tests/tracking_resource.hpp": {
+      "bytes": 3835,
+      "sha256": "34cf50bc614c5d78b5e86106ec3f5edc8d9ea21cc884584c1025f5411bdadc30"
+    },
+    "source/V3-Head.patch": {
+      "bytes": 427,
+      "sha256": "80b5736fb6af72f4fe7b8f9859f75eb2c6e140e332f5f707168c75a406900530"
+    },
+    "source/V3-K4.patch": {
+      "bytes": 366,
+      "sha256": "c4497f3fdc20d7854b8ca8dee9b1512e15a10ca6e0685ffa6e48642ec677c778"
+    },
+    "source/V3-K8.patch": {
+      "bytes": 366,
+      "sha256": "31ec1fdebe58a1936d68fd1db537ee102525bea6d0990f264c64dcf0f183e857"
+    },
+    "source/V3-Unchecked.patch": {
+      "bytes": 318,
+      "sha256": "2fe403858f17e7dc4661669fb5ebe0bde457d422332a700e43d4f671957450cb"
+    },
+    "source/V3/CMakeLists.txt": {
+      "bytes": 472,
+      "sha256": "d8f63dc95d8af25aad26f0eebed6e4e2b37ea7dc2aedd704b9f8a6c651a6c3cf"
+    },
+    "source/V3/include/mycppallocator/arena_allocator.hpp": {
+      "bytes": 4108,
+      "sha256": "706aa84d6390e0a237f226dad2f423d45bebe47e4247496c5d0c21909f938cb8"
+    },
+    "source/V3/include/mycppallocator/detail/page_pool.hpp": {
+      "bytes": 2648,
+      "sha256": "3bab9a68edfe8af44fcd88a6bf64439bd46540aa73360114dd23e2e0d12da404"
+    },
+    "source/V3/include/mycppallocator/detail/pool_chunk.hpp": {
+      "bytes": 2607,
+      "sha256": "6e9fd804847cd3b92fe195c8d472877a85bc5f8c8d4c14a7023dc845723fd174"
+    },
+    "source/V3/include/mycppallocator/detail/pool_page.hpp": {
+      "bytes": 2859,
+      "sha256": "4539e69cdb5b5d08060b6d985915952dbcf3f0d1d646473a3ada2f89623ad207"
+    },
+    "source/V3/include/mycppallocator/detail/size_class.hpp": {
+      "bytes": 1602,
+      "sha256": "a02242f0205a0bbacf23f649ac0be432a507278a7037890f081264ea0a1dc8ff"
+    },
+    "source/V3/include/mycppallocator/fixed_block_pool.hpp": {
+      "bytes": 6223,
+      "sha256": "29baae0a11c25ed49ea25adf5bf45b12c515cfb2e59198ba9b69e244a1f9fe9f"
+    },
+    "source/V3/include/mycppallocator/object_pool.hpp": {
+      "bytes": 1425,
+      "sha256": "0a6584d596f678da71f6d1f055afca8b1225058e8ec6e8cfb1a6f11c5c56e4b6"
+    },
+    "source/V3/include/mycppallocator/size_class_allocator.hpp": {
+      "bytes": 3233,
+      "sha256": "bbbe69f88c25ee5f5a66b0ef0ab9a37aa25d542a029f5784803d41b713270a00"
+    },
+    "source/V3/include/mycppallocator/size_class_resource.hpp": {
+      "bytes": 982,
+      "sha256": "81f70757068a2fb6cf769784eadee62491faeed8112ec0fefe7248723c31700c"
+    },
+    "source/V3/include/mycppallocator/small_vector.hpp": {
+      "bytes": 12078,
+      "sha256": "aa9443c6e7e06daf45455de7fbf44ea1f7c28f0bebaba623c85198767af7eb0d"
+    },
+    "source/V3/tests/CMakeLists.txt": {
+      "bytes": 678,
+      "sha256": "f392060c31eac57a65806d467782f2146f35a165a896833b4b86f1406b9c34e8"
+    },
+    "source/V3/tests/test_arena_allocator.cpp": {
+      "bytes": 25217,
+      "sha256": "837b4621fb7926ed0a4c3e36fc9a79e71e2663b79b437698bcc05eb00c1199bc"
+    },
+    "source/V3/tests/test_fixed_block_pool.cpp": {
+      "bytes": 13591,
+      "sha256": "5f8463ef41aab60d7bb9050ffe7f51644cd4d791db837bf7812776eed13923b5"
+    },
+    "source/V3/tests/test_fixed_block_pool_capacity.cpp": {
+      "bytes": 19272,
+      "sha256": "b756b1e377b5501921e81893627cb97a411888a38b66e6603501f67872f8378b"
+    },
+    "source/V3/tests/test_fixed_block_pool_recycling.cpp": {
+      "bytes": 12294,
+      "sha256": "1b766c273a5a9022b80234904ab9d63cc9607bd20c854d431db9fae9afbf6dc9"
+    },
+    "source/V3/tests/test_object_pool.cpp": {
+      "bytes": 10205,
+      "sha256": "472a7ecda036cae58dc699e5c8142d4920baef685b158281a0136daf05bfe68f"
+    },
+    "source/V3/tests/test_pool_chunk.cpp": {
+      "bytes": 12073,
+      "sha256": "9df84e3ec2d5738e8425dee2a624c9ca26b85494008c7e96df1924d47f88c989"
+    },
+    "source/V3/tests/test_size_class_allocator.cpp": {
+      "bytes": 42312,
+      "sha256": "20575199be5cc50a893edab4e3397afdf19f81d08ffaf5ab6046205ad6e17321"
+    },
+    "source/V3/tests/tracking_resource.hpp": {
+      "bytes": 3835,
+      "sha256": "34cf50bc614c5d78b5e86106ec3f5edc8d9ea21cc884584c1025f5411bdadc30"
+    },
+    "source/cached.diff": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source/git.diff": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source/shared/common/timing.hpp": {
+      "bytes": 881,
+      "sha256": "303e2d2ed4574b785d53013e2ce4862288f07dc14d196bfea6b79b2192b3bdcb"
+    },
+    "source/shared/common/tracking_resource.hpp": {
+      "bytes": 1192,
+      "sha256": "6fd4dd7fd27aa020ff2665e028308de23efb32d9c546f1c1c59730f24cc30b19"
+    },
+    "source/shared/common/workload.hpp": {
+      "bytes": 2337,
+      "sha256": "899dfd0bbe1002e023172a4e740437b729d632092ed9a4373c641978947d05ff"
+    },
+    "source/shared/size_class_allocator/common/pools.hpp": {
+      "bytes": 2280,
+      "sha256": "527519a4e7556041c49366626570063cd3cd6715e69ba6d815111d683810ed19"
+    },
+    "source/shared/size_class_allocator/v2/workloads.hpp": {
+      "bytes": 3727,
+      "sha256": "7a18ba31f5871b4e3e0ea59204d2ab6913a9d8ebc9f34262aea7a2f6f798d30f"
+    },
+    "source/status.txt": {
+      "bytes": 284,
+      "sha256": "eb353e8241639c86645ecf06d3330dd2dcfa0834e41e58fa251818a15e64282f"
+    },
+    "source/versions.json": {
+      "bytes": 710,
+      "sha256": "719bcd9f82b9d34b06c3dab7a9f279cd0773b31a528846b23915c9b398bf4e5e"
+    },
+    "status.json": {
+      "bytes": 4193,
+      "sha256": "1e65160d096be433fcd9eab6b75aae650756a54f1a7b04768f61da687d5a3e58"
+    },
+    "validated.json": {
+      "bytes": 27285,
+      "sha256": "31681957259bd6668129287cdb2bf2aff6a3688f242985f9be59d922d84190c6"
+    }
+  }
+}
