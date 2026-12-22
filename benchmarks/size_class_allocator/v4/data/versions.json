@@ -1,0 +1,25 @@
+{
+  "V3": "06716f053a45adbe31094c83450a5d5ec74e04bc",
+  "V4_HEAD": "8f8e3dd64644c8fd0a3db57fda5a6740f61bce66",
+  "branch": "allocator/v4",
+  "status": "?? benchmarks/size_class_allocator/v4/\n",
+  "production_diff": false,
+  "include_sha256": {
+    "V3": "1d0eadd86569e3bfc6056277fc3e9bb66474b167a7ccb2a345b659239fe2e9b2",
+    "E1": "17f524990e4e4d024231ca669938bf5ffc7d75c3a7e7ac4e3050c0bea6fa8e8f",
+    "E0": "bd1699370f8210168d2367ea8801c104cc9b819b92038fbb2d8b00c3089bcf3c",
+    "L1": "36cb0a1e848341c7a5bf1950799185f3b35bfbc49fe2dcd25c6ca715710443f2",
+    "L2": "95ea33d595dea719521e89fe45530a909efc465fdedc6a83aeccbc9af54c530b",
+    "L4": "822fd07f362077dca99c43bccfbc254d057f64cd4c6c6e0a36e386f4e00218f3",
+    "L8": "91cac1ef2e3422df6993772c7a7a1c913d25fe58017aa7c5a836157df8898909",
+    "KeepNew": "35edf2269b4cac3e52c222d05a3fa7db64ae66436d525e9a4bc82b671f081d61"
+  },
+  "shared_files": {
+    "common/timing.hpp": "303e2d2ed4574b785d53013e2ce4862288f07dc14d196bfea6b79b2192b3bdcb",
+    "common/tracking_resource.hpp": "6fd4dd7fd27aa020ff2665e028308de23efb32d9c546f1c1c59730f24cc30b19",
+    "common/workload.hpp": "899dfd0bbe1002e023172a4e740437b729d632092ed9a4373c641978947d05ff",
+    "size_class_allocator/common/pools.hpp": "527519a4e7556041c49366626570063cd3cd6715e69ba6d815111d683810ed19",
+    "size_class_allocator/v2/workloads.hpp": "7a18ba31f5871b4e3e0ea59204d2ab6913a9d8ebc9f34262aea7a2f6f798d30f",
+    "size_class_allocator/v3/measurement.hpp": "52248971881c52636c735a3c7020550f62ebaaff7c8055c9b75d689ef62f31b9"
+  }
+}

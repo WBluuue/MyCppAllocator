@@ -9,11 +9,12 @@ The standalone CMake projects compare allocator policies under matched request t
 | SizeClassAllocator V1 · B1–B8 | [English](size_class_allocator/v1/README.md) · [简体中文](size_class_allocator/v1/README.zh-CN.md) | [Matrix](size_class_allocator/v1/data/experiment_matrix.csv) · [Tables](size_class_allocator/v1/data/) |
 | V1 vs V2 · B1–B5 | [English](size_class_allocator/v2/README.md) · [简体中文](size_class_allocator/v2/README.zh-CN.md) | [Matrix](size_class_allocator/v2/data/experiment_matrix.csv) · [Trace replay](size_class_allocator/v2/scripts/analyze.py) |
 | V2 vs V3 · B1–B5 | [English](size_class_allocator/v3/README.md) · [简体中文](size_class_allocator/v3/README.zh-CN.md) | [Matrix](size_class_allocator/v3/data/matrix.csv) · [Tables](size_class_allocator/v3/data/) |
+| V3 vs V4 · B1–B4 | [English](size_class_allocator/v4/README.md) · [简体中文](size_class_allocator/v4/README.zh-CN.md) | [Matrix](size_class_allocator/v4/data/matrix.csv) · [Tables](size_class_allocator/v4/data/) |
 
 ## Layout
 
 - [common/](common/) holds trace generation, clocks and upstream accounting.
-- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. [v3/](size_class_allocator/v3/) compares isolated V2/V3 baselines and four experimental variants. Concurrent allocators will have a separate study.
+- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. [v3/](size_class_allocator/v3/) compares isolated V2/V3 baselines and four experimental variants. [v4/](size_class_allocator/v4/) compares V3/V4 and six reclamation policy variants. Concurrent allocators will have a separate study.
 - [scripts/](scripts/) runs V1 preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
 
 ## Measurement and interpretation
@@ -25,7 +26,26 @@ Generate requests, slot indices and caller bookkeeping storage before timing. Ma
 - Measure memory separately. Tracked upstream bytes include inline headers allocated through the probe. Static objects, untracked dynamic metadata and resident-page information are outside that measure. A return to the upstream need not reduce RSS. Keep unknown quantities as `N/A`.
 - Pinning a thread leaves its SMT sibling, frequency changes, system load, ASLR and process history uncontrolled. Recheck small gaps across fresh processes and alternate order before attributing them to implementation choices.
 
-## V3 · Current study
+## V4 · Final single-thread study
+
+The V4 runner exports V3 from `v3.0.0`, snapshots V4 and builds isolated
+E0/L1/L2/L4/L8/KeepNew controls. Each formal speed cell runs in five
+independent processes; latency, PMU and tracking use separate passes.
+
+Run from the V4 repository root on the recorded CPU 20 host using the
+dependencies in the [V4 report](size_class_allocator/v4/README.md).
+
+```bash
+python3 -B benchmarks/size_class_allocator/v4/scripts/run.py --smoke
+python3 -B benchmarks/size_class_allocator/v4/scripts/run.py --finish
+```
+
+Full records remain in `build/benchmarks/v4/results/` and the original
+`build/benchmarks/v4/MyCppAllocator_V4_Benchmark.zip`.
+[Archive checksum](size_class_allocator/v4/data/archive.sha256) · [Environment](size_class_allocator/v4/data/environment.txt).
+The report includes archive replay commands and measurement boundaries.
+
+## V3 · Historical study
 
 The V3 study uses a thread CPU clock for speed, independent monotonic
 operation samples and separate tracking/PMU passes. Each formal speed case
@@ -33,8 +53,8 @@ runs in five independent processes. Traversal excludes construction,
 first touch and destruction. The runner exports V2 from `v2.0.0` and uses
 V3 headers from the current checkout or an archived source snapshot.
 
-Run from the repository root with CPU 20 allowed and the dependencies
-described in the [V3 report](size_class_allocator/v3/README.md). Existing
+Run from a separate V3 checkout or its archived source snapshot, with CPU
+20 allowed and the dependencies described in the [V3 report](size_class_allocator/v3/README.md). Existing
 Google Benchmark and plotting packages may be selected using
 `BENCHMARK_DIR` and `PLOT_PYTHON`.
 

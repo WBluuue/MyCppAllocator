@@ -23,6 +23,8 @@ private:
     PageList available_;
     PageList full_;
 
+    PoolPage* empty_{nullptr};
+
     static void push_back(PageList& list,PoolPage* page) noexcept
     {
         page->prev_=list.tail;
@@ -81,8 +83,16 @@ public:
     {
         if(available_.head==nullptr)
         {
-            auto* page=PoolPage::create(block_size_,*upstream_);
-            push_back(available_,page);
+            if(empty_==nullptr)
+            {
+                auto* page=PoolPage::create(block_size_,*upstream_);
+                push_back(available_,page);
+            }
+            else
+            {
+                push_back(available_,empty_);
+                empty_=nullptr;
+            }
         }
 
         auto* page=available_.head;
@@ -98,9 +108,25 @@ public:
     void deallocate(void* ptr) noexcept
     {
         auto* page=PoolPage::from_block(ptr,block_size_);
+
         const bool was_full=page->full();
+
         page->deallocate(ptr);
-        if(was_full)
+
+        if(page->empty())
+        {
+            unlink(available_,page);
+                
+            if(empty_==nullptr)
+            {
+                empty_=page;
+            }
+            else
+            {
+                PoolPage::destroy(page,*upstream_);
+            }
+        }
+        else if(was_full)
         {
             unlink(full_,page);
             push_back(available_,page);
@@ -120,6 +146,11 @@ public:
         };
         clear(available_);
         clear(full_);
+        if(empty_!=nullptr)
+        {
+            PoolPage::destroy(empty_,*upstream_);
+            empty_=nullptr;
+        }
     }
 };
 

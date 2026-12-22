@@ -17,6 +17,7 @@
 #include <limits>
 #include <memory_resource>
 #include <new>
+#include <optional>
 #include <random>
 #include <string>
 #include <type_traits>
@@ -343,6 +344,7 @@ TEST_CASE("PagePool preserves list order across growth failures and releases bot
         {
             pool.deallocate(ptr);
         }
+        REQUIRE(upstream.owns(pages[3],page_bytes(size),page_bytes(size)));
         REQUIRE(pages[3]->empty());
         REQUIRE(upstream.outstanding_allocations==5);
         REQUIRE(upstream.deallocate_calls==0);
@@ -351,14 +353,175 @@ TEST_CASE("PagePool preserves list order across growth failures and releases bot
         pool.release();
         check_released(upstream,5);
 
-        // Both lists are populated again when the destructor runs.
+        // Populate both lists and the retained empty page before destruction.
+        std::array<void*,n> returned{};
+        for(auto& block:returned)
+        {
+            block=pool.allocate();
+            REQUIRE(block!=nullptr);
+        }
         for(std::size_t i=0;i<n+1;++i)
         {
             REQUIRE(pool.allocate()!=nullptr);
         }
-        REQUIRE(upstream.outstanding_allocations==2);
+        for(auto* block:returned)
+        {
+            pool.deallocate(block);
+        }
+        REQUIRE(upstream.outstanding_allocations==3);
+        REQUIRE(upstream.deallocate_calls==5);
     }
-    check_released(upstream,7);
+    check_released(upstream,8);
+}
+
+TEST_CASE("PagePool retains one empty page through repeated reuse",
+          "[page_pool][reclamation]")
+{
+    constexpr std::size_t size=64;
+    constexpr auto n=page_capacity(size);
+    TrackingResource upstream;
+    {
+        PagePool pool(size,upstream);
+        void* block=pool.allocate();
+        auto* page=check_first_block(upstream,block,size);
+        for(int cycle=0;cycle<32;++cycle)
+        {
+            pool.deallocate(block);
+            REQUIRE(upstream.outstanding_allocations==1);
+            REQUIRE(upstream.outstanding_bytes==page_bytes(size));
+            REQUIRE(upstream.deallocate_calls==0);
+            REQUIRE(upstream.owns(page,page_bytes(size),page_bytes(size)));
+            REQUIRE(page->empty());
+            REQUIRE_FALSE(page->full());
+            block=pool.allocate();
+            REQUIRE(PoolPage::from_block(block,size)==page);
+            REQUIRE_FALSE(page->empty());
+            REQUIRE(upstream.allocate_calls==1);
+        }
+
+        std::array<void*,n> blocks{};
+        blocks[0]=block;
+        for(std::size_t i=1;i<n;++i)
+        {
+            blocks[i]=pool.allocate();
+            REQUIRE(PoolPage::from_block(blocks[i],size)==page);
+        }
+        REQUIRE(page->full());
+        REQUIRE(upstream.allocate_calls==1);
+        pool.deallocate(blocks[0]);
+        REQUIRE_FALSE(page->full());
+        REQUIRE_FALSE(page->empty());
+        for(std::size_t i=1;i<n;++i)
+        {
+            pool.deallocate(blocks[i]);
+        }
+        REQUIRE(upstream.owns(page,page_bytes(size),page_bytes(size)));
+        REQUIRE(page->empty());
+        REQUIRE(upstream.deallocate_calls==0);
+        REQUIRE(pool.allocate()==blocks.back());
+        pool.release();
+        check_released(upstream,1);
+        pool.release();
+        check_released(upstream,1);
+        REQUIRE(pool.allocate()!=nullptr);
+        REQUIRE(upstream.allocate_calls==2);
+    }
+    check_released(upstream,2);
+}
+
+TEST_CASE("PagePool removes empty head middle and tail pages and prioritizes partial pages",
+          "[page_pool][reclamation]")
+{
+    constexpr std::size_t size=512;
+    constexpr auto n=page_capacity(size);
+    constexpr auto bytes=page_bytes(size);
+    for(bool old_empty:{false,true})
+    {
+        for(std::size_t victim=0;victim<3;++victim)
+        {
+            CAPTURE(old_empty,victim);
+            TrackingResource upstream;
+            {
+                PagePool pool(size,upstream);
+                std::array<std::array<std::byte*,n>,4> blocks{};
+                std::array<std::uintptr_t,4> bases{};
+                const std::size_t initial_pages=old_empty?4:3;
+                for(std::size_t id=0;id<initial_pages;++id)
+                {
+                    for(auto& block:blocks[id])
+                    {
+                        block=static_cast<std::byte*>(pool.allocate());
+                        REQUIRE(block!=nullptr);
+                        block[size-1]=static_cast<std::byte>(id+1);
+                    }
+                    auto* page=check_first_block(upstream,blocks[id][0],size);
+                    REQUIRE(page->full());
+                    bases[id]=address(page);
+                }
+
+                // Page 3 becomes the older retained page, independently of the partial queue.
+                if(old_empty)
+                {
+                    for(auto* block:blocks[3])
+                    {
+                        pool.deallocate(block);
+                    }
+                    REQUIRE(upstream.deallocate_calls==0);
+                    REQUIRE(upstream.owns(reinterpret_cast<void*>(bases[3]),bytes,bytes));
+                }
+
+                // Reopen three full pages in order, then empty the selected partial page.
+                for(std::size_t id=0;id<3;++id)
+                {
+                    pool.deallocate(blocks[id][0]);
+                }
+                for(std::size_t i=1;i<n;++i)
+                {
+                    pool.deallocate(blocks[victim][i]);
+                    REQUIRE(upstream.deallocate_calls==(old_empty && i+1==n?1u:0u));
+                }
+                REQUIRE(upstream.owns(reinterpret_cast<void*>(bases[victim]),bytes,bytes)==!old_empty);
+                const auto retained=old_empty?std::size_t{3}:victim;
+                REQUIRE(upstream.owns(reinterpret_cast<void*>(bases[retained]),bytes,bytes));
+                REQUIRE(upstream.outstanding_allocations==3);
+                REQUIRE(upstream.outstanding_bytes==3*bytes);
+
+                // The surviving partial pages keep FIFO order and live payloads.
+                for(std::size_t id=0;id<3;++id)
+                {
+                    if(id==victim)
+                    {
+                        continue;
+                    }
+                    REQUIRE(upstream.owns(reinterpret_cast<void*>(bases[id]),bytes,bytes));
+                    for(std::size_t i=1;i<n;++i)
+                    {
+                        REQUIRE(blocks[id][i][size-1]==static_cast<std::byte>(id+1));
+                    }
+                    REQUIRE(pool.allocate()==blocks[id][0]);
+                }
+                // Only after exhausting partial pages may the retained page be reused.
+                for(auto it=blocks[retained].rbegin();it!=blocks[retained].rend();++it)
+                {
+                    REQUIRE(pool.allocate()==*it);
+                }
+                REQUIRE(upstream.allocate_calls==initial_pages);
+                REQUIRE(upstream.outstanding_allocations==3);
+
+                // All pages are full. Growth must reach the upstream, with no stale empty owner.
+                upstream.fail_next_allocation();
+                REQUIRE_THROWS_AS(pool.allocate(),std::bad_alloc);
+                REQUIRE(upstream.allocate_calls==initial_pages+1);
+                REQUIRE(upstream.outstanding_allocations==3);
+                REQUIRE(upstream.outstanding_bytes==3*bytes);
+                REQUIRE(upstream.deallocate_calls==(old_empty?1u:0u));
+                REQUIRE_FALSE(upstream.invalid_deallocation);
+                check_first_block(upstream,pool.allocate(),size);
+                REQUIRE(upstream.outstanding_allocations==4);
+            }
+            check_released(upstream,(old_empty?4u:3u)+1);
+        }
+    }
 }
 
 TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded churn","[page_pool][mixed]")
@@ -387,15 +550,19 @@ TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded chu
         std::array<PoolPage*,8> pages{};
         std::array<std::vector<std::byte*>,8> returned;
         std::deque<std::size_t> available;
-        for(std::size_t id=0;id<pages.size();++id)
+        std::optional<std::size_t> retained;
+        std::size_t reclaimed=0;
+        auto fill_page=[&](std::size_t id)
         {
+            REQUIRE(pages[id]==nullptr);
+            const auto calls=upstream.allocate_calls;
             for(std::size_t i=0;i<n;++i)
             {
                 auto* block=static_cast<std::byte*>(pool.allocate());
                 if(i==0)
                 {
                     auto* page=check_first_block(upstream,block,size);
-                    REQUIRE(upstream.allocate_calls==id+1);
+                    REQUIRE(upstream.allocate_calls==calls+1);
                     REQUIRE(std::find(pages.begin(),pages.end(),page)==pages.end());
                     pages[id]=page;
                 }
@@ -403,6 +570,10 @@ TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded chu
                 record(id,block);
             }
             REQUIRE(pages[id]->full());
+        };
+        for(std::size_t id=0;id<pages.size();++id)
+        {
+            fill_page(id);
         }
 
         auto put=[&]
@@ -417,12 +588,45 @@ TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded chu
                 available.push_back(id);
             }
             returned[id].push_back(block);
+            const bool became_empty=returned[id].size()==n;
+            const auto base=address(pages[id]);
+            if(became_empty)
+            {
+                const auto position=std::find(available.begin(),available.end(),id);
+                REQUIRE(position!=available.end());
+                available.erase(position);
+            }
+            const bool reclaim=became_empty && retained.has_value();
             pool.deallocate(block);
-            REQUIRE_FALSE(pages[id]->full());
-            REQUIRE(pages[id]->empty()==(returned[id].size()==n));
+            if(reclaim)
+            {
+                ++reclaimed;
+                pages[id]=nullptr;
+                returned[id].clear();
+                REQUIRE_FALSE(upstream.owns(reinterpret_cast<void*>(base),page_bytes(size),page_bytes(size)));
+            }
+            else
+            {
+                REQUIRE(upstream.owns(pages[id],page_bytes(size),page_bytes(size)));
+                REQUIRE_FALSE(pages[id]->full());
+                REQUIRE(pages[id]->empty()==became_empty);
+                if(became_empty)
+                {
+                    retained=id;
+                }
+            }
+            REQUIRE(upstream.deallocate_calls==reclaimed);
+            REQUIRE(upstream.outstanding_allocations==pages.size()-reclaimed);
+            REQUIRE_FALSE(upstream.invalid_deallocation);
         };
         auto take=[&]
         {
+            if(available.empty())
+            {
+                REQUIRE(retained.has_value());
+                available.push_back(*retained);
+                retained.reset();
+            }
             const auto id=available.front();
             auto* block=returned[id].back();
             returned[id].pop_back();
@@ -438,7 +642,7 @@ TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded chu
         };
         for(int step=0;step<2048;++step)
         {
-            if(available.empty() || (!live.empty() && random()%2))
+            if((available.empty() && !retained) || (!live.empty() && random()%2))
             {
                 put();
             }
@@ -451,16 +655,31 @@ TEST_CASE("PagePool follows a FIFO of pages and a LIFO of slots under seeded chu
         {
             put();
         }
-        REQUIRE(available.size()==pages.size());
-        while(!available.empty())
+        REQUIRE(available.empty());
+        REQUIRE(retained.has_value());
+        REQUIRE(reclaimed==pages.size()-1);
+        REQUIRE(upstream.outstanding_allocations==1);
+        REQUIRE(upstream.outstanding_bytes==page_bytes(size));
+        while(!available.empty() || retained)
         {
             take();
         }
-        REQUIRE(live.size()==pages.size()*n);
+        REQUIRE(live.size()==n);
         REQUIRE(upstream.allocate_calls==pages.size());
-        REQUIRE(upstream.deallocate_calls==0);
+
+        // Fill the reclaimed capacity again. Only the retained page was reused.
+        for(std::size_t id=0;id<pages.size();++id)
+        {
+            if(pages[id]==nullptr)
+            {
+                fill_page(id);
+            }
+        }
+        REQUIRE(live.size()==pages.size()*n);
+        REQUIRE(upstream.allocate_calls==2*pages.size()-1);
+        REQUIRE(upstream.deallocate_calls==pages.size()-1);
         pool.release();
-        check_released(upstream,pages.size());
+        check_released(upstream,2*pages.size()-1);
     }
 }
 
@@ -526,6 +745,8 @@ TEST_CASE("SizeClassAllocator grows at each class capacity and preserves live bl
                 std::fill_n(p,size,static_cast<std::byte>(i%251));
             }
             REQUIRE(upstream.outstanding_bytes==2*page_bytes(size));
+            auto* retained=PoolPage::from_block(blocks[0],size);
+            const auto reclaimed=address(PoolPage::from_block(blocks[n],size));
             for(std::size_t i=0;i<=n;++i)
             {
                 const auto value=static_cast<std::byte>(i%251);
@@ -534,14 +755,119 @@ TEST_CASE("SizeClassAllocator grows at each class capacity and preserves live bl
                 allocator.deallocate(blocks[i],size,1);
             }
 
+            REQUIRE(upstream.owns(retained,page_bytes(size),page_bytes(size)));
+            REQUIRE_FALSE(upstream.owns(reinterpret_cast<void*>(reclaimed),page_bytes(size),page_bytes(size)));
+            REQUIRE(upstream.outstanding_allocations==1);
+            REQUIRE(upstream.outstanding_bytes==page_bytes(size));
+            REQUIRE(upstream.deallocate_calls==1);
+
             void* reused=allocator.allocate(size,alignment);
-            REQUIRE(reused==blocks[n]);
+            REQUIRE(reused==blocks[n-1]);
             allocator.deallocate(reused,size,alignment);
             REQUIRE(upstream.allocate_calls==2);
-            CHECK(upstream.deallocate_calls==0);
+            CHECK(upstream.deallocate_calls==1);
         }
         check_released(upstream,2);
     }
+}
+
+TEST_CASE("SizeClassAllocator retains at most one page per class after draining every class",
+          "[size_class_allocator][reclamation]")
+{
+    class Upstream final:public std::pmr::memory_resource
+    {
+    public:
+        TrackingResource first,second;
+
+        bool owns(const void* ptr,std::size_t bytes,std::size_t alignment) const noexcept
+        {
+            return first.owns(ptr,bytes,alignment) || second.owns(ptr,bytes,alignment);
+        }
+
+    private:
+        void* do_allocate(std::size_t bytes,std::size_t alignment) override
+        {
+            auto& resource=first.outstanding_allocations<=second.outstanding_allocations?first:second;
+            return resource.allocate(bytes,alignment);
+        }
+
+        void do_deallocate(void* ptr,std::size_t bytes,std::size_t alignment) noexcept override
+        {
+            auto& resource=first.owns(ptr,bytes,alignment)?first:second;
+            resource.deallocate(ptr,bytes,alignment);
+        }
+
+        bool do_is_equal(const std::pmr::memory_resource& other) const noexcept override
+        {
+            return this==&other;
+        }
+    };
+
+    // Combine two existing 16-slot tracking resources for the 20 retained pages.
+    Upstream upstream;
+    {
+        SizeClassAllocator allocator(upstream);
+        std::array<PoolPage*,expected_classes.size()> retained{};
+        std::array<void*,expected_classes.size()> last_returned{};
+        std::size_t expected_bytes=0;
+
+        for(std::size_t id=0;id<expected_classes.size();++id)
+        {
+            const auto size=expected_classes[id];
+            const auto n=page_capacity(size);
+            const auto bytes=page_bytes(size);
+            CAPTURE(id,size,n);
+            std::vector<void*> blocks(n+1);
+            for(auto& block:blocks)
+            {
+                block=allocator.allocate(size,class_alignment(size));
+                REQUIRE(block!=nullptr);
+            }
+            retained[id]=PoolPage::from_block(blocks[0],size);
+            const auto extra=address(PoolPage::from_block(blocks[n],size));
+            REQUIRE(upstream.owns(retained[id],bytes,bytes));
+            REQUIRE(upstream.owns(reinterpret_cast<void*>(extra),bytes,bytes));
+            REQUIRE(address(retained[id])!=extra);
+            last_returned[id]=blocks[n-1];
+            for(auto* block:blocks)
+            {
+                allocator.deallocate(block,size,class_alignment(size));
+            }
+            expected_bytes+=bytes;
+            REQUIRE(upstream.owns(retained[id],bytes,bytes));
+            REQUIRE_FALSE(upstream.owns(reinterpret_cast<void*>(extra),bytes,bytes));
+            REQUIRE(upstream.first.outstanding_bytes+upstream.second.outstanding_bytes==expected_bytes);
+            REQUIRE(upstream.first.outstanding_allocations+upstream.second.outstanding_allocations==id+1);
+            REQUIRE(upstream.first.deallocate_calls+upstream.second.deallocate_calls==id+1);
+        }
+
+        constexpr std::size_t bound=96*1024;
+        REQUIRE(expected_bytes==bound);
+        REQUIRE(upstream.first.outstanding_bytes+upstream.second.outstanding_bytes==bound);
+        REQUIRE(upstream.first.successful_allocations+upstream.second.successful_allocations==40);
+        REQUIRE(upstream.first.deallocate_calls+upstream.second.deallocate_calls==20);
+
+        for(std::size_t id=0;id<expected_classes.size();++id)
+        {
+            const auto size=expected_classes[id];
+            const auto bytes=page_bytes(size);
+            CAPTURE(id,size);
+            REQUIRE(upstream.owns(retained[id],bytes,bytes));
+            void* block=allocator.allocate(size,class_alignment(size));
+            REQUIRE(block==last_returned[id]);
+            allocator.deallocate(block,size,class_alignment(size));
+        }
+        REQUIRE(upstream.first.allocate_calls+upstream.second.allocate_calls==40);
+        REQUIRE(upstream.first.outstanding_bytes+upstream.second.outstanding_bytes==bound);
+        allocator.release();
+        check_released(upstream.first,upstream.first.successful_allocations);
+        check_released(upstream.second,upstream.second.successful_allocations);
+        allocator.release();
+        check_released(upstream.first,upstream.first.successful_allocations);
+        check_released(upstream.second,upstream.second.successful_allocations);
+    }
+    check_released(upstream.first,upstream.first.successful_allocations);
+    check_released(upstream.second,upstream.second.successful_allocations);
 }
 
 TEST_CASE("SizeClassAllocator keeps LIFO reuse local to each class","[size_class_allocator][pooled]")
@@ -633,8 +959,79 @@ TEST_CASE("SizeClassAllocator recovers from first and fifth page failures","[siz
             allocator.deallocate(live[i],512,64);
         }
         allocator.deallocate(next,512,64);
+        REQUIRE(upstream.outstanding_allocations==1);
+        REQUIRE(upstream.outstanding_bytes==page_bytes(512));
+        REQUIRE(upstream.deallocate_calls==4);
     }
     check_released(upstream,5);
+}
+
+TEST_CASE("SizeClassAllocator reclaims pooled pages while preserving unpooled storage across failures",
+          "[size_class_allocator][reclamation][mixed]")
+{
+    constexpr std::size_t size=512;
+    constexpr auto n=page_capacity(size);
+    constexpr auto bytes=page_bytes(size);
+    TrackingResource upstream;
+    {
+        SizeClassAllocator allocator(upstream);
+        auto* large=static_cast<std::byte*>(allocator.allocate(513,8));
+        auto* aligned=static_cast<std::byte*>(allocator.allocate(32,128));
+        std::fill_n(large,513,std::byte{0x5a});
+        std::fill_n(aligned,32,std::byte{0xa5});
+
+        std::array<void*,n> blocks{};
+        for(auto& block:blocks)
+        {
+            block=allocator.allocate(size,64);
+            REQUIRE(block!=nullptr);
+        }
+        auto* retained=check_first_block(upstream,blocks[0],size);
+        void* extra=allocator.allocate(size,64);
+        const auto reclaimed=address(check_first_block(upstream,extra,size));
+        for(auto* block:blocks)
+        {
+            allocator.deallocate(block,size,64);
+        }
+        allocator.deallocate(extra,size,64);
+        REQUIRE(upstream.owns(retained,bytes,bytes));
+        REQUIRE_FALSE(upstream.owns(reinterpret_cast<void*>(reclaimed),bytes,bytes));
+        REQUIRE(upstream.outstanding_bytes==bytes+513+32);
+        REQUIRE(upstream.outstanding_allocations==3);
+        REQUIRE(upstream.deallocate_calls==1);
+
+        upstream.fail_next_allocation();
+        for(auto it=blocks.rbegin();it!=blocks.rend();++it)
+        {
+            REQUIRE(allocator.allocate(size,64)==*it);
+        }
+        REQUIRE(upstream.allocate_calls==4);
+        REQUIRE_THROWS_AS(allocator.allocate(size,64),std::bad_alloc);
+        REQUIRE(upstream.outstanding_bytes==bytes+513+32);
+        upstream.fail_next_allocation();
+        REQUIRE_THROWS_AS(allocator.allocate(1024,64),std::bad_alloc);
+
+        REQUIRE(upstream.owns(large,513,8));
+        REQUIRE(upstream.owns(aligned,32,128));
+        REQUIRE(std::all_of(large,large+513,[](std::byte b){return b==std::byte{0x5a};}));
+        REQUIRE(std::all_of(aligned,aligned+32,[](std::byte b){return b==std::byte{0xa5};}));
+        allocator.deallocate(large,513,8);
+        allocator.deallocate(aligned,32,128);
+        for(auto* block:blocks)
+        {
+            allocator.deallocate(block,size,64);
+        }
+        REQUIRE(upstream.outstanding_bytes==bytes);
+        REQUIRE(upstream.outstanding_allocations==1);
+        REQUIRE(upstream.deallocate_calls==3);
+        REQUIRE_FALSE(upstream.invalid_deallocation);
+        allocator.release();
+        check_released(upstream,4);
+
+        REQUIRE(allocator.allocate(size,64)!=nullptr);
+        REQUIRE(allocator.allocate(1024,64)!=nullptr);
+    }
+    check_released(upstream,6);
 }
 
 namespace sc=mycppallocator::detail;
