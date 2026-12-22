@@ -1,0 +1,54 @@
+{
+  "matrix_entries": 1109,
+  "cases": {
+    "speed": {
+      "B1": 114,
+      "B2": 18,
+      "B3": 140,
+      "B4": 36
+    },
+    "pmu": {
+      "B1": 114,
+      "B2": 18,
+      "B3": 140,
+      "B4": 36
+    },
+    "trace": {
+      "B1": 114,
+      "B2": 64,
+      "B3": 147,
+      "B4": 44
+    },
+    "latency": {
+      "B1": 36,
+      "B3": 42,
+      "B4": 44,
+      "Control": 2
+    }
+  },
+  "speed_processes": {
+    "formal": 1540,
+    "retest": 1230
+  },
+  "pmu_processes": 924,
+  "trace_processes": 463,
+  "snapshots": 2900,
+  "latency_processes": {
+    "formal": 620,
+    "retest": 530
+  },
+  "latency_samples": {
+    "formal": {
+      "true": 327680,
+      "false": 26214400
+    },
+    "retest": {
+      "true": 327680,
+      "false": 20316160
+    }
+  },
+  "speed_retest_sets": 73,
+  "latency_retest_sets": 38,
+  "missing": {},
+  "failures": []
+}

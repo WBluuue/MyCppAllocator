@@ -1,0 +1,261 @@
+{
+  "B1-Churn-Fixed64A8-256-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Warm-Fixed64A8-4096-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Warm-Fixed320A8-256-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-Fixed320A8-256-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Warm-Fixed320A8-4096-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-Fixed320A8-4096-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Warm-Uniform-1024-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-Uniform-1024-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Warm-Random8-1024-Direct-FIFO": [
+    "CV>5%",
+    "extreme median ratio >2"
+  ],
+  "B1-Cold-MixedAlignment-256-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Warm-MixedAlignment-256-Direct-FIFO": [
+    "CV>5%"
+  ],
+  "B1-Cold-MixedAlignment-4096-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Warm-MixedAlignment-4096-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Warm-Fixed64A8-16384-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-Fixed64A8-16384-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Cold-MixedAlignment-16384-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Warm-MixedAlignment-16384-Direct-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-MixedAlignment-16384-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Warm-Fixed64A8-4096-PMR-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Cold-MixedAlignment-4096-PMR-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Warm-MixedAlignment-4096-PMR-FIFO": [
+    "extreme median ratio >2"
+  ],
+  "B1-Churn-MixedAlignment-4096-PMR-FIFO": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-NonEmpty-Fixed64A8-2-Direct-FIFO": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Reclaim-Fixed64A8-126-Direct-FIFO": [
+    "CV>5%",
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Growth-Fixed64A8-126-Direct-FIFO": [
+    "extreme median ratio >2",
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-NonEmpty-Fixed320A8-2-Direct-FIFO": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B1-Reclaim-Fixed320A8-50-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B1-Growth-Fixed320A8-50-Direct-FIFO": [
+    "extreme median ratio >2",
+    "targeted replacement/phase/cold check"
+  ],
+  "B2-Regrow-Fixed64A8-4096-Direct-HighWater": [
+    "CV>5%",
+    "extreme median ratio >2"
+  ],
+  "B2-Regrow-Fixed320A8-4096-Direct-HighWater": [
+    "extreme median ratio >2"
+  ],
+  "B2-Regrow-Skewed-16384-Direct-HighWater": [
+    "CV>5%",
+    "extreme median ratio >2"
+  ],
+  "B2-Regrow-MixedAlignment-4096-Direct-HighWater": [
+    "CV>5%",
+    "extreme median ratio >2"
+  ],
+  "B2-Regrow-MixedAlignment-16384-Direct-HighWater": [
+    "CV>5%",
+    "extreme median ratio >2"
+  ],
+  "B2-Regrow-MixedAlignment-16384-Direct-LongLived": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B2-Regrow-MixedAlignment-16384-Direct-RandomHalf": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-63-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-126-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-252-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-504-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-1008-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-64-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed64A8-505-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-25-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-50-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-100-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-200-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-400-Direct-FIFO": [
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-26-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Repeated-Fixed320A8-201-Direct-FIFO": [
+    "CV>5%",
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Interleaved-Fixed64A8-4096-Direct-FIFO": [
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Warm-MixedAlignment-256-Direct-FIFO": [
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Warm-MixedAlignment-4096-Direct-FIFO": [
+    "CV>5%",
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Churn-Fixed64A8-4096-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Churn-MixedAlignment-4096-Direct-FIFO": [
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B3-Regrow-MixedAlignment-4096-Direct-HighWater": [
+    "CV>5%",
+    "extreme median ratio >2",
+    "overlapping ranges / rank uncertainty"
+  ],
+  "B4-Reuse-Fixed64A8-126-Direct-Immediate": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed64A8-126-Direct-Immediate": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Replace-Fixed64A8-126-Direct-Immediate": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Reuse-Fixed64A8-126-Direct-Between": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed64A8-126-Direct-Between": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Replace-Fixed64A8-126-Direct-Between": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Reuse-Fixed64A8-126-Direct-After": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed64A8-126-Direct-After": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Cycle-Fixed64A8-64-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Reuse-Fixed320A8-50-Direct-Immediate": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed320A8-50-Direct-Immediate": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Replace-Fixed320A8-50-Direct-Immediate": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Reuse-Fixed320A8-50-Direct-Between": [
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed320A8-50-Direct-Between": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Replace-Fixed320A8-50-Direct-Between": [
+    "CV>5%",
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Reuse-Fixed320A8-50-Direct-After": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Access-Fixed320A8-50-Direct-After": [
+    "overlapping ranges / rank uncertainty",
+    "targeted replacement/phase/cold check"
+  ],
+  "B4-Cycle-Fixed320A8-26-Direct-FIFO": [
+    "targeted replacement/phase/cold check"
+  ]
+}

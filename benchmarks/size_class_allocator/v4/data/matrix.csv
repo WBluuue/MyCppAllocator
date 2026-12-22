@@ -1,0 +1,1110 @@
+id,kind,arm,reps,argument,clock,unit,group,mode,work,n,api,order,arms
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed64A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Cold,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Warm,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Churn,Fixed64A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed320A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed320A8,256,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed320A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Warm-Fixed320A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Churn-Fixed320A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed320A8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Uniform-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Uniform,4096,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Cold-Uniform-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Warm-Uniform-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Churn-Uniform-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Uniform,1024,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Random8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Random8,4096,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Cold-Random8-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Warm-Random8-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Churn-Random8-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Random8,1024,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Interleaved-Skewed-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Skewed,4096,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Cold-Skewed-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Warm-Skewed-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Churn-Skewed-1024-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Skewed,1024,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,MixedAlignment,256,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Cold,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-Fixed64A8-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Warm-Fixed64A8-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Churn-Fixed64A8-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed64A8,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Cold-MixedAlignment-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Warm-MixedAlignment-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Churn-MixedAlignment-16384-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,MixedAlignment,16384,Direct,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-Fixed64A8-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Cold-Fixed64A8-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Warm-Fixed64A8-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Churn-Fixed64A8-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,Fixed64A8,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Interleaved-MixedAlignment-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Interleaved,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Cold-MixedAlignment-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Cold,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Warm-MixedAlignment-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Warm,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,trace,V3,1,0,NA,snapshot,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,trace,E1,1,0,NA,snapshot,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,pmu,V3,3,131072,NA,pair,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-Churn-MixedAlignment-4096-PMR-FIFO,pmu,E1,3,131072,NA,pair,B1,Churn,MixedAlignment,4096,PMR,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed64A8-2-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,NonEmpty,Fixed64A8,2,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed64A8-1-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Retained,Fixed64A8,1,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,trace,V3,1,0,monotonic,snapshot,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,trace,E1,1,0,monotonic,snapshot,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,speed,V3,5,2048,monotonic,return,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,speed,E1,5,2048,monotonic,return,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,pmu,V3,3,512,monotonic,return,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,pmu,E1,3,512,monotonic,return,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,latency,V3,5,8192,monotonic,event,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed64A8-126-Direct-FIFO,latency,E1,5,8192,monotonic,event,B1,Reclaim,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,trace,V3,1,0,monotonic,snapshot,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,trace,E1,1,0,monotonic,snapshot,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,speed,V3,5,2048,monotonic,alloc,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,speed,E1,5,2048,monotonic,alloc,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,pmu,V3,3,512,monotonic,alloc,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,pmu,E1,3,512,monotonic,alloc,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,latency,V3,5,8192,monotonic,event,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Growth-Fixed64A8-126-Direct-FIFO,latency,E1,5,8192,monotonic,event,B1,Growth,Fixed64A8,126,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-Cycle-Fixed64A8-64-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Cycle,Fixed64A8,64,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-NonEmpty-Fixed320A8-2-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,NonEmpty,Fixed320A8,2,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Retained-Fixed320A8-1-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Retained,Fixed320A8,1,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,trace,V3,1,0,monotonic,snapshot,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,trace,E1,1,0,monotonic,snapshot,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,speed,V3,5,2048,monotonic,return,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,speed,E1,5,2048,monotonic,return,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,pmu,V3,3,512,monotonic,return,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,pmu,E1,3,512,monotonic,return,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,latency,V3,5,8192,monotonic,event,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Reclaim-Fixed320A8-50-Direct-FIFO,latency,E1,5,8192,monotonic,event,B1,Reclaim,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,trace,V3,1,0,monotonic,snapshot,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,trace,E1,1,0,monotonic,snapshot,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,speed,V3,5,2048,monotonic,alloc,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,speed,E1,5,2048,monotonic,alloc,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,pmu,V3,3,512,monotonic,alloc,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,pmu,E1,3,512,monotonic,alloc,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,latency,V3,5,8192,monotonic,event,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Growth-Fixed320A8-50-Direct-FIFO,latency,E1,5,8192,monotonic,event,B1,Growth,Fixed320A8,50,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,trace,V3,1,0,NA,snapshot,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,trace,E1,1,0,NA,snapshot,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,pmu,V3,3,131072,NA,pair,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,pmu,E1,3,131072,NA,pair,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,latency,V3,5,32768,monotonic,event,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B1-Cycle-Fixed320A8-26-Direct-FIFO,latency,E1,5,32768,monotonic,event,B1,Cycle,Fixed320A8,26,Direct,FIFO,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-HighWater,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-HighWater,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed64A8-4096-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B2,Regrow,Fixed64A8,4096,Direct,HighWater,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-LongLived,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,LongLived,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-LongLived,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,LongLived,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-RandomHalf,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,RandomHalf,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-RandomHalf,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,RandomHalf,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-Drain,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,Drain,V3 E1
+B2-Memory-Fixed64A8-4096-Direct-Drain,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed64A8,4096,Direct,Drain,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-HighWater,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-HighWater,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Regrow-Fixed320A8-4096-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B2,Regrow,Fixed320A8,4096,Direct,HighWater,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-LongLived,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,LongLived,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-LongLived,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,LongLived,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-RandomHalf,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,RandomHalf,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-RandomHalf,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,RandomHalf,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-Drain,trace,V3,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,Drain,V3 E1
+B2-Memory-Fixed320A8-4096-Direct-Drain,trace,E1,3,0,NA,snapshot,B2,Memory,Fixed320A8,4096,Direct,Drain,V3 E1
+B2-Memory-Skewed-16384-Direct-HighWater,trace,V3,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,HighWater,V3 E1
+B2-Memory-Skewed-16384-Direct-HighWater,trace,E1,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Regrow-Skewed-16384-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B2,Regrow,Skewed,16384,Direct,HighWater,V3 E1
+B2-Memory-Skewed-16384-Direct-LongLived,trace,V3,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,LongLived,V3 E1
+B2-Memory-Skewed-16384-Direct-LongLived,trace,E1,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,LongLived,V3 E1
+B2-Memory-Skewed-16384-Direct-RandomHalf,trace,V3,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,RandomHalf,V3 E1
+B2-Memory-Skewed-16384-Direct-RandomHalf,trace,E1,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,RandomHalf,V3 E1
+B2-Memory-Skewed-16384-Direct-Drain,trace,V3,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,Drain,V3 E1
+B2-Memory-Skewed-16384-Direct-Drain,trace,E1,3,0,NA,snapshot,B2,Memory,Skewed,16384,Direct,Drain,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-HighWater,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-HighWater,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-LongLived,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-LongLived,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-LongLived,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,LongLived,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-RandomHalf,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-RandomHalf,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-4096-Direct-RandomHalf,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,4096,Direct,RandomHalf,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-Drain,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,Drain,V3 E1
+B2-Memory-MixedAlignment-4096-Direct-Drain,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,4096,Direct,Drain,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-HighWater,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-HighWater,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,HighWater,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-LongLived,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-LongLived,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-LongLived,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,LongLived,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-RandomHalf,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-RandomHalf,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,trace,V3,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,trace,E1,1,0,monotonic,snapshot,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,speed,V3,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,speed,E1,5,48,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,pmu,V3,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Regrow-MixedAlignment-16384-Direct-RandomHalf,pmu,E1,3,16,monotonic,alloc,B2,Regrow,MixedAlignment,16384,Direct,RandomHalf,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-Drain,trace,V3,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,Drain,V3 E1
+B2-Memory-MixedAlignment-16384-Direct-Drain,trace,E1,3,0,NA,snapshot,B2,Memory,MixedAlignment,16384,Direct,Drain,V3 E1
+B2-Interleaved-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B2,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B2-Interleaved-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B2,Interleaved,MixedAlignment,4096,Direct,FIFO,V3 E1
+B2-Warm-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B2,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B2-Warm-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B2,Warm,MixedAlignment,4096,Direct,FIFO,V3 E1
+B2-Churn-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B2,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B2-Churn-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B2,Churn,MixedAlignment,4096,Direct,FIFO,V3 E1
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-63-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,63,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-126-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,126,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-252-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,252,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-504-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,504,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-1008-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Repeated,Fixed64A8,1008,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-64-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Repeated,Fixed64A8,64,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed64A8-505-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed64A8,505,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-25-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,25,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-50-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,50,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-100-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,100,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-200-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,200,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-400-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Repeated,Fixed320A8,400,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-26-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Repeated,Fixed320A8,26,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Repeated-Fixed320A8-201-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Repeated,Fixed320A8,201,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Interleaved-Fixed64A8-4096-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Interleaved,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-256-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Warm,MixedAlignment,256,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Warm-MixedAlignment-4096-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Warm,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-Fixed64A8-4096-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Churn,Fixed64A8,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,V3,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,E0,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,E1,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,L1,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,L2,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,L4,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,trace,L8,1,0,NA,snapshot,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,V3,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,E0,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,L1,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,L2,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,L4,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,speed,L8,5,100000000,thread_cpu,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,V3,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,E0,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,E1,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,L1,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,L2,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,L4,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,pmu,L8,3,131072,NA,pair,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,V3,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,E0,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,E1,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,L1,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,L2,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,L4,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Churn-MixedAlignment-4096-Direct-FIFO,latency,L8,5,32768,monotonic,event,B3,Churn,MixedAlignment,4096,Direct,FIFO,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,V3,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,E0,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,E1,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,L1,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,L2,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,L4,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,trace,L8,1,0,monotonic,snapshot,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,V3,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,E0,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,E1,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,L1,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,L2,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,L4,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,speed,L8,5,48,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,V3,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,E0,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,E1,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,L1,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,L2,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,L4,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Regrow-MixedAlignment-4096-Direct-HighWater,pmu,L8,3,16,monotonic,alloc,B3,Regrow,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,V3,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,E0,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,E1,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,L1,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,L2,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,L4,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B3-Memory-MixedAlignment-4096-Direct-HighWater,trace,L8,3,0,NA,snapshot,B3,Memory,MixedAlignment,4096,Direct,HighWater,V3 E0 E1 L1 L2 L4 L8
+B4-Reuse-Fixed64A8-126-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,speed,E1,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,pmu,E1,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,speed,E1,5,2048,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,speed,KeepNew,5,2048,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,pmu,E1,3,512,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,pmu,KeepNew,3,512,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Replace,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,UpstreamFree,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,UpstreamFree,Fixed64A8,126,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,speed,E1,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,pmu,E1,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,speed,E1,5,2048,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,speed,KeepNew,5,2048,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,pmu,E1,3,512,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,pmu,KeepNew,3,512,monotonic,return,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Replace-Fixed64A8-126-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Replace,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Between,latency,E1,5,8192,monotonic,event,B4,UpstreamFree,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed64A8-126-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,UpstreamFree,Fixed64A8,126,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Reuse-Fixed64A8-126-Direct-After,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,speed,E1,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,pmu,E1,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,latency,E1,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Access-Fixed64A8-126-Direct-After,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed64A8,126,Direct,After,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,trace,E1,1,0,NA,snapshot,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,trace,KeepNew,1,0,NA,snapshot,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,speed,KeepNew,5,100000000,thread_cpu,pair,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,pmu,E1,3,131072,NA,pair,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,pmu,KeepNew,3,131072,NA,pair,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,latency,E1,5,32768,monotonic,event,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed64A8-64-Direct-FIFO,latency,KeepNew,5,32768,monotonic,event,B4,Cycle,Fixed64A8,64,Direct,FIFO,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,speed,E1,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,pmu,E1,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,speed,E1,5,2048,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,speed,KeepNew,5,2048,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,pmu,E1,3,512,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,pmu,KeepNew,3,512,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,Replace,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Immediate,trace,E1,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Immediate,trace,KeepNew,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Immediate,latency,E1,5,8192,monotonic,event,B4,UpstreamFree,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Immediate,latency,KeepNew,5,8192,monotonic,event,B4,UpstreamFree,Fixed320A8,50,Direct,Immediate,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,speed,E1,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,pmu,E1,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,speed,E1,5,2048,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,speed,KeepNew,5,2048,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,pmu,E1,3,512,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,pmu,KeepNew,3,512,monotonic,return,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,latency,E1,5,8192,monotonic,event,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Replace-Fixed320A8-50-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,Replace,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Between,trace,E1,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Between,trace,KeepNew,1,0,monotonic,snapshot,B4,UpstreamFree,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Between,latency,E1,5,8192,monotonic,event,B4,UpstreamFree,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-UpstreamFree-Fixed320A8-50-Direct-Between,latency,KeepNew,5,8192,monotonic,event,B4,UpstreamFree,Fixed320A8,50,Direct,Between,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,trace,E1,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,trace,KeepNew,1,0,monotonic,snapshot,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,speed,E1,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,speed,KeepNew,5,2048,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,pmu,E1,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,pmu,KeepNew,3,512,monotonic,alloc,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,latency,E1,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Reuse-Fixed320A8-50-Direct-After,latency,KeepNew,5,8192,monotonic,event,B4,Reuse,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,trace,E1,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,trace,KeepNew,1,0,monotonic,snapshot,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,speed,E1,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,speed,KeepNew,5,2048,monotonic,block,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,pmu,E1,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,pmu,KeepNew,3,512,monotonic,block,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,latency,E1,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Access-Fixed320A8-50-Direct-After,latency,KeepNew,5,8192,monotonic,event,B4,Access,Fixed320A8,50,Direct,After,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,trace,E1,1,0,NA,snapshot,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,trace,KeepNew,1,0,NA,snapshot,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,speed,E1,5,100000000,thread_cpu,pair,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,speed,KeepNew,5,100000000,thread_cpu,pair,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,pmu,E1,3,131072,NA,pair,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,pmu,KeepNew,3,131072,NA,pair,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,latency,E1,5,32768,monotonic,event,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+B4-Cycle-Fixed320A8-26-Direct-FIFO,latency,KeepNew,5,32768,monotonic,event,B4,Cycle,Fixed320A8,26,Direct,FIFO,E1 KeepNew
+Control-Timer-Clock-1-Direct-FIFO,latency,V3,5,32768,monotonic,event,Control,Timer,Clock,1,Direct,FIFO,V3 E1
+Control-Timer-Clock-1-Direct-FIFO,latency,E1,5,32768,monotonic,event,Control,Timer,Clock,1,Direct,FIFO,V3 E1
