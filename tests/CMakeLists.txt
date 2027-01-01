@@ -7,6 +7,7 @@ add_executable(allocator_tests
     pool_chunk/test_pool_chunk.cpp
     size_class_allocator/test_size_class_allocator.cpp
     multi_thread_allocator/test_multi_thread_allocator.cpp
+    multi_thread_allocator/test_multi_thread_resource.cpp
 )
 
 target_include_directories(allocator_tests PRIVATE common)
