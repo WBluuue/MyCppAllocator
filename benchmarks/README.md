@@ -14,8 +14,22 @@ The standalone CMake projects compare allocator policies under matched request t
 ## Layout
 
 - [common/](common/) holds trace generation, clocks and upstream accounting.
-- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. [v3/](size_class_allocator/v3/) compares isolated V2/V3 baselines and four experimental variants. [v4/](size_class_allocator/v4/) compares V3/V4 and six reclamation policy variants. Concurrent allocators will have a separate study.
+- [size_class_allocator/common/](size_class_allocator/common/) connects single-threaded APIs. [v1/](size_class_allocator/v1/) contains the eight experiments, validation and private controls under `variants/`. [v2/](size_class_allocator/v2/) reuses the shared loops in an isolated build. [v3/](size_class_allocator/v3/) compares isolated V2/V3 baselines and four experimental variants. [v4/](size_class_allocator/v4/) compares V3/V4 and six reclamation policy variants.
 - [scripts/](scripts/) runs V1 preflight checks, serial measurements, analysis and packaging. Each invocation gets a UTC ID under `build/benchmarks/v1/results/`.
+
+### Planned MultiThreadAllocator studies
+
+MTA V0 is the per-instance mutex baseline. Formal MTA benchmarking starts in
+V1 with V0 and V1 measured under the same workloads.
+
+```text
+benchmarks/multi_thread_allocator/
+├── common/
+├── v1/    # V0 vs V1
+├── v2/    # V1 vs V2
+├── v3/    # V1 vs V3 and V2 vs V3
+└── v4/
+```
 
 ## Measurement and interpretation
 
