@@ -14,8 +14,21 @@
 ## 目录
 
 - [common/](common/) 提供轨迹生成、计时和上游统计。
-- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。[v2/](size_class_allocator/v2/) 独立构建并复用公共循环。[v3/](size_class_allocator/v3/) 比较隔离的 V2/V3 基线及四个实验变体。[v4/](size_class_allocator/v4/) 比较 V3/V4 基线及六个回收策略变体。并发分配器将单独研究。
+- [size_class_allocator/common/](size_class_allocator/common/) 适配单线程接口。[v1/](size_class_allocator/v1/) 包含八组实验、验证程序及 `variants/` 中的实验对照。[v2/](size_class_allocator/v2/) 独立构建并复用公共循环。[v3/](size_class_allocator/v3/) 比较隔离的 V2/V3 基线及四个实验变体。[v4/](size_class_allocator/v4/) 比较 V3/V4 基线及六个回收策略变体。
 - [scripts/](scripts/) 负责 V1 预检、串行测量、分析和打包。每次运行在 `build/benchmarks/v1/results/` 下使用独立 UTC 编号。
+
+### MultiThreadAllocator 后续实验
+
+MTA V0 是每实例一把互斥锁的同步基线。正式性能测量从 MTA V1 开始，届时将用相同工作负载统一比较 V0 和 V1。
+
+```text
+benchmarks/multi_thread_allocator/
+├── common/
+├── v1/    # V0 vs V1
+├── v2/    # V1 vs V2
+├── v3/    # V1 vs V3，以及 V2 vs V3
+└── v4/
+```
 
 ## 测量与解读
 

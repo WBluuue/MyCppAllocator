@@ -4,23 +4,22 @@
 
 MyCppAllocator is a C++20 header-only memory allocator library for studying how
 size classes, alignment and reuse affect fragmentation, locality, allocation
-latency and memory utilization. **The single-threaded SizeClassAllocator
-is complete at V4.**
+latency and memory utilization. **SizeClassAllocator (SCA) V0–V4 and
+MultiThreadAllocator (MTA) V0 are complete.**
 
-V4 uses 20 grouped size classes, page-local free lists and a one-empty-page
+SCA V4 uses 20 grouped size classes, page-local free lists and a one-empty-page
 retention policy per class (E1 KeepOld). At full drain, the active
 size-class pools retain at most 96 KiB of upstream page storage. The
 reclamation benefit depends on how surviving objects occupy pages, and
 repeated growth can impose substantial allocation and tail-latency costs.
-Concurrent allocation is a separate future research phase.
 
 | Milestone | Evidence |
 | --- | --- |
-| Correctness | 117 Catch2 cases across Debug, Release and ASan + UBSan |
-| V1 baseline | 427 formal speed cases, 193 memory traces |
-| V1 vs V2 | 240 formal speed cases, 400 memory traces, 12 million formal operation samples |
-| V2 vs V3 | 402 formal speed cases, 480 memory traces, 22 million formal operation samples |
-| V3 vs V4 | 308 formal speed cases (1,540 processes), 463 tracking processes, 26,214,400 formal operation/event samples |
+| Correctness | 139 Catch2 cases across Debug, Release and ASan + UBSan, with all 22 MTA cases also run under TSan |
+| SCA V1 baseline | 427 formal speed cases, 193 memory traces |
+| SCA V1 vs V2 | 240 formal speed cases, 400 memory traces, 12 million formal operation samples |
+| SCA V2 vs V3 | 402 formal speed cases, 480 memory traces, 22 million formal operation samples |
+| SCA V3 vs V4 | 308 formal speed cases (1,540 processes), 463 tracking processes, 26,214,400 formal operation/event samples |
 
 ## Benchmark Reports
 
@@ -36,13 +35,14 @@ Concurrent allocation is a separate future research phase.
 
 | Stage | Focus | Status |
 | --- | --- | --- |
-| V0 | Allocator migration and regression tests | Complete |
-| V1 | Basic size class allocator, PMR integration and performance baseline | Complete |
-| V2 | Grouped size classes and constexpr lookup table | Complete |
-| V3 | Page-local allocation and page lookup | Complete |
-| V4 | Empty page reclamation and retention (E1 KeepOld) | Complete |
-| V5 | Optional optimizations guided by measurements | Deferred |
-| Multithreaded allocation | Concurrency and cross-thread ownership | Later research |
+| SCA V0 | Allocator migration and regression tests | Complete |
+| SCA V1 | Basic size class allocator, PMR integration and performance baseline | Complete |
+| SCA V2 | Grouped size classes and constexpr lookup table | Complete |
+| SCA V3 | Page-local allocation and page lookup | Complete |
+| SCA V4 | Empty page reclamation and retention (E1 KeepOld) | Complete |
+| SCA V5 | Optional optimizations guided by measurements | Deferred |
+| MTA V0 | Per-instance global mutex and owning PMR adapter | Complete |
+| MTA V1–V4 | Further research on multithreaded allocation | Planned |
 
 ## Components
 
@@ -53,6 +53,8 @@ Concurrent allocation is a separate future research phase.
 | [ArenaAllocator](include/mycppallocator/arena_allocator.hpp) | Variable-size slab allocation, reset and bulk release |
 | [SizeClassAllocator](include/mycppallocator/size_class_allocator.hpp) | Page-local grouped small-block pools, bounded empty-page retention, upstream bypass and sized deallocation |
 | [SizeClassResource](include/mycppallocator/size_class_resource.hpp) | Owning PMR adapter with resource identity equality |
+| [MultiThreadAllocator](include/mycppallocator/multi_thread_allocator.hpp) | Thread-safe sized allocation and deallocation through SCA V4 |
+| [MultiThreadResource](include/mycppallocator/multi_thread_resource.hpp) | Owning PMR adapter for MultiThreadAllocator |
 
 [detail::PoolChunk](include/mycppallocator/detail/pool_chunk.hpp) owns one
 upstream allocation through RAII. [SmallVector](include/mycppallocator/small_vector.hpp)
@@ -93,10 +95,30 @@ owns partial and full pages of one size class and at most one retained empty pag
    owns these chunks. Returning one scans the records and fills the gap
    with the last record. Lookup is linear in the number of live unpooled blocks.
 
+## MultiThreadAllocator architecture
+
+```mermaid
+flowchart LR
+    Direct["Direct API"] --> MTA["MultiThreadAllocator"]
+    PMR["PMR containers"] --> Adapter["MultiThreadResource"]
+    Adapter -->|owns| MTA
+    MTA -->|owns and guards| SCA["SizeClassAllocator V4"]
+    SCA -->|borrows| Upstream["Upstream memory_resource"]
+```
+
+Each `MultiThreadAllocator` instance holds its mutex throughout the
+underlying `allocate`, `deallocate` and `release` calls, including upstream
+requests. SCA V4 supplies the size classes, page pools, reclamation and
+unpooled allocation. `MultiThreadResource` forwards the same requests
+through `std::pmr::memory_resource`.
+
 ## Usage
 
-Add `include/` to the compiler search path or link the `mycppallocator`
-CMake interface target. This example uses all five public components.
+Link the `mycppallocator` CMake interface target or add `include/` to the
+compiler search path. For standalone MTA examples with GCC, use
+`-std=c++20 -pthread -Iinclude`.
+
+### Single-threaded allocators
 
 ```cpp
 #include <mycppallocator/arena_allocator.hpp>
@@ -139,12 +161,77 @@ the original byte count and alignment for sized deallocation. Borrowed
 upstreams must outlive their allocators. Destroy objects and dependent
 containers before bulk release. `release()` invalidates outstanding storage
 and skips user destructors. Arena `reset()` keeps the first ordinary slab.
-Allocation is single-threaded. The allocator uses sized returns and page-size
-alignment on the studied x86-64 platform. Live objects can keep idle capacity
-locked inside nonempty pages; upper bounds for empty pages concern upstream
-storage, and process RSS depends on the upstream allocator and OS.
+The components in this example are single-threaded. SCA uses sized returns
+and page-size alignment on the studied x86-64 platform. Live objects can
+keep idle capacity locked inside nonempty pages. The empty-page upper bound
+measures upstream storage. Process RSS depends on the upstream allocator and OS.
+
+### MultiThreadAllocator direct API
+
+The worker allocates the block, and the caller receives it through the future
+and returns it to the same instance.
+
+```cpp
+#include <mycppallocator/multi_thread_allocator.hpp>
+#include <future>
+
+int main()
+{
+    mycppallocator::MultiThreadAllocator allocator;
+    auto pending = std::async(std::launch::async, [&allocator] {
+        return allocator.allocate(64, 16);
+    });
+    allocator.deallocate(pending.get(), 64, 16);
+}
+```
+
+### MultiThreadResource with PMR containers
+
+The caller and worker share a resource. Each call owns its own vector.
+
+```cpp
+#include <mycppallocator/multi_thread_resource.hpp>
+#include <future>
+#include <memory_resource>
+#include <vector>
+
+int main()
+{
+    mycppallocator::MultiThreadResource resource;
+    const auto fill = [&resource](int value) {
+        std::pmr::vector<int> values(&resource);
+        values.resize(32, value);
+    };
+    auto worker = std::async(std::launch::async, fill, 42);
+    fill(7);
+    worker.get();
+    resource.release();
+}
+```
+
+## Thread Safety and Lifetime
+
+- Threads can share one MTA instance for allocation and deallocation.
+  Return each block to its original instance with its original size and
+  alignment, including after a cross-thread handoff.
+- Synchronize access to shared objects and STL containers and use a
+  synchronized handoff when transferring pointers or objects between threads.
+- `MultiThreadResource` compares equal by instance identity. Each instance
+  owns its own allocations, including instances that share an upstream.
+- Before `release()` or destruction, finish all relevant operations and
+  end the lifetimes of dependent objects and containers. Bulk release
+  invalidates outstanding storage and leaves destruction of user objects to
+  the caller.
+- Keep the borrowed upstream alive through destruction. Externally
+  synchronize all access to a non-thread-safe upstream shared by multiple
+  instances. Keep upstream callbacks non-reentrant with respect to the
+  instance issuing the call.
 
 ## Performance evaluation
+
+The results below cover SCA. MTA V0 provides the synchronization baseline
+for the multithreaded allocator. Formal MTA benchmarking starts in V1 with
+V0 and V1 measured together under the same workloads.
 
 ### V3 vs V4 — Empty-page reclamation
 
@@ -321,24 +408,34 @@ for the effect of record position, timing limits and retests.
 
 ## Correctness
 
-V0 contributed 82 cases (38 FixedBlockPool, 9 ObjectPool, 22 ArenaAllocator
-and 13 PoolChunk). V1 added 24 covering mapping, ownership, failure paths,
+SCA V0 contributed 82 cases (38 FixedBlockPool, 9 ObjectPool, 22 ArenaAllocator
+and 13 PoolChunk). SCA V1 added 24 covering mapping, ownership, failure paths,
 release, PMR containers and deterministic mixed allocation.
 
-V2 uses a linear reference over 20 expected sizes to check all 3,591 pooled
+SCA V2 uses a linear reference over 20 expected sizes to check all 3,591 pooled
 size/alignment combinations. The suite also checks all 64 lookup slots,
-actual stride, growth and reuse. V3 adds six cases for page layout,
+actual stride, growth and reuse. SCA V3 adds six cases for page layout,
 address-derived ownership, state transitions, available-list ordering,
-upstream failure handling and page-local reuse. V4 adds four tests for
+upstream failure handling and page-local reuse. SCA V4 adds four tests for
 empty-page retention, list removal, all-class reclamation bounds and mixed
 allocation/failure recovery.
 
-| Recorded regression | Debug | Release | ASan + UBSan |
-| --- | ---: | ---: | ---: |
-| V1 | 106/106 | 106/106 | 106/106 |
-| V2 | 107/107 | 107/107 | 107/107 |
-| V3 | 113/113 | 113/113 | 113/113 |
-| V4 | 117/117 | 117/117 | 117/117 |
+MTA V0.1 adds 12 direct API cases and V0.2 adds 10 PMR cases to the 117
+existing cases. Coverage includes cross-thread returns, failure recovery,
+resource identity and handoff of the original pooled and unpooled PMR
+vector buffers.
+
+| Recorded regression | Debug | Release | ASan + UBSan | TSan |
+| --- | ---: | ---: | ---: | ---: |
+| SCA V1 | 106/106 | 106/106 | 106/106 | — |
+| SCA V2 | 107/107 | 107/107 | 107/107 | — |
+| SCA V3 | 113/113 | 113/113 | 113/113 | — |
+| SCA V4 | 117/117 | 117/117 | 117/117 | — |
+| MTA V0 final, including earlier allocator tests | 139/139 | 139/139 | 139/139 | 22/22 (MTA only) |
+
+The final MTA run used GCC 16.2.1 on Linux x86-64 with leak detection enabled
+in the ASan + UBSan build. Six concurrency cases also passed 420 additional
+runs across the four configurations.
 
 ## Build and Reproduction
 
@@ -373,6 +470,20 @@ ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 \
     ctest --test-dir build/sanitized --output-on-failure --no-tests=error
 ```
 
+**TSan (MTA tests)**
+
+```bash
+cmake -S . -B build/tsan -G Ninja -DCMAKE_BUILD_TYPE=Debug \
+    -DBUILD_TESTING=ON -DMYCPPALLOCATOR_ENABLE_SANITIZERS=OFF \
+    -DCMAKE_CXX_FLAGS="-fsanitize=thread -fno-omit-frame-pointer" \
+    -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=thread"
+TSAN_OPTIONS=halt_on_error=1 \
+    cmake --build build/tsan --target allocator_tests --parallel 2
+TSAN_OPTIONS=halt_on_error=1 \
+    ctest --test-dir build/tsan -R '^MultiThread(Allocator|Resource) ' \
+        --output-on-failure --no-tests=error --timeout 60
+```
+
 **Benchmarks**
 
 The [V4 runner](benchmarks/size_class_allocator/v4/scripts/run.py) extracts V3
@@ -394,13 +505,13 @@ for data, environment records and archive replay.
 
 ## References and Provenance
 
-V0 migrated allocator code and tests from
+SCA V0 migrated allocator code and tests from
 [MyCppContainer at e5fde02](https://github.com/WBluuue/MyCppContainer/commit/e5fde0289a8989a2df1af102e0555c36ed132473).
 Its [correctness baseline](https://github.com/WBluuue/MyCppContainer/tree/allocator-baseline)
 and [historical allocator study](https://github.com/WBluuue/MyCppContainer/blob/e5fde0289a8989a2df1af102e0555c36ed132473/docs/benchmarks/allocator/README.md)
-remain there. V0 had no formal performance study.
+remain there. SCA V0 had no formal performance study.
 
-V1 design references include the SGI STL allocator, Loki and libstdc++ PMR
+SCA V1 design references include the SGI STL allocator, Loki and libstdc++ PMR
 pools. The experiments use the local libstdc++ implementation as a control.
 V2 takes inspiration from jemalloc's grouped size ranges and uses this
 project's own mapping and capacity rules. V3 explores page-local allocation
